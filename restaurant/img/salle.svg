@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Façade et terrasse du bistrot le soir">
+  <defs>
+    <linearGradient id="ciel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c2b3f"/>
+      <stop offset="1" stop-color="#4a3c4d"/>
+    </linearGradient>
+    <linearGradient id="vitre" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd58a"/>
+      <stop offset="1" stop-color="#e79a4a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#ciel)"/>
+  <rect x="70" y="90" width="660" height="420" fill="#2f3a2c"/>
+  <rect x="70" y="90" width="660" height="70" fill="#253023"/>
+  <text x="400" y="138" text-anchor="middle" font-family="Georgia, serif" font-size="34" letter-spacing="8" fill="#f1e6cf">MAISON BRINDILLE</text>
+  <path d="M70 160h660l-30 50H100z" fill="#b4532a"/>
+  <g fill="#f1e6cf" opacity=".9">
+    <path d="M100 210h40l-10 16h-20z"/><path d="M180 210h40l-10 16h-20z"/><path d="M260 210h40l-10 16h-20z"/>
+    <path d="M340 210h40l-10 16h-20z"/><path d="M420 210h40l-10 16h-20z"/><path d="M500 210h40l-10 16h-20z"/>
+    <path d="M580 210h40l-10 16h-20z"/><path d="M660 210h40l-10 16h-20z"/>
+  </g>
+  <rect x="110" y="250" width="240" height="200" rx="4" fill="url(#vitre)"/>
+  <rect x="450" y="250" width="240" height="200" rx="4" fill="url(#vitre)"/>
+  <rect x="365" y="250" width="70" height="260" fill="#1d241b"/>
+  <g stroke="#2f3a2c" stroke-width="8"><line x1="230" y1="250" x2="230" y2="450"/><line x1="570" y1="250" x2="570" y2="450"/></g>
+  <g fill="#7a4a2a" opacity=".55">
+    <circle cx="170" cy="380" r="18"/><circle cx="290" cy="372" r="16"/><circle cx="520" cy="384" r="18"/><circle cx="640" cy="376" r="16"/>
+  </g>
+  <rect x="0" y="510" width="800" height="90" fill="#2a2522"/>
+  <g fill="#e8dcc6">
+    <ellipse cx="170" cy="530" rx="48" ry="10"/><rect x="166" y="530" width="8" height="50"/>
+    <ellipse cx="400" cy="535" rx="48" ry="10"/><rect x="396" y="535" width="8" height="50"/>
+    <ellipse cx="630" cy="530" rx="48" ry="10"/><rect x="626" y="530" width="8" height="50"/>
+  </g>
+  <g fill="#ffd58a">
+    <circle cx="160" cy="520" r="5"/><circle cx="392" cy="525" r="5"/><circle cx="640" cy="520" r="5"/>
+  </g>
+  <g fill="#ffe7b3">
+    <circle cx="110" cy="60" r="4"/><circle cx="220" cy="40" r="5"/><circle cx="330" cy="58" r="4"/><circle cx="440" cy="42" r="5"/>
+    <circle cx="550" cy="60" r="4"/><circle cx="660" cy="44" r="5"/>
+  </g>
+  <path d="M60 52C160 70 260 34 380 52S600 70 740 48" fill="none" stroke="#6b5a4c" stroke-width="2"/>
+</svg>

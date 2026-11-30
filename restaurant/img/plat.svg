@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Assiette de saison vue de dessus">
+  <defs>
+    <radialGradient id="table" cx="50%" cy="45%" r="75%">
+      <stop offset="0" stop-color="#3b4a37"/>
+      <stop offset="1" stop-color="#1f2a1d"/>
+    </radialGradient>
+    <radialGradient id="assiette" cx="45%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#fffdf8"/>
+      <stop offset="1" stop-color="#e9e1d2"/>
+    </radialGradient>
+    <radialGradient id="sauce" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#b4532a"/>
+      <stop offset="1" stop-color="#8a3a1b"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#table)"/>
+  <rect x="40" y="380" width="250" height="170" rx="10" fill="#e8dcc6" opacity=".9" transform="rotate(-8 165 465)"/>
+  <g stroke="#cbbb9f" stroke-width="3" opacity=".7" transform="rotate(-8 165 465)">
+    <line x1="60" y1="400" x2="270" y2="400"/><line x1="60" y1="530" x2="270" y2="530"/>
+  </g>
+  <rect x="640" y="120" width="16" height="330" rx="8" fill="#c9c3b6" transform="rotate(12 648 285)"/>
+  <rect x="690" y="130" width="14" height="320" rx="7" fill="#c9c3b6" transform="rotate(12 697 290)"/>
+  <ellipse cx="410" cy="310" rx="215" ry="215" fill="#000" opacity=".25"/>
+  <circle cx="400" cy="300" r="210" fill="url(#assiette)"/>
+  <circle cx="400" cy="300" r="150" fill="none" stroke="#ddd3c1" stroke-width="2"/>
+  <ellipse cx="400" cy="305" rx="105" ry="95" fill="url(#sauce)"/>
+  <path d="M330 300c20-40 120-55 150-10 20 32-30 70-80 66-48-4-85-24-70-56z" fill="#6e4a2f"/>
+  <path d="M345 300c25-26 100-34 122-4" fill="none" stroke="#3d2716" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+  <path d="M352 318c30-20 95-24 112 2" fill="none" stroke="#3d2716" stroke-width="5" stroke-linecap="round" opacity=".6"/>
+  <g fill="#e6a24a">
+    <ellipse cx="470" cy="240" rx="22" ry="14" transform="rotate(-25 470 240)"/>
+    <ellipse cx="320" cy="250" rx="20" ry="13" transform="rotate(20 320 250)"/>
+    <ellipse cx="455" cy="370" rx="21" ry="13" transform="rotate(15 455 370)"/>
+  </g>
+  <g fill="#7a9a4b">
+    <path d="M300 340c10-22 34-26 44-8-14 16-30 18-44 8z"/>
+    <path d="M490 300c18-14 40-8 42 12-20 8-34 4-42-12z"/>
+    <path d="M395 225c4-24 26-34 40-18-10 18-26 24-40 18z"/>
+    <path d="M410 385c14-18 38-16 42 4-18 12-32 10-42-4z"/>
+  </g>
+  <g fill="#f3ead8">
+    <circle cx="372" cy="280" r="4"/><circle cx="428" cy="292" r="3.5"/><circle cx="400" cy="320" r="3"/>
+  </g>
+</svg>
