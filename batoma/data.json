@@ -47,5 +47,9 @@
       "Fermé"
     ]
   ],
-  "resa": null
+  "resa": null,
+  "icone": "batiment",
+  "role": "Artisan",
+  "photos": [],
+  "equipe": []
 }

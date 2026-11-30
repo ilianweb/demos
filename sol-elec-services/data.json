@@ -31,5 +31,9 @@
       "8h00 – 23h00"
     ]
   ],
-  "resa": null
+  "resa": null,
+  "icone": "elec",
+  "role": "Électricien",
+  "photos": [],
+  "equipe": []
 }

@@ -10,7 +10,7 @@
   "couleur": "#9b6b43",
   "fonce": "#1e1a17",
   "accroche": "Barbier au cœur de Vincennes",
-  "intro": "Coupe, barbe et rasage dans un salon chaleureux, ouvert tous les jours. Passez sans rendez-vous ou réservez en ligne.",
+  "intro": "Coupe, barbe et rasage dans un salon chaleureux, ouvert tous les jours. Réservez en ligne ou appelez directement.",
   "services": [
     [
       "Coupe homme",
@@ -31,5 +31,9 @@
       "10h00 – 20h00"
     ]
   ],
-  "resa": "https://www.planity.com/atelier-du-barber-94300-vincennes"
+  "resa": "https://www.planity.com/atelier-du-barber-94300-vincennes",
+  "icone": "ciseaux",
+  "role": "Barbier",
+  "photos": [],
+  "equipe": []
 }

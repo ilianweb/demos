@@ -39,5 +39,9 @@
       "9h00 – 21h00"
     ]
   ],
-  "resa": "https://www.planity.com/vincennes-barber-94300"
+  "resa": "https://www.planity.com/vincennes-barber-94300",
+  "icone": "ciseaux",
+  "role": "Barbier",
+  "photos": [],
+  "equipe": []
 }

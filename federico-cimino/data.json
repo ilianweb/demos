@@ -35,5 +35,9 @@
       "Fermé"
     ]
   ],
-  "resa": null
+  "resa": null,
+  "icone": "peinture",
+  "role": "Peintre",
+  "photos": [],
+  "equipe": []
 }
