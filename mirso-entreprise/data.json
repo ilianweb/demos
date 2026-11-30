@@ -1,0 +1,17 @@
+{
+  "slug": "mirso-entreprise",
+  "nom": "Mirso Entreprise",
+  "metier": "Chauffagiste",
+  "type": "chauffage",
+  "commune": "Aulnay-sous-Bois",
+  "dep": "93",
+  "adresse": null,
+  "tel": "01 48 79 93 81",
+  "email": "mirso.entreprise@gmail.com",
+  "note": null,
+  "avis": 0,
+  "services_raw": [
+    "Chaudière à gaz ou fioul"
+  ],
+  "horaires": []
+}

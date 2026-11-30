@@ -1,0 +1,19 @@
+{
+  "slug": "alves-les-bons-tuyaux",
+  "nom": "Alves les Bons Tuyaux",
+  "metier": "Plombier chauffagiste",
+  "type": "plomberie",
+  "commune": "Saint-Maur-des-Fossés",
+  "dep": "94",
+  "adresse": null,
+  "tel": "01 43 97 48 45",
+  "email": "alveslesbonstuyaux@gmail.com",
+  "note": null,
+  "avis": 0,
+  "services_raw": [
+    "Plomberie",
+    "Chaudière à gaz ou fioul",
+    "Radiateur et chaudière électrique"
+  ],
+  "horaires": []
+}

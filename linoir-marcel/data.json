@@ -1,0 +1,19 @@
+{
+  "slug": "linoir-marcel",
+  "nom": "Ets Linoir Marcel",
+  "metier": "Chauffagiste",
+  "type": "chauffage",
+  "commune": "Le Plessis-Trévise",
+  "dep": "94",
+  "adresse": "5 Av. Champion, 94420 Le Plessis-Trévise",
+  "tel": "06 63 64 87 98",
+  "email": "linoir.marcel@gmail.com",
+  "note": null,
+  "avis": 0,
+  "services_raw": [
+    "Chaudière à gaz ou fioul",
+    "Pompe à chaleur et climatisation",
+    "Chauffe-eau thermodynamique"
+  ],
+  "horaires": []
+}

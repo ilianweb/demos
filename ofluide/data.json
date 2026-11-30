@@ -1,0 +1,31 @@
+{
+  "slug": "ofluide",
+  "nom": "O'fluide",
+  "metier": "Chauffagiste",
+  "type": "chauffage",
+  "commune": "Chanteloup-en-Brie",
+  "dep": "77",
+  "adresse": "26 Rue des Terres Fortes, 77600 Chanteloup-en-Brie",
+  "tel": "06 98 06 00 10",
+  "email": "ofluide.contact@gmail.com",
+  "note": null,
+  "avis": 0,
+  "services_raw": [
+    "Chaudière à gaz ou fioul",
+    "Pompe à chaleur et climatisation"
+  ],
+  "horaires": [
+    [
+      "Lundi – Vendredi",
+      "8h00 – 19h00"
+    ],
+    [
+      "Samedi",
+      "8h00 – 17h00"
+    ],
+    [
+      "Dimanche",
+      "Fermé"
+    ]
+  ]
+}

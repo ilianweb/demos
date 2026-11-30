@@ -1,0 +1,17 @@
+{
+  "slug": "sagecli",
+  "nom": "Sagecli",
+  "metier": "Climatisation & pompe à chaleur",
+  "type": "clim",
+  "commune": "Ivry-sur-Seine",
+  "dep": "94",
+  "adresse": null,
+  "tel": "01 46 71 02 03",
+  "email": "sagecli.sas@gmail.com",
+  "note": null,
+  "avis": 0,
+  "services_raw": [
+    "Pompe à chaleur et climatisation"
+  ],
+  "horaires": []
+}

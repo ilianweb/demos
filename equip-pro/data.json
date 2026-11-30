@@ -1,0 +1,17 @@
+{
+  "slug": "equip-pro",
+  "nom": "Equip Pro",
+  "metier": "Climatisation & pompe à chaleur",
+  "type": "clim",
+  "commune": "La Queue-en-Brie",
+  "dep": "94",
+  "adresse": null,
+  "tel": "06 34 47 16 97",
+  "email": "equipro.sav@gmail.com",
+  "note": null,
+  "avis": 0,
+  "services_raw": [
+    "Pompe à chaleur et climatisation"
+  ],
+  "horaires": []
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "seta",
+  "nom": "S.E.T.A.",
+  "metier": "Chauffagiste",
+  "type": "chauffage",
+  "commune": "Vitry-sur-Seine",
+  "dep": "94",
+  "adresse": "86 Av. Paul Vaillant Couturier, 94400 Vitry-sur-Seine",
+  "tel": "01 46 72 48 72",
+  "email": "seta-sarl@orange.fr",
+  "note": null,
+  "avis": 0,
+  "services_raw": [
+    "Chaudière à gaz ou fioul",
+    "Pompe à chaleur et climatisation",
+    "Chauffe-eau thermodynamique"
+  ],
+  "horaires": []
+}

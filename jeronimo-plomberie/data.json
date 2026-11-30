@@ -1,0 +1,18 @@
+{
+  "slug": "jeronimo-plomberie",
+  "nom": "Jeronimo Plomberie",
+  "metier": "Plombier chauffagiste",
+  "type": "plomberie",
+  "commune": "Champigny-sur-Marne",
+  "dep": "94",
+  "adresse": null,
+  "tel": "06 62 53 74 08",
+  "email": "carlosjeronimo94500@gmail.com",
+  "note": null,
+  "avis": 0,
+  "services_raw": [
+    "Plomberie",
+    "Chaudière à gaz ou fioul"
+  ],
+  "horaires": []
+}

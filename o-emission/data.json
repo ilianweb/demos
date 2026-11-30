@@ -1,0 +1,17 @@
+{
+  "slug": "o-emission",
+  "nom": "O Emission",
+  "metier": "Chauffagiste",
+  "type": "chauffage",
+  "commune": "Vitry-sur-Seine",
+  "dep": "94",
+  "adresse": null,
+  "tel": "06 29 81 15 88",
+  "email": "gwils74@yahoo.fr",
+  "note": null,
+  "avis": 0,
+  "services_raw": [
+    "Chaudière à gaz ou fioul"
+  ],
+  "horaires": []
+}

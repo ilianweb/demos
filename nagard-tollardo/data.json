@@ -1,0 +1,18 @@
+{
+  "slug": "nagard-tollardo",
+  "nom": "Société Nagard Tollardo",
+  "metier": "Chauffagiste",
+  "type": "chauffage",
+  "commune": "Saint-Maur-des-Fossés",
+  "dep": "94",
+  "adresse": null,
+  "tel": "01 48 80 05 18",
+  "email": "sn.tollardo@laposte.net",
+  "note": null,
+  "avis": 0,
+  "services_raw": [
+    "Chaudière à gaz ou fioul",
+    "Radiateur et chaudière électrique"
+  ],
+  "horaires": []
+}
