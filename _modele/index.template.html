@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{titre}}</title>
+<meta name="description" content="{{description}}">
+<meta name="theme-color" content="{{couleur}}">
+<meta property="og:title" content="{{titre}}">
+<meta property="og:description" content="{{description}}">
+{{og_image}}
+{{robots}}
+<style>:root{--c:{{couleur}}}{{css}}</style>
+<script type="application/ld+json">{{jsonld}}</script>
+</head>
+<body>
+{{apercu}}
+<header class="hero" id="accueil">
+<div class="w">
+<p class="tag">{{categorie}} · {{ville}}</p>
+<h1>{{nom}}</h1>
+<p>{{accroche}}</p>
+<div class="btns">
+<a class="b" href="tel:{{tel_uri}}">📞 Appeler</a>
+<a class="b wa" href="{{wa_url}}" rel="noopener">💬 WhatsApp</a>
+<a class="b ghost" href="{{itineraire_url}}" rel="noopener">📍 Itinéraire</a>
+</div>
+</div>
+</header>
+<main>
+<section id="services"><div class="w">
+<h2>Nos services &amp; tarifs</h2>
+<ul class="srv">
+{{services}}
+</ul>
+</div></section>
+{{photos_section}}
+<section id="infos"><div class="w grid2">
+<div>
+<h2>Horaires</h2>
+<table class="hrs">
+{{horaires}}
+</table>
+</div>
+<div>
+<h2>Nous trouver</h2>
+<p class="addr">{{adresse_complete}}</p>
+<iframe class="map" title="Carte Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="{{map_url}}"></iframe>
+</div>
+</div></section>
+<section class="avis" id="avis"><div class="w">
+<h2>Votre avis compte</h2>
+<p class="addr">Vous êtes satisfait ? Dites-le en quelques secondes.</p>
+<a class="b" href="{{avis_url}}" rel="noopener">⭐ Laisser un avis Google</a>
+</div></section>
+</main>
+<footer id="mentions"><div class="w">
+<h2>Mentions légales</h2>
+{{mentions}}
+</div></footer>
+<nav class="bar" aria-label="Contact rapide">
+<a href="tel:{{tel_uri}}">📞 Appeler</a>
+<a class="wa" href="{{wa_url}}" rel="noopener">💬 WhatsApp</a>
+<a class="it" href="{{itineraire_url}}" rel="noopener">📍 Itinéraire</a>
+</nav>
+</body>
+</html>

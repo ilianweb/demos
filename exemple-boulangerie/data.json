@@ -1,0 +1,41 @@
+{
+  "nom": "Boulangerie Le Fournil de Lucie",
+  "categorie": "Boulangerie-pâtisserie",
+  "schema_type": "Bakery",
+  "accroche": "Pain au levain, viennoiseries pur beurre et pâtisseries maison, cuits chaque matin à Lyon.",
+  "couleur": "#b45309",
+  "apercu": true,
+  "telephone": "04 78 00 00 00",
+  "whatsapp": "06 12 34 56 78",
+  "whatsapp_message": "Bonjour, je souhaite passer commande.",
+  "email": "contact@exemple.fr",
+  "adresse": { "rue": "12 rue de la République", "code_postal": "69002", "ville": "Lyon" },
+  "google_place_id": "",
+  "avis_google_url": "",
+  "services": [
+    { "nom": "Baguette tradition", "description": "Farine locale, fermentation lente", "prix": "1,40 €" },
+    { "nom": "Pain au levain 800 g", "description": "Croûte épaisse, mie alvéolée", "prix": "4,80 €" },
+    { "nom": "Croissant pur beurre", "prix": "1,30 €" },
+    { "nom": "Tarte du jour (6 parts)", "description": "Fruits de saison", "prix": "18 €" },
+    { "nom": "Commande sur mesure", "description": "Gâteaux d'anniversaire, buffets", "prix": "sur devis" }
+  ],
+  "photos": [
+    { "fichier": "photos/1.svg", "alt": "Pains au levain en vitrine" },
+    { "fichier": "photos/2.svg", "alt": "Viennoiseries du matin" },
+    { "fichier": "photos/3.svg", "alt": "Pâtisseries maison" }
+  ],
+  "horaires": [
+    { "jour": "Lundi", "horaires": "Fermé" },
+    { "jour": "Mardi – Vendredi", "horaires": "6h30 – 19h30" },
+    { "jour": "Samedi", "horaires": "7h00 – 19h00" },
+    { "jour": "Dimanche", "horaires": "7h00 – 13h00" }
+  ],
+  "mentions": {
+    "raison_sociale": "SARL Le Fournil de Lucie",
+    "forme_juridique": "SARL au capital de 10 000 €",
+    "siret": "000 000 000 00000",
+    "tva": "FR00 000000000",
+    "responsable": "Lucie Martin",
+    "hebergeur": "GitHub Pages — GitHub Inc., San Francisco, USA"
+  }
+}
