@@ -1,0 +1,22 @@
+{
+  "canal": "dm",
+  "slug": "the-beauty-bar",
+  "nom": "The Beauty Bar",
+  "type": "onglerie",
+  "commune": "Fontenay-sous-Bois",
+  "adresse": "135 Rue Dalayrac, 94120 Fontenay-sous-Bois",
+  "tel": "01 55 96 03 42",
+  "note": "4,3",
+  "avis": 126,
+  "place_id": "ChIJxweyhugN5kcRbbCU_Gxn1vs",
+  "horaires": [
+    "10-19",
+    "10-19",
+    "10-19",
+    "10-19",
+    "10-19",
+    "10-19",
+    "F"
+  ],
+  "intro": "Semi-permanent, gel, extensions résine : Kenza et son équipe travaillent avec minutie, et prennent le temps de vous conseiller."
+}

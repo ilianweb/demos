@@ -1,0 +1,22 @@
+{
+  "canal": "aprem",
+  "slug": "fontenay-barber",
+  "nom": "Fontenay Barber",
+  "type": "barbier",
+  "commune": "Fontenay-sous-Bois",
+  "adresse": "75 Av. de Stalingrad, 94120 Fontenay-sous-Bois",
+  "tel": "06 05 68 62 49",
+  "note": "4,8",
+  "avis": 58,
+  "place_id": "ChIJ4dtTfuhz5kcRJi9HVrMnct0",
+  "horaires": [
+    "10-20",
+    "F",
+    "10-20",
+    "10-20",
+    "10-20",
+    "10-20",
+    "10-20"
+  ],
+  "intro": "Un barbier sérieux et respectueux, avenue de Stalingrad : coupe, dégradé et barbe, six jours sur sept."
+}

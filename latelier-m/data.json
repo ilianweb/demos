@@ -1,0 +1,22 @@
+{
+  "canal": "dm",
+  "slug": "latelier-m",
+  "nom": "L'Atelier M",
+  "type": "boulangerie",
+  "commune": "Montreuil",
+  "adresse": "227 Rue Etienne Marcel, 93100 Montreuil",
+  "tel": "09 86 17 29 01",
+  "note": "4,7",
+  "avis": 240,
+  "place_id": "ChIJjbiIaudt5kcRwC0ThP_SKzU",
+  "horaires": [
+    "7-20:30",
+    "7-20:30",
+    "7-20:30",
+    "7-20:30",
+    "7-20:30",
+    "7-20:30",
+    "7-20:30"
+  ],
+  "intro": "Croissants pur beurre, tartes aux fruits, cookies, matcha et café : une boulangerie-pâtisserie avec salle et terrasse, ouverte tous les jours de 7h à 20h30."
+}

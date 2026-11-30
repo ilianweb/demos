@@ -1,0 +1,22 @@
+{
+  "canal": "aprem",
+  "slug": "coiffure-femme-247",
+  "nom": "Coiffure Femme 247",
+  "type": "coiffeur_f",
+  "commune": "Montreuil",
+  "adresse": "247 Rue de Paris, 93100 Montreuil",
+  "tel": "07 49 45 25 00",
+  "note": "4,7",
+  "avis": 229,
+  "place_id": "ChIJEQWT931t5kcRVeMwwsKEJM4",
+  "horaires": [
+    "10-19",
+    "F",
+    "10-19",
+    "10-19",
+    "10-19",
+    "10-19",
+    "10-19"
+  ],
+  "intro": "Coupe aux ciseaux, couleur, ombré, éclaircissement : Zehra, Sabrine et l'équipe prennent le temps qu'il faut pour un résultat qui vous ressemble."
+}

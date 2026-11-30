@@ -1,0 +1,22 @@
+{
+  "canal": "aprem",
+  "slug": "barber-coiffure",
+  "nom": "Barber Coiffure",
+  "type": "barbier",
+  "commune": "Montreuil",
+  "adresse": "3 Rue Edouard Vaillant, 93100 Montreuil",
+  "tel": "07 45 23 83 24",
+  "note": "4,8",
+  "avis": 128,
+  "place_id": "ChIJx_7eRURt5kcRJXXQ1cfBJYE",
+  "horaires": [
+    "15-21",
+    "10-21",
+    "10-21",
+    "10-21",
+    "10-21",
+    "10-21",
+    "10-21"
+  ],
+  "intro": "Najm, Ali et l'équipe : coupe, dégradé et barbe à petit prix, avec un accueil au top. Ouvert 7 jours sur 7."
+}

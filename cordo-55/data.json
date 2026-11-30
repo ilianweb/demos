@@ -1,0 +1,22 @@
+{
+  "canal": "aprem",
+  "slug": "cordo-55",
+  "nom": "Cordo 55",
+  "type": "cordonnerie",
+  "commune": "Vincennes",
+  "adresse": "55 Rue Robert Giraudineau, 94300 Vincennes",
+  "tel": "01 43 65 00 14",
+  "note": "4,8",
+  "avis": 112,
+  "place_id": "ChIJdXM0XqJy5kcRPi9clybnZZU",
+  "horaires": [
+    "F",
+    "8-13,14:30-19",
+    "8-13,14:30-19",
+    "8-13,14:30-19",
+    "8-13,14:30-19",
+    "9-13,14:30-19",
+    "F"
+  ],
+  "intro": "Une cordonnerie tenue par un père et son fils : réparations de qualité, prix raisonnables, conseils honnêtes et service rapide."
+}

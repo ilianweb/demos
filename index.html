@@ -196,6 +196,25 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
 
 <section>
   <div class="wrap">
+    <span class="sur">Exemples par métier</span>
+    <h2>Déjà prêts pour des commerces du quartier</h2>
+    <p class="intro">Chaque aperçu est fait sur mesure, avec les vraies infos du commerce. Ouvrez celui qui ressemble au vôtre.</p>
+    <div class="probleme" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr))">
+      <a class="carte" style="text-decoration:none" href="la-bocca/"><b>Restaurant</b><br><span style="color:var(--gris)">Trattoria</span></a>
+      <a class="carte" style="text-decoration:none" href="galfano-pizza/"><b>Pizzeria</b><br><span style="color:var(--gris)">Sur place et livraison</span></a>
+      <a class="carte" style="text-decoration:none" href="big-barber/"><b>Barbier</b><br><span style="color:var(--gris)">Coupe et barbe</span></a>
+      <a class="carte" style="text-decoration:none" href="coiffure-femme-247/"><b>Coiffure</b><br><span style="color:var(--gris)">Salon femme</span></a>
+      <a class="carte" style="text-decoration:none" href="loan-nails/"><b>Onglerie</b><br><span style="color:var(--gris)">Avec réservation</span></a>
+      <a class="carte" style="text-decoration:none" href="institut-evanescence/"><b>Institut</b><br><span style="color:var(--gris)">Soins et massages</span></a>
+      <a class="carte" style="text-decoration:none" href="rd-electricite/"><b>Électricien</b><br><span style="color:var(--gris)">Dépannage 7j/7</span></a>
+      <a class="carte" style="text-decoration:none" href="menuiserie-james/"><b>Menuisier</b><br><span style="color:var(--gris)">Sur mesure</span></a>
+      <a class="carte" style="text-decoration:none" href="latelier-m/"><b>Boulangerie</b><br><span style="color:var(--gris)">Pâtisserie et café</span></a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
     <span class="sur">Comment ça marche</span>
     <h2>Trois étapes, zéro prise de tête</h2>
     <p class="intro">Vous n'avez rien de technique à faire. Je m'occupe de tout.</p>
@@ -247,7 +266,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
 document.getElementById('annee').textContent=new Date().getFullYear();
 // Pour afficher un bouton de contact, remplir une ou deux lignes ci-dessous
 // (exemple : var EMAIL='moi@exemple.fr'; var TEL='0612345678';)
-var EMAIL='', TEL='';
+var EMAIL='iliansinseau@gmail.com', TEL='0665470993';
 (function(){
   var zone=document.getElementById('contact');
   function bouton(href,texte){var a=document.createElement('a');a.className='btn btn-ligne';a.href=href;a.textContent=texte;zone.insertBefore(a,zone.firstChild);}

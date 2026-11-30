@@ -1,0 +1,37 @@
+{
+  "canal": "dm",
+  "slug": "linstant-des-dames",
+  "nom": "L'instant des dames",
+  "type": "institut",
+  "commune": "Fontenay-sous-Bois",
+  "adresse": "26 Rue du Commandant Jean Duhail, 94120 Fontenay-sous-Bois",
+  "tel": "01 42 83 65 32",
+  "note": "5,0",
+  "avis": 72,
+  "place_id": "ChIJ6Qj4rWQN5kcRH6rdMwt8yVw",
+  "horaires": [
+    "9:45-17:45",
+    "9:45-19",
+    "10-19",
+    "9:45-19",
+    "9:45-19",
+    "10-18",
+    "F"
+  ],
+  "resa": "https://www.planity.com/linstant-des-dames-94120-fontenay-sous-bois",
+  "intro": "Épilation, soins du visage, rehaussement de cils coréen : Catarina et Lou prennent le temps de bien faire et vous mettent tout de suite à l'aise.",
+  "services": [
+    [
+      "Soins du visage",
+      "Soins anti-âge et éclat, adaptés à votre peau."
+    ],
+    [
+      "Épilation",
+      "Douce, même pour les peaux sensibles."
+    ],
+    [
+      "Regard",
+      "Rehaussement de cils coréen, sourcils."
+    ]
+  ]
+}

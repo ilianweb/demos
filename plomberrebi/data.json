@@ -1,0 +1,23 @@
+{
+  "canal": "matin",
+  "slug": "plomberrebi",
+  "nom": "Plomberrebi",
+  "type": "plomb",
+  "commune": "Les Lilas",
+  "adresse": "1 Sq. Henri Dunant, 93260 Les Lilas",
+  "tel": "06 29 37 52 57",
+  "note": "5,0",
+  "avis": 146,
+  "place_id": "ChIJ5aZsXpFt5kcRfvkCHr5VBHA",
+  "horaires": [
+    "24",
+    "24",
+    "24",
+    "24",
+    "24",
+    "24",
+    "24"
+  ],
+  "accroche": "Plombier aux Lilas, 7 jours sur 7",
+  "intro": "Fuites difficiles à localiser, robinetterie, raccordement d'électroménager : Jonathan intervient vite aux Lilas et alentours, explique chaque étape et fournit des photos pour votre assurance."
+}

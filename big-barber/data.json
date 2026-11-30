@@ -1,0 +1,22 @@
+{
+  "canal": "aprem",
+  "slug": "big-barber",
+  "nom": "Big Barber",
+  "type": "barbier",
+  "commune": "Montreuil",
+  "adresse": "35 Rue de Paris, 93100 Montreuil",
+  "tel": "07 69 63 84 06",
+  "note": "4,8",
+  "avis": 365,
+  "place_id": "ChIJBRK_YxRt5kcR8XyrGwUDZ0s",
+  "horaires": [
+    "10-21",
+    "10-21",
+    "10-21",
+    "10-21",
+    "10-21",
+    "10-21",
+    "10-21"
+  ],
+  "intro": "Plus de 360 avis Google : Khalil et l'équipe vous accueillent rue de Paris pour la coupe et la barbe, 7 jours sur 7 de 10h à 21h."
+}

@@ -1,0 +1,22 @@
+{
+  "canal": "dm",
+  "slug": "la-bocca",
+  "nom": "La Bocca",
+  "type": "resto_italien",
+  "commune": "Fontenay-sous-Bois",
+  "adresse": "53 Av. de la République, 94120 Fontenay-sous-Bois",
+  "tel": "06 03 39 35 14",
+  "note": "4,8",
+  "avis": 244,
+  "place_id": "ChIJ5z1p4XwS5kcRsonm94BfSdo",
+  "horaires": [
+    "F",
+    "12-14:30,19-22",
+    "12-14:30,19-22",
+    "12-14:30,19-22",
+    "12-14:30,19-22",
+    "12-14:30,19-22",
+    "F"
+  ],
+  "intro": "Pizzas pâte fine, burrata fraîche et tiramisu maison, servis par Katia, la patronne et cheffe, dans un jardin plein de charme. On s'y sent comme à la maison."
+}

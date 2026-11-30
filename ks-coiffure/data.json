@@ -1,0 +1,36 @@
+{
+  "canal": "aprem",
+  "slug": "ks-coiffure",
+  "nom": "KS Coiffure",
+  "type": "coiffeur",
+  "commune": "Fontenay-sous-Bois",
+  "adresse": "11 Rue du Commandant Jean Duhail, 94120 Fontenay-sous-Bois",
+  "tel": "01 48 73 20 36",
+  "note": "5,0",
+  "avis": 86,
+  "place_id": "ChIJYbQ91oQN5kcRQdbtCuxt8CM",
+  "horaires": [
+    "10-19:30",
+    "10-19:30",
+    "10-19:30",
+    "10-19:30",
+    "10-19:30",
+    "10-19:30",
+    "10-19:30"
+  ],
+  "intro": "Coupe précise, finitions parfaites et prix très raisonnables, pour les hommes comme pour les enfants. Ouvert 7 jours sur 7.",
+  "services": [
+    [
+      "Coupe homme",
+      "Coupe précise et finitions soignées."
+    ],
+    [
+      "Coupe enfant",
+      "Patient et à l'écoute, même avec les plus petits."
+    ],
+    [
+      "Barbe",
+      "Taille et contours."
+    ]
+  ]
+}

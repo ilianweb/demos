@@ -1,0 +1,21 @@
+{
+  "canal": "matin",
+  "slug": "ms-elec",
+  "nom": "MS Elec",
+  "type": "elec",
+  "commune": "Romainville",
+  "adresse": "161 Av. du Dr Vaillant, 93230 Romainville",
+  "tel": "06 64 10 69 18",
+  "note": "5,0",
+  "avis": 20,
+  "horaires": [
+    "8-20",
+    "8-20",
+    "8-20",
+    "8-20",
+    "8-20",
+    "8-20",
+    "F"
+  ],
+  "intro": "Rénovation complète, mise aux normes, idées d'éclairage : un électricien qui trouve une solution même aux installations les plus compliquées, à Romainville et alentours."
+}

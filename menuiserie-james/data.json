@@ -1,0 +1,22 @@
+{
+  "canal": "matin",
+  "slug": "menuiserie-james",
+  "nom": "Menuiserie James",
+  "type": "menuis",
+  "commune": "Montreuil",
+  "adresse": "93 Rue de Romainville, 93100 Montreuil",
+  "tel": "07 62 47 63 14",
+  "note": "4,7",
+  "avis": 23,
+  "place_id": "ChIJB3HL-EVt5kcR8QhU4Z7uAgM",
+  "horaires": [
+    "9-17:30",
+    "9-17:30",
+    "9-17:30",
+    "9-17:30",
+    "9-17:30",
+    "F",
+    "F"
+  ],
+  "intro": "Placards, dressings, meubles d'entrée, rangements sous escalier : James conçoit avec vous vos meubles sur mesure, les fabrique dans son atelier, puis les pose proprement chez vous."
+}

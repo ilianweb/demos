@@ -1,0 +1,22 @@
+{
+  "canal": "dm",
+  "slug": "le-babylone",
+  "nom": "Le Babylone",
+  "type": "resto_turc",
+  "commune": "Montreuil",
+  "adresse": "33 Rue du Capitaine Dreyfus, 93100 Montreuil",
+  "tel": "09 83 07 44 76",
+  "note": "4,8",
+  "avis": 786,
+  "place_id": "ChIJFztxDwRt5kcRwyGRHlsDBBc",
+  "horaires": [
+    "11-23:30",
+    "11-23:30",
+    "11-23:30",
+    "11-23:30",
+    "11-23:30",
+    "11-23:30",
+    "F"
+  ],
+  "intro": "Grillades, pides et mezzés maison, portions généreuses, service rapide et une terrasse à Croix-de-Chavaux. Ouvert toute la journée, du lundi au samedi."
+}

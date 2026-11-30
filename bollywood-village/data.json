@@ -1,0 +1,22 @@
+{
+  "canal": "aprem",
+  "slug": "bollywood-village",
+  "nom": "Bollywood Village",
+  "type": "resto_indien",
+  "commune": "Fontenay-sous-Bois",
+  "adresse": "4 Rue Mauconseil, 94120 Fontenay-sous-Bois",
+  "tel": "09 82 61 03 37",
+  "note": "4,6",
+  "avis": 34,
+  "place_id": "ChIJtfL2PAAN5kcREIVJo4ElDO4",
+  "horaires": [
+    "9:30-23:30",
+    "F",
+    "11-23:30",
+    "11-23:30",
+    "9:30-23:30",
+    "9:30-23:30",
+    "9:30-23:30"
+  ],
+  "intro": "Une cuisine fusion franco-indienne, parmi les meilleures options végétariennes de l'Est parisien, des plats adaptables sans gluten ni lactose et un brunch apprécié."
+}

@@ -1,0 +1,22 @@
+{
+  "canal": "dm",
+  "slug": "o-ptit-marche-de-maeva",
+  "nom": "O P'tit Marché de Maëva",
+  "type": "salon_the",
+  "commune": "Fontenay-sous-Bois",
+  "adresse": "97 Rue Dalayrac, 94120 Fontenay-sous-Bois",
+  "tel": "07 69 82 61 41",
+  "note": "4,7",
+  "avis": 237,
+  "place_id": "ChIJ__-iR6ty5kcRkBmbVBQM-PI",
+  "horaires": [
+    "F",
+    "8:15-18",
+    "8:15-18",
+    "8:15-18",
+    "8:15-18",
+    "8:15-18",
+    "F"
+  ],
+  "intro": "Menus du midi frais et créatifs, desserts maison, boissons de saison, brunch du week-end et épicerie de produits locaux : l'adresse de quartier préférée des familles."
+}

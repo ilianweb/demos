@@ -1,0 +1,36 @@
+{
+  "canal": "aprem",
+  "slug": "trisitas-pizza",
+  "nom": "Trisitas Italian Pizza",
+  "type": "pizzeria",
+  "commune": "Bagnolet",
+  "adresse": "172 Rue Robespierre, 93170 Bagnolet",
+  "tel": "09 54 61 52 59",
+  "note": "4,9",
+  "avis": 221,
+  "place_id": "ChIJGYfrsTtt5kcRNrVopklHMNA",
+  "horaires": [
+    "11:30-15,18-0:30",
+    "11:30-15,18-0:30",
+    "11:30-15,18-0:30",
+    "11:30-15,18-0:30",
+    "11:30-15,18-1",
+    "11:30-15,18-1",
+    "18-0:30"
+  ],
+  "intro": "Pizzas pâte fine, pâtes et plats frais faits maison, servis par un chef aux petits soins. Ouvert tard le soir, pour les petites faims d'après journée.",
+  "services": [
+    [
+      "Pizzas",
+      "Pâte fine, sauce maison."
+    ],
+    [
+      "Pâtes & plats",
+      "Spaghetti et autres plats frais, faits maison."
+    ],
+    [
+      "Le soir",
+      "Ouvert jusqu'à minuit et demi, 1h le week-end."
+    ]
+  ]
+}
