@@ -1,0 +1,43 @@
+{
+  "slug": "vincennes-barber",
+  "nom": "Vincennes Barber",
+  "metier": "Barbier",
+  "commune": "Vincennes",
+  "adresse": "71 Rue de Strasbourg, 94300 Vincennes",
+  "tel": "07 54 21 29 36",
+  "note": "5,0",
+  "avis": 65,
+  "couleur": "#c8a25a",
+  "fonce": "#141414",
+  "accroche": "Votre barber shop à Vincennes",
+  "intro": "Coupes tendance, taille de barbe et accueil détendu, 7 jours sur 7. Réservez en ligne ou appelez directement.",
+  "services": [
+    [
+      "Coupe homme",
+      "La coupe que vous demandez, nette et précise."
+    ],
+    [
+      "Barbe",
+      "Taille et entretien de la barbe."
+    ],
+    [
+      "Coupe + barbe",
+      "Les deux en un seul passage."
+    ]
+  ],
+  "horaires": [
+    [
+      "Lundi – Jeudi",
+      "9h00 – 21h00"
+    ],
+    [
+      "Vendredi",
+      "9h00 – 13h00 · 14h00 – 21h00"
+    ],
+    [
+      "Samedi – Dimanche",
+      "9h00 – 21h00"
+    ]
+  ],
+  "resa": "https://www.planity.com/vincennes-barber-94300"
+}

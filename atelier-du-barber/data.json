@@ -1,0 +1,35 @@
+{
+  "slug": "atelier-du-barber",
+  "nom": "Atelier du Barber",
+  "metier": "Barbier",
+  "commune": "Vincennes",
+  "adresse": "6 Rue Robert Giraudineau, 94300 Vincennes",
+  "tel": "09 81 28 05 91",
+  "note": "4,7",
+  "avis": 73,
+  "couleur": "#9b6b43",
+  "fonce": "#1e1a17",
+  "accroche": "Barbier au cœur de Vincennes",
+  "intro": "Coupe, barbe et rasage dans un salon chaleureux, ouvert tous les jours. Passez sans rendez-vous ou réservez en ligne.",
+  "services": [
+    [
+      "Coupe homme",
+      "Coupe, shampoing et coiffage."
+    ],
+    [
+      "Barbe",
+      "Barbe taillée et sculptée, rasage."
+    ],
+    [
+      "Coupe étudiant",
+      "Une formule pour les étudiants."
+    ]
+  ],
+  "horaires": [
+    [
+      "Lundi – Dimanche",
+      "10h00 – 20h00"
+    ]
+  ],
+  "resa": "https://www.planity.com/atelier-du-barber-94300-vincennes"
+}
