@@ -1,0 +1,24 @@
+{
+  "slug": "urvoy-plomberie",
+  "nom": "Entreprise Urvoy",
+  "type": "chauffage",
+  "commune": "Massy",
+  "dep": "91",
+  "adresse": "43 Rue Gabriel Péri, 91300 Massy",
+  "tel": "01 69 20 89 00",
+  "note": "5,0",
+  "avis": 3,
+  "email": "xavier.urvoy@wanadoo.fr",
+  "place_id": "ChIJVcU1Vpt35kcRb2EoWDR3USg",
+  "horaires": [
+    "8:30-18:30",
+    "8:30-18:30",
+    "8:30-18:30",
+    "8:30-18:30",
+    "8:30-18:30",
+    "9-17",
+    "F"
+  ],
+  "intro": "Entretien annuel de chaudière, dépannages, chauffe-eau remplacé dès le lendemain : un plombier chauffagiste de Massy qui prend le temps d'expliquer.",
+  "accroche_mail": "un client dit que son chauffe-eau a été remplacé dès le lendemain"
+}

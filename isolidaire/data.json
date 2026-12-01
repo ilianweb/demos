@@ -1,0 +1,24 @@
+{
+  "slug": "isolidaire",
+  "nom": "Isolidaire",
+  "type": "renov_energie",
+  "commune": "Pantin",
+  "dep": "93",
+  "adresse": "100 Av. du Général Leclerc, 93500 Pantin",
+  "tel": "01 72 68 20 26",
+  "note": "5,0",
+  "avis": 4,
+  "email": "isolidaire770@gmail.com",
+  "place_id": "ChIJrywkALBt5kcRkL8LGf3s5IY",
+  "horaires": [
+    "8-18",
+    "8-18",
+    "8-18",
+    "8-18",
+    "8-18",
+    "F",
+    "F"
+  ],
+  "intro": "Isolation par l'extérieur, ravalement de façade, remplacement de chaudière fioul par une pompe à chaleur : des devis clairs et une équipe qui reste disponible après le chantier.",
+  "accroche_mail": "vos clients soulignent la clarté de vos devis, rare dans la rénovation"
+}

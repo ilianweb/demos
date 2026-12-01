@@ -1,0 +1,24 @@
+{
+  "slug": "klimacool",
+  "nom": "Klimacool",
+  "type": "clim",
+  "commune": "Cormeilles-en-Parisis",
+  "dep": "95",
+  "adresse": "2 Imp. des Aubépines, 95240 Cormeilles-en-Parisis",
+  "tel": "07 77 26 81 84",
+  "note": "4,8",
+  "avis": 74,
+  "email": "klimacool.garreau@gmail.com",
+  "place_id": "ChIJ9RLVPn1n5kcRdLSlEzB0-XU",
+  "horaires": [
+    "8:30-18",
+    "8:30-18",
+    "8:30-18",
+    "8:30-18",
+    "8:30-18",
+    "8:30-18",
+    "F"
+  ],
+  "intro": "Kevin et son équipe installent climatisations réversibles mono et multi-split, avec des finitions propres et discrètes, même sur les projets compliqués. Daikin, Mitsubishi : on vous conseille le bon modèle.",
+  "accroche_mail": "vos clients saluent la propreté des finitions et les conseils de Kevin"
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "flammehouse",
+  "nom": "FlammeHouse",
+  "type": "poele",
+  "commune": "Trilport",
+  "dep": "77",
+  "adresse": "11 bis Rue Maréchal Joffre, 77470 Trilport",
+  "tel": "01 64 36 76 15",
+  "note": "4,8",
+  "avis": 46,
+  "email": "flammehouse@gmail.com",
+  "place_id": "ChIJIXzSRDCj6EcRm6LUHTSYAUs",
+  "horaires": [
+    "F",
+    "10-13,14-18",
+    "10-13,14-18",
+    "10-13,14-18",
+    "10-13,14-18",
+    "10-17",
+    "F"
+  ],
+  "accroche": "Poêles et cheminées, près de Meaux",
+  "intro": "M. Denut se déplace pour la visite technique avant tout devis, et l'équipe pose proprement, sans abîmer vos murs. Poêles à bois, à granulés et inserts.",
+  "accroche_mail": "vos clients racontent que leur salon était plus propre après la pose qu'avant"
+}

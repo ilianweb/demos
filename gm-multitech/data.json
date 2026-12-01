@@ -1,0 +1,38 @@
+{
+  "slug": "gm-multitech",
+  "nom": "GM Multitech",
+  "type": "renov_energie",
+  "commune": "Drancy",
+  "dep": "93",
+  "adresse": "19 Rue Chavez, 93700 Drancy",
+  "tel": "01 48 02 97 11",
+  "note": "5,0",
+  "avis": 3,
+  "email": "efikas75@gmail.com",
+  "place_id": "ChIJt1WvFb9s5kcR78Y19eTnVk8",
+  "horaires": [
+    "9-17",
+    "9-17",
+    "9-17",
+    "9-17",
+    "9-17",
+    "F",
+    "F"
+  ],
+  "intro": "Isolation par l'extérieur, combles, fenêtres et volets, chauffage : une entreprise qui tient ses délais et son budget, à qui des architectes confient leurs chantiers depuis 15 ans.",
+  "services": [
+    [
+      "Isolation",
+      "Murs par l'extérieur, combles perdus."
+    ],
+    [
+      "Fenêtres & volets",
+      "Menuiseries extérieures performantes."
+    ],
+    [
+      "Chauffage",
+      "Chaudière, remplacement et mise en service."
+    ]
+  ],
+  "accroche_mail": "un cabinet d'architectes écrit qu'il travaille avec vous depuis 15 ans"
+}

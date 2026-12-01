@@ -1,0 +1,39 @@
+{
+  "slug": "plombeo-osny",
+  "nom": "Plombeo",
+  "type": "chauffage",
+  "commune": "Osny",
+  "dep": "95",
+  "adresse": "9 quater Rue de Moscou, 95520 Osny",
+  "tel": "06 62 10 29 59",
+  "note": "4,0",
+  "avis": 5,
+  "email": "christophe.bonnet08@orange.fr",
+  "place_id": "ChIJj-N3GfP15kcR2eJBgxaKvpc",
+  "horaires": [
+    "8-20",
+    "8-20",
+    "8-20",
+    "8-20",
+    "8-20",
+    "8-18",
+    "F"
+  ],
+  "accroche": "Votre plombier de famille à Osny",
+  "intro": "Christophe Bonnet travaille seul, avec soin et des prix justes : salles de bain complètes, chauffe-eau remplacé en 48 h, canalisations en cuivre.",
+  "services": [
+    [
+      "Salle de bain",
+      "Rénovation complète : plomberie, carrelage, ventilation."
+    ],
+    [
+      "Chauffe-eau",
+      "Remplacement rapide, sans vente forcée."
+    ],
+    [
+      "Plomberie",
+      "Canalisations, fuites, WC, raccordements."
+    ]
+  ],
+  "accroche_mail": "vos clients disent que vous ne cherchez jamais à vendre plus que nécessaire"
+}

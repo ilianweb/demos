@@ -1,0 +1,24 @@
+{
+  "slug": "eau-air-gaz",
+  "nom": "Eau Air Gaz",
+  "type": "chauffage",
+  "commune": "Colombes",
+  "dep": "92",
+  "adresse": "171 Rue des Champarons, 92700 Colombes",
+  "tel": "01 85 53 83 57",
+  "note": "4,6",
+  "avis": 24,
+  "email": "contact.eauairgaz@gmail.com",
+  "place_id": "ChIJGQs9PuVl5kcRmhcWa8nBm-g",
+  "horaires": [
+    "9-12:30,13:30-17:30",
+    "9-12:30,13:30-17:30",
+    "9-12:30,13:30-17:30",
+    "9-12:30,13:30-17:30",
+    "9-12:30,13:30-17:30",
+    "F",
+    "F"
+  ],
+  "intro": "Remplacement et entretien de chaudières, chauffe-eau, dépannage en urgence : une équipe réactive à Colombes, Houilles, Courbevoie et Paris.",
+  "accroche_mail": "vos clients vous suivent depuis des années, entre Colombes et Paris"
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "abr-renovation",
+  "nom": "ABR Rénovation",
+  "type": "renov",
+  "commune": "Colombes",
+  "dep": "92",
+  "adresse": "1 Rue du Commerce, 92700 Colombes",
+  "tel": "01 47 85 67 10",
+  "note": "5,0",
+  "avis": 5,
+  "email": "abr-renov@orange.fr",
+  "place_id": "ChIJR_1yjbNl5kcRx52C2J1vxWc",
+  "horaires": [
+    "9-18",
+    "9-18",
+    "9-18",
+    "9-18",
+    "9-18",
+    "F",
+    "F"
+  ],
+  "accroche": "Aménagement, bâtiment, rénovation",
+  "intro": "Cuisines optimisées, salles de bain, isolation, portes blindées, chaudières, cours et portails : ABR rénove de A à Z, avec des devis tenus et sans surprise.",
+  "accroche_mail": "les amis de vos clients demandent votre numéro après avoir vu leur cuisine"
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "gecko-energie",
+  "nom": "Gecko Energie",
+  "type": "renov_energie",
+  "commune": "Ris-Orangis",
+  "dep": "91",
+  "adresse": "3 Rue Jules Guesde, 91130 Ris-Orangis",
+  "tel": "09 88 19 41 21",
+  "note": "5,0",
+  "avis": 24,
+  "email": "geckoenergiefrance@gmail.com",
+  "place_id": "ChIJQacntZ7f5UcR4gonr6FsuI8",
+  "horaires": [
+    "9-17",
+    "9-17",
+    "9-17",
+    "9-17",
+    "9-17",
+    "F",
+    "F"
+  ],
+  "intro": "Isolation par l'extérieur, combles, pompe à chaleur, chauffe-eau thermodynamique : Stéphane et ses équipes interviennent dans toute l'Île-de-France, avec des matériaux de qualité.",
+  "accroche_mail": "vos clients citent Stéphane et Nicolas par leur prénom"
+}

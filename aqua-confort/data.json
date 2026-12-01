@@ -1,0 +1,24 @@
+{
+  "slug": "aqua-confort",
+  "nom": "Aqua Confort",
+  "type": "chauffage",
+  "commune": "Franconville",
+  "dep": "95",
+  "adresse": "9 Rue Philippe Séguin, 95130 Franconville",
+  "tel": "01 34 13 46 34",
+  "note": "5,0",
+  "avis": 6,
+  "email": "a.davoust@yahoo.fr",
+  "place_id": "ChIJOXrdlqxn5kcRZjDc-akWF3I",
+  "horaires": [
+    "7:30-18:30",
+    "7:30-18:30",
+    "7:30-18:30",
+    "7:30-18:30",
+    "7:30-18:30",
+    "F",
+    "F"
+  ],
+  "intro": "Fuites, chaudières, radiateurs, rénovations : une équipe ponctuelle et soigneuse qui tient ses délais et ses prix, à Franconville et dans le Val-d'Oise.",
+  "accroche_mail": "vos clients notent que vous tenez toujours vos délais et vos prix"
+}
