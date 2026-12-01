@@ -1,0 +1,23 @@
+{
+  "slug": "cdl-chauffage",
+  "nom": "CDL Chauffage",
+  "type": "chauffage",
+  "commune": "Noisy-le-Grand",
+  "dep": "93",
+  "adresse": "Noisy-le-Grand (93)",
+  "tel": "01 43 04 40 33",
+  "note": null,
+  "avis": null,
+  "email": "cdl-chauffage@orange.fr",
+  "place_id": null,
+  "horaires": [
+    "8-18",
+    "8-18",
+    "8-18",
+    "8-18",
+    "8-18",
+    "F",
+    "F"
+  ],
+  "intro": "CDL Chauffage intervient à Noisy-le-Grand et dans les environs pour l'installation, l'entretien et le dépannage de votre chauffage et de votre plomberie. Devis gratuit, travail soigné."
+}

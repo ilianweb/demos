@@ -1,0 +1,23 @@
+{
+  "slug": "jb-plombier",
+  "nom": "JB Plombier Chauffagiste",
+  "type": "chauffage",
+  "commune": "Mantes-la-Ville",
+  "dep": "78",
+  "adresse": "Mantes-la-Ville (78)",
+  "tel": "07 51 57 32 81",
+  "note": null,
+  "avis": null,
+  "email": "belizaire1000@yahoo.fr",
+  "place_id": null,
+  "horaires": [
+    "8-18",
+    "8-18",
+    "8-18",
+    "8-18",
+    "8-18",
+    "F",
+    "F"
+  ],
+  "intro": "JB Plombier Chauffagiste intervient à Mantes-la-Ville et dans les environs pour l'installation, l'entretien et le dépannage de votre chauffage et de votre plomberie. Devis gratuit, travail soigné."
+}

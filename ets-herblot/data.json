@@ -1,0 +1,23 @@
+{
+  "slug": "ets-herblot",
+  "nom": "Établissements Herblot",
+  "type": "chauffage",
+  "commune": "Colombes",
+  "dep": "92",
+  "adresse": "124 Rue Denis Papin, 92700 Colombes",
+  "tel": "01 41 19 98 05",
+  "note": null,
+  "avis": null,
+  "email": "mts-herblot@orange.fr",
+  "place_id": "ChIJZUurpL5l5kcRinvsxB_76MY",
+  "horaires": [
+    "8-19",
+    "8-19",
+    "8-19",
+    "8-19",
+    "8-19",
+    "8-19",
+    "F"
+  ],
+  "intro": "Établissements Herblot intervient à Colombes et dans les environs pour l'installation, l'entretien et le dépannage de votre chauffage et de votre plomberie. Devis gratuit, travail soigné."
+}

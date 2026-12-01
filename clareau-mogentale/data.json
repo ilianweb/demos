@@ -1,0 +1,24 @@
+{
+  "slug": "clareau-mogentale",
+  "nom": "Clar'Eau Mogentale",
+  "type": "chauffage",
+  "commune": "Le Pecq",
+  "dep": "78",
+  "adresse": "6 Rue Jean Pierre Ramain, 78230 Le Pecq",
+  "tel": "01 39 73 37 55",
+  "note": "4,4",
+  "avis": 13,
+  "email": "clareau-teixeira@hotmail.com",
+  "place_id": "ChIJ83r62X1i5kcRYx_gwH3M0Ws",
+  "horaires": [
+    "9-18",
+    "9-18",
+    "9-18",
+    "9-18",
+    "9-18",
+    "F",
+    "F"
+  ],
+  "intro": "Entretien de chaudière, dépannage, rénovation de salles de bain : M. Teixeira et son équipe ont repris la société Mogentale du Pecq, avec la même exigence.",
+  "accroche_mail": "vos clients saluent les conseils de M. Teixeira pour leurs salles de bain"
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "serc-soindres",
+  "nom": "SERC",
+  "type": "chauffage",
+  "commune": "Soindres",
+  "dep": "78",
+  "adresse": "Soindres (78)",
+  "tel": "01 34 97 72 72",
+  "note": null,
+  "avis": null,
+  "email": "sarlserc@wanadoo.fr",
+  "place_id": null,
+  "horaires": [
+    "8-18",
+    "8-18",
+    "8-18",
+    "8-18",
+    "8-18",
+    "F",
+    "F"
+  ],
+  "intro": "SERC intervient à Soindres et dans les environs pour l'installation, l'entretien et le dépannage de votre chauffage et de votre plomberie. Devis gratuit, travail soigné."
+}

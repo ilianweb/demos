@@ -1,0 +1,23 @@
+{
+  "slug": "as-therm",
+  "nom": "As-Therm",
+  "type": "chauffage",
+  "commune": "Saint-Germain-en-Laye",
+  "dep": "78",
+  "adresse": "Saint-Germain-en-Laye (78)",
+  "tel": "09 61 42 69 97",
+  "note": null,
+  "avis": null,
+  "email": "as-therm@orange.fr",
+  "place_id": null,
+  "horaires": [
+    "8-18",
+    "8-18",
+    "8-18",
+    "8-18",
+    "8-18",
+    "F",
+    "F"
+  ],
+  "intro": "As-Therm intervient à Saint-Germain-en-Laye et dans les environs pour l'installation, l'entretien et le dépannage de votre chauffage et de votre plomberie. Devis gratuit, travail soigné."
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "gaztherm",
+  "nom": "Gaztherm",
+  "type": "chauffage",
+  "commune": "Saint-Denis",
+  "dep": "93",
+  "adresse": "Saint-Denis (93)",
+  "tel": "06 63 09 94 61",
+  "note": null,
+  "avis": null,
+  "email": "hbledi@yahoo.fr",
+  "place_id": null,
+  "horaires": [
+    "8-18",
+    "8-18",
+    "8-18",
+    "8-18",
+    "8-18",
+    "F",
+    "F"
+  ],
+  "intro": "Gaztherm intervient à Saint-Denis et dans les environs pour l'installation, l'entretien et le dépannage de votre chauffage et de votre plomberie. Devis gratuit, travail soigné."
+}

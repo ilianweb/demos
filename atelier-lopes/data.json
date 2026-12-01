@@ -1,0 +1,23 @@
+{
+  "slug": "atelier-lopes",
+  "nom": "L'Atelier Lopes",
+  "type": "chauffage",
+  "commune": "Saint-Germain-en-Laye",
+  "dep": "78",
+  "adresse": "10 Rue des Joueries, 78100 Saint-Germain-en-Laye",
+  "tel": "01 34 51 22 64",
+  "note": null,
+  "avis": null,
+  "email": "latelierlopes@yahoo.fr",
+  "place_id": "ChIJR3CIDi6I5kcRNEC7Ekmp2MA",
+  "horaires": [
+    "8-18",
+    "8-18",
+    "8-18",
+    "8-18",
+    "8-18",
+    "F",
+    "F"
+  ],
+  "intro": "L'Atelier Lopes intervient à Saint-Germain-en-Laye et dans les environs pour l'installation, l'entretien et le dépannage de votre chauffage et de votre plomberie. Devis gratuit, travail soigné."
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "ms-chauffage",
+  "nom": "MS Chauffage",
+  "type": "chauffage",
+  "commune": "Sartrouville",
+  "dep": "78",
+  "adresse": "53 Rue Guy de Maupassant, 78500 Sartrouville",
+  "tel": "06 71 76 89 53",
+  "note": "5,0",
+  "avis": 25,
+  "email": "mschauffage78@gmail.com",
+  "place_id": "ChIJG9sUNhRh5kcRLZFbpZunaIw",
+  "horaires": [
+    "7:30-18:30",
+    "7:30-18:30",
+    "7:30-18:30",
+    "7:30-18:30",
+    "7:30-18:30",
+    "7:30-18:30",
+    "F"
+  ],
+  "intro": "Mickaël et son équipe remplacent chaudières et pompes à chaleur, rénovent les salles de bain et dépannent la plomberie, à Sartrouville et dans la boucle de Seine.",
+  "accroche_mail": "25 avis à 5 étoiles, et vos clients parlent tous de Mickaël et de son équipe"
+}

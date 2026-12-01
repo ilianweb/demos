@@ -1,0 +1,23 @@
+{
+  "slug": "rtb-champigny",
+  "nom": "Rénovation Technique Bâtiment",
+  "type": "renov",
+  "commune": "Champigny-sur-Marne",
+  "dep": "94",
+  "adresse": "Champigny-sur-Marne (94)",
+  "tel": "06 99 45 45 30",
+  "note": null,
+  "avis": null,
+  "email": "mp.rtbat@gmail.com",
+  "place_id": null,
+  "horaires": [
+    "8-18",
+    "8-18",
+    "8-18",
+    "8-18",
+    "8-18",
+    "F",
+    "F"
+  ],
+  "intro": "Rénovation Technique Bâtiment rénove votre logement à Champigny-sur-Marne et alentours : salles de bain, plomberie, finitions. Un seul interlocuteur, du devis à la fin du chantier."
+}

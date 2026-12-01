@@ -1,0 +1,23 @@
+{
+  "slug": "ets-bessac",
+  "nom": "Établissements Bessac",
+  "type": "chauffage",
+  "commune": "Villiers-sur-Marne",
+  "dep": "94",
+  "adresse": "Villiers-sur-Marne (94)",
+  "tel": "01 73 74 65 16",
+  "note": null,
+  "avis": null,
+  "email": "ets.bessac@gmail.com",
+  "place_id": null,
+  "horaires": [
+    "8-18",
+    "8-18",
+    "8-18",
+    "8-18",
+    "8-18",
+    "F",
+    "F"
+  ],
+  "intro": "Établissements Bessac intervient à Villiers-sur-Marne et dans les environs pour l'installation, l'entretien et le dépannage de votre chauffage et de votre plomberie. Devis gratuit, travail soigné."
+}

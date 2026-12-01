@@ -1,0 +1,23 @@
+{
+  "slug": "ecoflamme",
+  "nom": "Ecoflamme",
+  "type": "poele",
+  "commune": "Soindres",
+  "dep": "78",
+  "adresse": "Soindres (78)",
+  "tel": "01 30 98 00 84",
+  "note": null,
+  "avis": null,
+  "email": "godin.mantes@gmail.com",
+  "place_id": null,
+  "horaires": [
+    "8-18",
+    "8-18",
+    "8-18",
+    "8-18",
+    "8-18",
+    "F",
+    "F"
+  ],
+  "intro": "Ecoflamme conseille et installe poêles à bois, poêles à granulés, inserts et cheminées autour de Soindres, du choix du modèle jusqu'au premier allumage."
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "sylvain-duyck",
+  "nom": "Sylvain Duyck",
+  "type": "chauffage",
+  "commune": "Rueil-Malmaison",
+  "dep": "92",
+  "adresse": "Rueil-Malmaison (92)",
+  "tel": "06 58 24 42 25",
+  "note": null,
+  "avis": null,
+  "email": "sylvainduyck@hotmail.com",
+  "place_id": null,
+  "horaires": [
+    "8-18",
+    "8-18",
+    "8-18",
+    "8-18",
+    "8-18",
+    "F",
+    "F"
+  ],
+  "intro": "Sylvain Duyck intervient à Rueil-Malmaison et dans les environs pour l'installation, l'entretien et le dépannage de votre chauffage et de votre plomberie. Devis gratuit, travail soigné."
+}

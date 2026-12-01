@@ -1,0 +1,23 @@
+{
+  "slug": "gfp-gaz",
+  "nom": "GFP Gaz",
+  "type": "chauffage",
+  "commune": "Vauréal",
+  "dep": "95",
+  "adresse": "Vauréal (95)",
+  "tel": "01 30 30 60 46",
+  "note": null,
+  "avis": null,
+  "email": "gfp.gaz@gmail.com",
+  "place_id": null,
+  "horaires": [
+    "8-18",
+    "8-18",
+    "8-18",
+    "8-18",
+    "8-18",
+    "F",
+    "F"
+  ],
+  "intro": "GFP Gaz intervient à Vauréal et dans les environs pour l'installation, l'entretien et le dépannage de votre chauffage et de votre plomberie. Devis gratuit, travail soigné."
+}

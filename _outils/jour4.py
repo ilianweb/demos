@@ -1,0 +1,92 @@
+# Prospects « mail » du mardi 01/12 après-midi — Île-de-France (78, 91, 92, 93, 94, 95, 77)
+# Email public : annuaire Hello Watt. Note, adresse, horaires : fiche Google Maps quand elle existe.
+# Sans fiche Google trouvée : note=None (la démo affiche « Devis gratuit » au lieu des avis).
+
+SEM = ["8-18"] * 5 + ["F", "F"]
+
+INTROS = {
+    "chauffage": "{nom} intervient à {commune} et dans les environs pour l'installation, l'entretien et le dépannage de votre chauffage et de votre plomberie. Devis gratuit, travail soigné.",
+    "plomb": "{nom} intervient vite à {commune} et alentours : fuites, débouchage, chauffe-eau, sanitaires et salles de bain. Devis gratuit.",
+    "elec": "{nom} réalise vos installations électriques, mises aux normes et dépannages à {commune} et dans les environs. Devis gratuit.",
+    "poele": "{nom} conseille et installe poêles à bois, poêles à granulés, inserts et cheminées autour de {commune}, du choix du modèle jusqu'au premier allumage.",
+    "renov": "{nom} rénove votre logement à {commune} et alentours : salles de bain, plomberie, finitions. Un seul interlocuteur, du devis à la fin du chantier.",
+    "renov_energie": "{nom} accompagne votre rénovation énergétique autour de {commune} : pompe à chaleur, isolation, chauffe-eau thermodynamique, aides comprises.",
+    "clim": "{nom} installe climatisations réversibles et pompes à chaleur autour de {commune} : étude, pose propre et mise en service.",
+}
+
+def sans_fiche(slug, nom, type, commune, dep, tel, email, adresse=None, horaires=SEM, place_id=None):
+    return dict(slug=slug, nom=nom, type=type, commune=commune, dep=dep, adresse=adresse or f"{commune} ({dep})",
+                tel=tel, note=None, avis=None, email=email, place_id=place_id, horaires=horaires,
+                intro=INTROS[type].format(nom=nom, commune=commune))
+
+PROSPECTS = [
+    # --- Avec fiche Google et bons avis ---
+    dict(slug="climatech-plus", nom="Climatech Plus", type="clim", commune="Rueil-Malmaison", dep="92",
+         adresse="9 Av. Alexandre Maistrasse, 92500 Rueil-Malmaison", tel="01 71 25 41 06", note="4,8", avis=117,
+         email="climatech92@gmail.com", place_id="ChIJE-1I_EJl5kcRVbPGd2mnN78", horaires=["9-19"] * 5 + ["F", "F"],
+         intro="Climatisation multi-split et pompes à chaleur, posées en une journée avec des finitions discrètes. M. Adjal vous conseille et suit votre dossier jusqu'à l'entretien.",
+         accroche_mail="vos clients saluent les finitions discrètes et le suivi de M. Adjal"),
+    dict(slug="ms-chauffage", nom="MS Chauffage", type="chauffage", commune="Sartrouville", dep="78",
+         adresse="53 Rue Guy de Maupassant, 78500 Sartrouville", tel="06 71 76 89 53", note="5,0", avis=25,
+         email="mschauffage78@gmail.com", place_id="ChIJG9sUNhRh5kcRLZFbpZunaIw", horaires=["7:30-18:30"] * 6 + ["F"],
+         intro="Mickaël et son équipe remplacent chaudières et pompes à chaleur, rénovent les salles de bain et dépannent la plomberie, à Sartrouville et dans la boucle de Seine.",
+         accroche_mail="25 avis à 5 étoiles, et vos clients parlent tous de Mickaël et de son équipe"),
+    dict(slug="ets-rafignon", nom="Ets Rafignon", type="chauffage", commune="Sartrouville", dep="78",
+         adresse="18 Rue du Président Roosevelt, 78500 Sartrouville", tel="01 39 57 75 52", note="4,6", avis=69,
+         email="etsrafignon@gmail.com", place_id="ChIJ244voSxi5kcR1ElTQbSdOng", horaires=["8-17:30"] * 4 + ["8-12", "F", "F"],
+         accroche="Plomberie, chauffage et salles de bain, certifiés RGE",
+         intro="Frédéric Rafignon et son équipe interviennent à Sartrouville, du dépannage de chaudière à la rénovation complète de salle de bain, avec des finitions soignées.",
+         accroche_mail="un client raconte que Fred a trouvé la solution là où d'autres avaient échoué"),
+    dict(slug="au-coin-du-feu", nom="Au Coin du Feu", type="poele", commune="Sartrouville", dep="78",
+         adresse="70 Rue Massenet, 78500 Sartrouville", tel="06 35 53 32 23", note="4,8", avis=57,
+         email="au-coin-du-feu-78500@hotmail.fr", place_id="ChIJ6Y2yZYNh5kcRVEtk4UBkeh4", horaires=SEM,
+         intro="Poêles à bois et à granulés, inserts et cheminées : conseil sur le modèle, aide au financement, pose soignée et chantier laissé propre.",
+         accroche_mail="vos clients parlent de chantiers laissés impeccables après la pose"),
+    dict(slug="reabil", nom="Reabil", type="renov_energie", commune="Vitry-sur-Seine", dep="94",
+         adresse="5 Av. Anatole France, 94400 Vitry-sur-Seine", tel="01 80 91 90 95", note="5,0", avis=57,
+         email="reabil@yahoo.com", place_id="ChIJMzQvpm9z5kcRR3OR6zQ5ZDI", horaires=["8:30-20"] * 6 + ["F"],
+         intro="Isolation thermique par l'extérieur, pompe à chaleur, ventilation : Reabil, certifiée RGE, mène votre rénovation énergétique, de la maison à la copropriété, avec un interlocuteur unique.",
+         accroche_mail="57 avis à 5 étoiles, jusqu'à l'isolation d'une copropriété entière"),
+    dict(slug="vasypac", nom="Vasypac", type="clim", commune="Émerainville", dep="77",
+         adresse="35 Bd de Beaubourg, 77184 Émerainville", tel="07 51 98 51 83", note="5,0", avis=6,
+         email="vasypac20@gmail.com", place_id="ChIJBSPT3igP5kcRnDwkLlq09sg", horaires=["9-18"] * 5 + ["9-16", "F"],
+         intro="Pompes à chaleur et climatisation à Émerainville et dans tout l'est parisien : étude, pose et mise en service.",
+         accroche_mail="vous n'avez que des avis à 5 étoiles sur Google"),
+    dict(slug="clareau-mogentale", nom="Clar'Eau Mogentale", type="chauffage", commune="Le Pecq", dep="78",
+         adresse="6 Rue Jean Pierre Ramain, 78230 Le Pecq", tel="01 39 73 37 55", note="4,4", avis=13,
+         email="clareau-teixeira@hotmail.com", place_id="ChIJ83r62X1i5kcRYx_gwH3M0Ws", horaires=["9-18"] * 5 + ["F", "F"],
+         intro="Entretien de chaudière, dépannage, rénovation de salles de bain : M. Teixeira et son équipe ont repris la société Mogentale du Pecq, avec la même exigence.",
+         accroche_mail="vos clients saluent les conseils de M. Teixeira pour leurs salles de bain"),
+    dict(slug="pac-clim-renov", nom="PAC-Clim Renov", type="clim", commune="Vaux-le-Pénil", dep="77",
+         adresse="165 Rue Foch, 77000 Vaux-le-Pénil", tel="01 64 39 98 35", note="4,2", avis=34,
+         email="pacrenov@gmail.com", place_id="ChIJkVvO6Uv75UcRVwuvbyjTV5g", horaires=SEM,
+         intro="Remplacement de chaudière fioul par une pompe à chaleur, climatisation réversible : PAC-Clim Renov installe et assure le suivi autour de Melun.",
+         accroche_mail="vos clients racontent le remplacement de leur chaudière fioul par une pompe à chaleur"),
+
+    # --- Sans fiche Google trouvée (ou presque sans avis) ---
+    sans_fiche("gaztherm", "Gaztherm", "chauffage", "Saint-Denis", "93", "06 63 09 94 61", "hbledi@yahoo.fr"),
+    sans_fiche("pcs-saint-denis", "Plomberie Chauffage Sanitaire", "chauffage", "Saint-Denis", "93", "01 72 40 83 17", "pcs74@hotmail.fr"),
+    sans_fiche("cdl-chauffage", "CDL Chauffage", "chauffage", "Noisy-le-Grand", "93", "01 43 04 40 33", "cdl-chauffage@orange.fr"),
+    sans_fiche("confort-et-chauffe", "Confort et Chauffe", "chauffage", "Noisy-le-Grand", "93", "01 43 03 39 27", "confortetchauffe@orange.fr"),
+    sans_fiche("ets-bessac", "Établissements Bessac", "chauffage", "Villiers-sur-Marne", "94", "01 73 74 65 16", "ets.bessac@gmail.com"),
+    sans_fiche("rtb-champigny", "Rénovation Technique Bâtiment", "renov", "Champigny-sur-Marne", "94", "06 99 45 45 30", "mp.rtbat@gmail.com"),
+    sans_fiche("phenix-energie", "Phenix Énergie", "renov_energie", "Lognes", "77", "07 51 45 56 21", "energiephenix@gmail.com",
+               adresse="1 Rue des Campanules, 77185 Lognes", horaires=["9-19"] * 5 + ["F", "F"], place_id="ChIJ3b-H_EwF5kcR2GSqrDPwbh0"),
+    sans_fiche("ets-herblot", "Établissements Herblot", "chauffage", "Colombes", "92", "01 41 19 98 05", "mts-herblot@orange.fr",
+               adresse="124 Rue Denis Papin, 92700 Colombes", horaires=["8-19"] * 6 + ["F"], place_id="ChIJZUurpL5l5kcRinvsxB_76MY"),
+    sans_fiche("ecoflamme", "Ecoflamme", "poele", "Soindres", "78", "01 30 98 00 84", "godin.mantes@gmail.com"),
+    sans_fiche("serc-soindres", "SERC", "chauffage", "Soindres", "78", "01 34 97 72 72", "sarlserc@wanadoo.fr"),
+    sans_fiche("jb-plombier", "JB Plombier Chauffagiste", "chauffage", "Mantes-la-Ville", "78", "07 51 57 32 81", "belizaire1000@yahoo.fr"),
+    sans_fiche("energeia", "Energeia Plomberie Chauffage", "chauffage", "Verrières-le-Buisson", "91", "06 23 61 06 76", "am.energeia@gmail.com"),
+    sans_fiche("goseven", "Goseven Plomberie", "chauffage", "Melun", "77", "06 67 98 85 16", "societegoseven@gmail.com"),
+    sans_fiche("atelier-lopes", "L'Atelier Lopes", "chauffage", "Saint-Germain-en-Laye", "78", "01 34 51 22 64", "latelierlopes@yahoo.fr",
+               adresse="10 Rue des Joueries, 78100 Saint-Germain-en-Laye", place_id="ChIJR3CIDi6I5kcRNEC7Ekmp2MA"),
+    sans_fiche("as-therm", "As-Therm", "chauffage", "Saint-Germain-en-Laye", "78", "09 61 42 69 97", "as-therm@orange.fr"),
+    sans_fiche("mjf-chauffage", "MJF Chauffage Renouvelable", "chauffage", "Saint-Germain-en-Laye", "78", "01 34 60 30 82", "mjf-carlos@hotmail.fr"),
+    sans_fiche("rapid-plomberie", "Rapid Plomberie", "plomb", "Le Vésinet", "78", "06 89 66 46 78", "rapidplomberie.sas@gmail.com"),
+    sans_fiche("elite-elec", "Elite Elec", "elec", "Le Pecq", "78", "01 39 76 20 11", "elite-elec@hotmail.fr"),
+    sans_fiche("sylvain-duyck", "Sylvain Duyck", "chauffage", "Rueil-Malmaison", "92", "06 58 24 42 25", "sylvainduyck@hotmail.com"),
+    sans_fiche("ferral", "Ferral", "chauffage", "Nanterre", "92", "01 47 29 84 15", "ferral@free.fr"),
+    sans_fiche("gfp-gaz", "GFP Gaz", "chauffage", "Vauréal", "95", "01 30 30 60 46", "gfp.gaz@gmail.com"),
+    sans_fiche("rp-plomberie", "RP Plomberie", "chauffage", "Nanteuil-lès-Meaux", "77", "01 60 23 24 62", "rp.plomberie@gmail.com"),
+]

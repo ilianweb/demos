@@ -300,7 +300,16 @@ def render(p):
     team = "".join(f'<div class="mb"><div class="av">{svg(AVATAR)}</div><b>Prénom</b><span>{e(pr["role"])}</span></div>' for _ in range(2))
     rows = "".join(f"<tr><td>{e(j)}</td><td>{e(v)}</td></tr>" for j, v in horaires(p["horaires"]))
     bk, bt, bp = pr["book"]
-    note, nb = p["note"], p["avis"]
+    note, nb = p.get("note"), p.get("avis")
+    if note:
+        stats12 = f'<div><b><i>★</i> {e(note)}</b><span>Note Google</span></div>\n    <div><b>{nb}</b><span>Avis clients</span></div>'
+        avis_bloc = (f'<p class="kick">Avis clients</p>\n    <div class="big">{e(note)}</div>\n    <div class="st">★★★★★</div>\n'
+                     f'    <p>Note moyenne sur {nb} avis Google</p>\n    <div class="ctas"><a class="btn dark" href="{e(avis_url)}">Lire les avis sur Google</a></div>')
+    else:
+        stats12 = '<div><b>Gratuit</b><span>Devis</span></div>\n    <div><b>Rapide</b><span>Intervention</span></div>'
+        avis_bloc = ('<p class="kick">Avis clients</p>\n    <h2>Ils nous ont fait confiance</h2>\n'
+                     '    <p>Vos avis clients s\'afficheront ici, avec le lien pour en laisser un nouveau.</p>\n'
+                     f'    <div class="ctas"><a class="btn dark" href="tel:{tel_uri}">Demander un devis</a></div>')
 
     return f"""<!DOCTYPE html>
 <html lang="fr">
@@ -332,8 +341,7 @@ def render(p):
 
 <div class="wrap">
   <div class="stats rv">
-    <div><b><i>★</i> {e(note)}</b><span>Note Google</span></div>
-    <div><b>{nb}</b><span>Avis clients</span></div>
+    {stats12}
     <div><b>{e(ville)}</b><span>Ville</span></div>
   </div>
 </div>
@@ -394,11 +402,7 @@ def render(p):
 
 <section>
   <div class="wrap rv rev">
-    <p class="kick">Avis clients</p>
-    <div class="big">{e(note)}</div>
-    <div class="st">★★★★★</div>
-    <p>Note moyenne sur {nb} avis Google</p>
-    <div class="ctas"><a class="btn dark" href="{e(avis_url)}">Lire les avis sur Google</a></div>
+    {avis_bloc}
   </div>
 </section>
 

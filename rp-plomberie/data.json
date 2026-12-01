@@ -1,0 +1,23 @@
+{
+  "slug": "rp-plomberie",
+  "nom": "RP Plomberie",
+  "type": "chauffage",
+  "commune": "Nanteuil-lès-Meaux",
+  "dep": "77",
+  "adresse": "Nanteuil-lès-Meaux (77)",
+  "tel": "01 60 23 24 62",
+  "note": null,
+  "avis": null,
+  "email": "rp.plomberie@gmail.com",
+  "place_id": null,
+  "horaires": [
+    "8-18",
+    "8-18",
+    "8-18",
+    "8-18",
+    "8-18",
+    "F",
+    "F"
+  ],
+  "intro": "RP Plomberie intervient à Nanteuil-lès-Meaux et dans les environs pour l'installation, l'entretien et le dépannage de votre chauffage et de votre plomberie. Devis gratuit, travail soigné."
+}
