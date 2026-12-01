@@ -1,0 +1,22 @@
+{
+  "slug": "french-touch-taverny",
+  "nom": "French Touch",
+  "type": "coiffeur_f",
+  "commune": "Taverny",
+  "adresse": "57 Rue des Lilas, 95150 Taverny",
+  "tel": "01 30 26 97 30",
+  "note": "4,8",
+  "avis": 233,
+  "place_id": "ChIJ-wrTZV9n5kcRbjUuKtsGXx8",
+  "horaires": [
+    "9-18",
+    "9-13,14-19",
+    "9-18",
+    "9-19",
+    "9-19",
+    "9-18",
+    "F"
+  ],
+  "accroche": "Couleur, ombré, chignons et cheveux bouclés",
+  "intro": "Maud et Paola : mèches rattrapées, ombré, ondulations, chignons de dernière minute, et un vrai savoir-faire pour les cheveux bouclés. 233 avis à 4,8."
+}

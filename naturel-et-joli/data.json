@@ -1,0 +1,36 @@
+{
+  "slug": "naturel-et-joli",
+  "nom": "Naturel et joli",
+  "type": "institut",
+  "commune": "Taverny",
+  "adresse": "257 Rue de Paris, 95150 Taverny",
+  "tel": "07 61 16 93 08",
+  "note": "5,0",
+  "avis": 42,
+  "place_id": "ChIJfQRI43ld5kcRIr7XrMLpL8E",
+  "horaires": [
+    "9-20",
+    "9-20",
+    "9-20",
+    "9-20",
+    "9-20",
+    "9-20",
+    "F"
+  ],
+  "accroche": "Massages, bien-être et beauté",
+  "intro": "Vanessa vous reçoit dans un institut très propre et ponctuel : massages, Tui Na, ventouses pour les jambes lourdes, épilation, ongles et sourcils. Ouvert jusqu'à 20h.",
+  "services": [
+    [
+      "Massages & Tui Na",
+      "Détente profonde et regain d'énergie."
+    ],
+    [
+      "Jambes légères",
+      "Ventouses et soins contre la rétention d'eau."
+    ],
+    [
+      "Épilation, ongles & sourcils",
+      "Tous les soins beauté au même endroit."
+    ]
+  ]
+}

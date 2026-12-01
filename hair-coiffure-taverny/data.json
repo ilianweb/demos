@@ -1,0 +1,37 @@
+{
+  "slug": "hair-coiffure-taverny",
+  "nom": "Hair Coiffure",
+  "type": "coiffeur_f",
+  "commune": "Taverny",
+  "adresse": "6 Pl. des 7 Fontaines, 95150 Taverny",
+  "tel": "01 34 18 18 48",
+  "note": "4,7",
+  "avis": 107,
+  "place_id": "ChIJnSUIg_Bd5kcRFtPDrivMLx8",
+  "horaires": [
+    "F",
+    "9-12,13:30-19",
+    "9-12,13:30-19",
+    "10-20",
+    "9-19",
+    "9-18",
+    "F"
+  ],
+  "metier": "Salon de coiffure mixte",
+  "accroche": "Coupe, couleur, extensions et barbier",
+  "intro": "Valérie, Christelle et Clémence vous accueillent place des 7 Fontaines : coupes, mèches, extensions pour plus de longueur et de volume, et un coin barbier pour les hommes.",
+  "services": [
+    [
+      "Coupe & couleur",
+      "Coupe, mèches, balayage, conseils personnalisés."
+    ],
+    [
+      "Extensions",
+      "Longueur et volume, pour un effet naturel."
+    ],
+    [
+      "Corner homme",
+      "Coupe ajustée et barbe taillée."
+    ]
+  ]
+}

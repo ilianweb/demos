@@ -1,0 +1,37 @@
+{
+  "slug": "le-madison-taverny",
+  "nom": "Le Madison",
+  "type": "resto",
+  "commune": "Taverny",
+  "adresse": "204 Rue de Paris, 95150 Taverny",
+  "tel": "01 39 60 04 91",
+  "note": "4,1",
+  "avis": 356,
+  "place_id": "ChIJMTFL14xd5kcR05gyUfTkWcY",
+  "horaires": [
+    "7-21",
+    "7-21",
+    "7-21",
+    "7-21",
+    "7-21",
+    "7-21",
+    "8-14"
+  ],
+  "metier": "Brasserie",
+  "accroche": "Brasserie, plat du jour et bar, au centre de Taverny",
+  "intro": "Une brasserie propre et chaleureuse au cœur de Taverny : carte variée, plat du jour toujours bon, belle sélection de vins, service rapide. Pensez à réserver le midi.",
+  "services": [
+    [
+      "Le midi",
+      "Plat du jour et carte de brasserie."
+    ],
+    [
+      "Café & bar",
+      "Dès 7h, et une belle carte de vins."
+    ],
+    [
+      "Service rapide",
+      "Idéal pour la pause déjeuner."
+    ]
+  ]
+}

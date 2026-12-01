@@ -1,0 +1,37 @@
+{
+  "slug": "yakamoz-taverny",
+  "nom": "Yakamoz",
+  "type": "resto_turc",
+  "commune": "Taverny",
+  "adresse": "113 Rue de Beauchamp, 95150 Taverny",
+  "tel": "01 39 97 54 92",
+  "note": "4,6",
+  "avis": 243,
+  "place_id": "ChIJ986NoA1d5kcROBv_T3hR2xo",
+  "horaires": [
+    "11:30-15,18-21",
+    "11:30-15,18-21",
+    "11:30-15,18-21",
+    "11:30-15,18-21",
+    "11:30-15,18-21:30",
+    "11:30-21:30",
+    "F"
+  ],
+  "metier": "Kebab & grillades",
+  "accroche": "Kebab, grillades et ambiance familiale",
+  "intro": "Une ambiance familiale, des assiettes bien servies et de la sauce à volonté : le kebab de la rue de Beauchamp, sur place ou à emporter.",
+  "services": [
+    [
+      "Kebab & sandwichs",
+      "Viande grillée, pain frais, sauces maison."
+    ],
+    [
+      "Assiettes",
+      "Bien garnies, pour les grosses faims."
+    ],
+    [
+      "À emporter",
+      "Appelez, c'est prêt quand vous arrivez."
+    ]
+  ]
+}

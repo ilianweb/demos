@@ -1,0 +1,36 @@
+{
+  "slug": "atelier-ac-taverny",
+  "nom": "L'atelier A&C",
+  "type": "coiffeur_f",
+  "commune": "Taverny",
+  "adresse": "215 Rue d'Herblay, 95150 Taverny",
+  "tel": "01 72 53 34 99",
+  "note": "4,9",
+  "avis": 118,
+  "place_id": "ChIJr-piZDJn5kcRVBKEgughcOs",
+  "horaires": [
+    "F",
+    "9-18",
+    "9-18",
+    "F",
+    "9-18",
+    "9-17",
+    "F"
+  ],
+  "accroche": "Coupe, couleur et coiffures de mariée",
+  "intro": "Amel et Caroline, perfectionnistes et toujours de bon conseil : coupes, rattrapages de couleur, et coiffures de mariée pour vous et vos témoins le jour J.",
+  "services": [
+    [
+      "Coupe & brushing",
+      "Une coupe qui vous ressemble, même après un raté ailleurs."
+    ],
+    [
+      "Couleur & mèches",
+      "Balayage, rattrapage, patine."
+    ],
+    [
+      "Mariées",
+      "Essai puis coiffure de la mariée et de ses proches."
+    ]
+  ]
+}

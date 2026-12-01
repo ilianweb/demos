@@ -1,0 +1,37 @@
+{
+  "slug": "o-dona-maria",
+  "nom": "O Dona Maria",
+  "type": "resto",
+  "commune": "Taverny",
+  "adresse": "192 Rue de Paris, 95150 Taverny",
+  "tel": "07 83 21 72 22",
+  "note": "4,7",
+  "avis": 57,
+  "place_id": "ChIJlfhtQ6dd5kcRGaZLxPjXwnc",
+  "horaires": [
+    "F",
+    "11-22:30",
+    "11-22:30",
+    "11-22:30",
+    "11-22:30",
+    "11-22:30",
+    "11-15"
+  ],
+  "metier": "Restaurant portugais",
+  "accroche": "Cuisine portugaise, généreuse comme là-bas",
+  "intro": "Picanha tendre, entrées à partager, portions généreuses comme au Portugal : un restaurant accueillant, parfait pour les repas de famille du dimanche midi.",
+  "services": [
+    [
+      "Grillades",
+      "Picanha, poulet, viandes cuites comme vous l'aimez."
+    ],
+    [
+      "Entrées à partager",
+      "Pour commencer à plusieurs."
+    ],
+    [
+      "Repas de famille",
+      "Réservez pour vos tablées du week-end."
+    ]
+  ]
+}

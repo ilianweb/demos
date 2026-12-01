@@ -1,0 +1,37 @@
+{
+  "slug": "la-mia-lotta",
+  "nom": "La Mia Lotta",
+  "type": "resto_italien",
+  "commune": "Taverny",
+  "adresse": "25 Av. de la Gare, 95150 Taverny",
+  "tel": "09 52 87 66 52",
+  "note": "4,0",
+  "avis": 873,
+  "place_id": "ChIJOWk9R_Nd5kcR9A1gUahLjZ0",
+  "horaires": [
+    "12-14:30,19-22:30",
+    "12-14:30,19-22:30",
+    "12-14:30,19-22:30",
+    "12-14:30,19-22:30",
+    "12-14:30,19-23",
+    "12-14:30,19-23",
+    "12-14:30,18:30-22:30"
+  ],
+  "metier": "Restaurant italien",
+  "accroche": "Restaurant italien et brunch, près de la gare",
+  "intro": "Plus de 870 avis : une cuisine italienne copieuse, une mozzarella qui fait parler d'elle et une équipe aux petits soins, à deux pas de la gare de Taverny.",
+  "services": [
+    [
+      "Pizzas & pâtes",
+      "Recettes italiennes, portions généreuses."
+    ],
+    [
+      "Antipasti",
+      "Mozzarella, burrata et assiettes à partager."
+    ],
+    [
+      "Brunch",
+      "Le week-end, pour prendre son temps."
+    ]
+  ]
+}
