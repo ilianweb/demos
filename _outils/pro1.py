@@ -131,7 +131,7 @@ PROSPECTS = [
     P("assu-r", "Assu'R", "Amel", "Cabinet de courtage en assurance", "assurance", "Le Perreux-sur-Marne", "94", "01 41 80 97 42", "5,0", 110,
       "ChIJdV_HnO0N5kcR5lzQMVkReNE", W("9-13,14-18", "10-15"), ["Accueil chaleureux", "Assurance pro", "Moins cher qu'avant"],
       "Particuliers et entreprises : nous comparons les assureurs et vous trouvons une couverture adaptée, souvent moins chère.",
-      "110 avis à 5 étoiles, et vos clients parlent tous de l'accueil d'Amel",
+      "110 avis à 5 étoiles, et vos clients parlent tous de votre accueil",
       appel="Appeler le cabinet"),
 
     # ---------- Consultants indépendants ----------
