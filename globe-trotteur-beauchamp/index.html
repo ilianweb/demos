@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Le Globe-Trotteur Cuisine · Restaurant à Beauchamp</title>
+<meta name="description" content="Le Globe-Trotteur Cuisine, Restaurant à Beauchamp. 1 Av. Alexandre Dumas, 95250 Beauchamp. Tél. 06 34 07 31 55.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#201812">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--c:#d27a3a;--ca:rgba(210,122,58,0.45);--cb:rgba(210,122,58,0.22);--f:#201812;--bg:#f7f5f1;--t:#1c1c1c;--m:#6b6b6b;--h:Manrope,Inter,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--t);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3{font-family:var(--h);letter-spacing:-.01em}
+.demo{background:#0b0b0b;color:#cfcfcf;font-size:12px;text-align:center;padding:7px 12px}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}
+
+/* En-tête */
+header{position:relative;overflow:hidden;background:var(--f);color:#fff;padding:70px 22px 96px;text-align:center;isolation:isolate}
+header::before{content:"";position:absolute;inset:-20%;z-index:-2;background:
+ radial-gradient(45% 40% at 12% 8%,var(--ca),transparent 70%),
+ radial-gradient(40% 45% at 95% 90%,var(--cb),transparent 70%)}
+header::after{content:"";position:absolute;inset:0;z-index:-1;opacity:.5;
+ background-image:radial-gradient(rgba(255,255,255,.14) 1px,transparent 1.2px);background-size:22px 22px;
+ -webkit-mask-image:linear-gradient(to bottom,#000 10%,transparent 85%);mask-image:linear-gradient(to bottom,#000 10%,transparent 85%)}
+.emb{width:74px;height:74px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;
+ background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);box-shadow:0 0 0 8px rgba(255,255,255,.03)}
+.emb svg{width:34px;height:34px;stroke:var(--c);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.tag{display:inline-block;color:var(--c);font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+h1{font-size:clamp(38px,9vw,64px);line-height:1.05;margin:12px 0 12px;font-weight:800}
+.acc{font-size:clamp(17px,4.4vw,20px);opacity:.82;max-width:520px;margin:0 auto}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:15px;padding:14px 22px;border-radius:12px;
+ background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.22);transition:transform .15s,background .15s}
+.btn:active{transform:scale(.97)}
+.btn.main{background:var(--c);border-color:var(--c);color:#111;box-shadow:0 8px 24px -8px var(--c)}
+.btn.dark{background:var(--f);border-color:var(--f);color:#fff}
+.btn.ghost{background:transparent;color:var(--t);border-color:#d9d4cc}
+
+/* Bandeau chiffres */
+.stats{position:relative;z-index:2;margin:-48px auto 0;max-width:720px;background:#fff;border-radius:18px;
+ box-shadow:0 18px 40px -18px rgba(0,0,0,.25);display:grid;grid-template-columns:repeat(3,1fr);text-align:center;padding:18px 8px}
+.stats div+div{border-left:1px solid #eee}
+.stats b{display:block;font-family:var(--h);font-size:clamp(20px,5.5vw,28px);color:var(--t)}
+.stats b i{font-style:normal;color:var(--c)}
+.stats span{font-size:12px;color:var(--m);text-transform:uppercase;letter-spacing:.06em}
+
+/* Sections */
+section{padding:64px 0}
+.alt{background:#fff}
+.kick{color:var(--c);font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;margin-bottom:8px}
+h2{font-size:clamp(26px,6.5vw,36px);line-height:1.15;margin-bottom:18px}
+.intro{font-size:18px;color:#3a3a3a;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:10px}
+.card{position:relative;background:#fff;border-radius:16px;padding:24px 22px;border:1px solid #ece8e1;transition:transform .2s,box-shadow .2s}
+.alt .card{background:var(--bg)}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px -16px rgba(0,0,0,.25)}
+.num{font-family:var(--h);font-size:14px;font-weight:700;color:var(--c);margin-bottom:10px;display:block}
+.card h3{font-size:19px;margin-bottom:6px}
+.card p{color:var(--m);font-size:15px}
+
+/* Galerie */
+.gal{display:grid;grid-template-columns:repeat(2,1fr);grid-auto-rows:150px;gap:10px;margin-top:10px}
+.gal figure{position:relative;border-radius:14px;overflow:hidden;background:var(--f);display:grid;place-items:center}
+.gal figure:first-child{grid-row:span 2}
+.gal figure::before{content:"";position:absolute;inset:0;background:radial-gradient(80% 70% at 20% 0%,var(--ca),transparent 70%),
+ repeating-linear-gradient(135deg,rgba(255,255,255,.04) 0 2px,transparent 2px 14px)}
+.gal svg{position:relative;width:36px;height:36px;stroke:var(--c);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;opacity:.9}
+.gal figcaption{position:absolute;left:12px;bottom:10px;color:#fff;font-size:13px;font-weight:600}
+.gal figcaption small{display:block;font-weight:400;opacity:.65;font-size:11px}
+/* vraies photos */
+.gal figure.p::before{display:none}.gal img,.av img{width:100%;height:100%;object-fit:cover;border-radius:inherit}.av.p{overflow:hidden}
+.gal figure:last-child{grid-column:span 2}
+@media(min-width:700px){.gal{grid-template-columns:repeat(3,1fr);grid-auto-rows:190px}}
+
+/* Équipe */
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:10px;margin-top:10px}
+.mb{text-align:center;background:var(--bg);border-radius:16px;padding:20px 8px}
+.av{width:70px;height:70px;margin:0 auto 12px;border-radius:50%;background:var(--f);display:grid;place-items:center;border:3px solid var(--c)}
+.av svg{width:34px;height:34px;stroke:rgba(255,255,255,.75);fill:none;stroke-width:1.5}
+.mb b{display:block;font-family:var(--h);font-size:16px}
+.mb span{font-size:14px;color:var(--m)}
+
+/* Bloc réservation / contact */
+.book{position:relative;overflow:hidden;background:var(--f);color:#fff;border-radius:22px;padding:40px 26px;text-align:center;isolation:isolate}
+.book::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(60% 80% at 100% 0%,var(--ca),transparent 70%),radial-gradient(50% 70% at 0% 100%,var(--cb),transparent 70%)}
+.book h2{color:#fff}
+.book p{opacity:.8;max-width:480px;margin:0 auto}
+.book .ctas{margin-top:24px}
+
+/* Horaires & carte */
+.two{display:grid;gap:22px}
+@media(min-width:760px){.two{grid-template-columns:1fr 1.2fr;align-items:start}}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden;border:1px solid #ece8e1}
+td{padding:14px 18px;border-bottom:1px solid #f0ece6;font-size:15px}
+tr:last-child td{border-bottom:0}
+td:last-child{text-align:right;font-weight:600}
+.addr{font-size:16px;margin-bottom:12px}
+.addr a{color:var(--t);font-weight:600}
+iframe{width:100%;height:300px;border:0;border-radius:16px;box-shadow:0 14px 30px -18px rgba(0,0,0,.3)}
+
+/* Avis */
+.rev{text-align:center}
+.big{font-family:var(--h);font-size:64px;font-weight:800;line-height:1}
+.st{color:var(--c);font-size:26px;letter-spacing:4px;margin:8px 0}
+.rev p{color:var(--m)}
+.rev .ctas{margin-top:20px}
+
+footer{background:#0f0f0f;color:#9a9a9a;text-align:center;font-size:13px;padding:36px 22px 110px;line-height:1.8}
+footer b{color:#fff;font-family:var(--h);font-size:18px;display:block;margin-bottom:6px}
+
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;padding:10px 10px calc(10px + env(safe-area-inset-bottom));
+ background:rgba(15,15,15,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);z-index:9}
+.bar a{flex:1;text-align:center;text-decoration:none;color:#fff;font-weight:600;padding:13px 0;border-radius:10px;background:rgba(255,255,255,.1)}
+.bar a.main{background:var(--c);color:#111}
+@media(min-width:760px){.bar{display:none}footer{padding-bottom:36px}}
+
+/* Apparition au défilement */
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+<script>document.documentElement.className="js"</script>
+</head>
+<body>
+<div class="demo">Aperçu préparé par Ilian Web Express · textes et photos à valider avec vous</div>
+
+<header>
+  <div class="emb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v7a2 2 0 0 0 2 2v11M5 2v5M9 2v5M18 2c-2.2 0-3.5 3-3.5 6.5 0 2.3 1.2 3.5 3.5 3.5v10"/></svg></div>
+  <span class="tag">Restaurant · Beauchamp</span>
+  <h1>Le Globe-Trotteur Cuisine</h1>
+  <p class="acc">Cuisine bistronomique et concerts intimistes</p>
+  <div class="ctas"><a class="btn main" href="tel:+33634073155">Appeler le 06 34 07 31 55</a><a class="btn " href="https://wa.me/33634073155">WhatsApp</a><a class="btn " href="https://www.google.com/maps/dir/?api=1&amp;destination=Le%20Globe-Trotteur%20Cuisine%2C%201%20Av.%20Alexandre%20Dumas%2C%2095250%20Beauchamp">Itinéraire</a></div>
+</header>
+
+<div class="wrap">
+  <div class="stats rv">
+    <div><b><i>★</i> 4,8</b><span>Note Google</span></div>
+    <div><b>117</b><span>Avis clients</span></div>
+    <div><b>Beauchamp</b><span>Ville</span></div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap rv">
+    <p class="kick">Bienvenue</p>
+    <h2>Cuisine bistronomique et concerts intimistes</h2>
+    <p class="intro">Une cuisine bistronomique généreuse, des suggestions de saison et de la viande d&#x27;origine française, servies dans une petite salle feutrée avec du jazz en fond et parfois un concert.</p>
+  </div>
+</section>
+
+<section class="alt" id="services">
+  <div class="wrap rv">
+    <p class="kick">La carte</p>
+    <h2>Ce qu'on vous sert</h2>
+    <div class="grid"><div class="card"><span class="num">01</span><h3>Le midi</h3><p>Menu et suggestions du jour, produits de saison.</p></div><div class="card"><span class="num">02</span><h3>Planches à partager</h3><p>Charcuterie, fromages, fritures, pour l&#x27;apéro.</p></div><div class="card"><span class="num">03</span><h3>Soirées &amp; concerts</h3><p>Anniversaires et soirées en petit comité.</p></div></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap rv">
+    <p class="kick">Galerie</p>
+    <h2>En images</h2>
+    <div class="gal"><figure><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v7a2 2 0 0 0 2 2v11M5 2v5M9 2v5M18 2c-2.2 0-3.5 3-3.5 6.5 0 2.3 1.2 3.5 3.5 3.5v10"/></svg><figcaption>La salle<small>Photo à venir</small></figcaption></figure><figure><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.5"/></svg><figcaption>Plat<small>Photo à venir</small></figcaption></figure><figure><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.5"/></svg><figcaption>Dessert<small>Photo à venir</small></figcaption></figure><figure><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.5"/></svg><figcaption>L&#x27;équipe<small>Photo à venir</small></figcaption></figure></div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap rv">
+    <p class="kick">Équipe</p>
+    <h2>L&#x27;équipe</h2>
+    <div class="team"><div class="mb"><div class="av"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></div><b>Prénom</b><span>Cuisine</span></div><div class="mb"><div class="av"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></div><b>Prénom</b><span>Cuisine</span></div></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap rv">
+    <div class="book"><p class="kick">Réservation</p><h2>Réservez votre table</h2><p>Appelez-nous pour réserver ou passer commande.</p><div class="ctas"><a class="btn main" href="tel:+33634073155">Appeler le 06 34 07 31 55</a><a class="btn " href="https://wa.me/33634073155">Écrire sur WhatsApp</a></div></div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap rv two">
+    <div>
+      <p class="kick">Horaires</p>
+      <h2>Quand nous trouver</h2>
+      <table><tr><td>Lundi</td><td>Fermé</td></tr><tr><td>Mardi – Mercredi</td><td>12h00 – 14h30</td></tr><tr><td>Jeudi – Vendredi</td><td>12h00 – 14h30 · 19h00 – 22h00</td></tr><tr><td>Samedi</td><td>19h00 – 22h00</td></tr><tr><td>Dimanche</td><td>Fermé</td></tr></table>
+    </div>
+    <div>
+      <p class="kick">Adresse</p>
+      <h2>Venir nous voir</h2>
+      <p class="addr">1 Av. Alexandre Dumas, 95250 Beauchamp<br><a href="tel:+33634073155">06 34 07 31 55</a></p>
+      <iframe loading="lazy" src="https://www.google.com/maps?q=Le%20Globe-Trotteur%20Cuisine%2C%201%20Av.%20Alexandre%20Dumas%2C%2095250%20Beauchamp&output=embed" title="Carte"></iframe>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap rv rev">
+    <p class="kick">Avis clients</p>
+    <div class="big">4,8</div>
+    <div class="st">★★★★★</div>
+    <p>Note moyenne sur 117 avis Google</p>
+    <div class="ctas"><a class="btn dark" href="https://www.google.com/maps/search/?api=1&amp;query=Le%20Globe-Trotteur%20Cuisine%2C%201%20Av.%20Alexandre%20Dumas%2C%2095250%20Beauchamp&amp;query_place_id=ChIJkaqy9U1h5kcR7HynXosiyiw">Lire les avis sur Google</a></div>
+  </div>
+</section>
+
+<footer>
+  <b>Le Globe-Trotteur Cuisine</b>
+  1 Av. Alexandre Dumas, 95250 Beauchamp · 06 34 07 31 55<br>
+  Mentions légales : à compléter (raison sociale, SIRET, hébergeur).<br>
+  Site réalisé par Ilian Web Express
+</footer>
+
+<nav class="bar"><a class="main" href="tel:+33634073155">Appeler</a><a href="https://wa.me/33634073155">WhatsApp</a></nav>
+
+<script>
+(function(){var els=document.querySelectorAll(".rv");
+if(!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("in")});return}
+var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:0,rootMargin:"0px 0px -8% 0px"});
+els.forEach(function(e){io.observe(e)})})();
+</script>
+</body>
+</html>

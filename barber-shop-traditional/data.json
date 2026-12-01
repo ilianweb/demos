@@ -1,0 +1,21 @@
+{
+  "slug": "barber-shop-traditional",
+  "nom": "Barber Shop Traditional",
+  "type": "barbier",
+  "commune": "Beauchamp",
+  "adresse": "42 Av. du Général Leclerc, 95250 Beauchamp",
+  "tel": "01 39 97 71 33",
+  "note": "4,1",
+  "avis": 120,
+  "place_id": "ChIJ4zKenlJn5kcRiIZQE4IH1Ak",
+  "horaires": [
+    "F",
+    "9:30-13,14-19:30",
+    "9:30-13,14-19:30",
+    "9:30-13,14-19:30",
+    "9:30-13,14-19:30",
+    "9:30-19",
+    "9:30-16"
+  ],
+  "intro": "Coupe rapide et soignée, avec ou sans rendez-vous, pour les adultes comme pour les enfants, au cœur de Beauchamp. Ouvert jusqu'à 19h30 en semaine."
+}

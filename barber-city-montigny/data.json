@@ -1,0 +1,21 @@
+{
+  "slug": "barber-city-montigny",
+  "nom": "Barber City",
+  "type": "barbier",
+  "commune": "Montigny-lès-Cormeilles",
+  "adresse": "206 Rue du Général de Gaulle, 95370 Montigny-lès-Cormeilles",
+  "tel": "09 54 97 93 49",
+  "note": "4,7",
+  "avis": 377,
+  "place_id": "ChIJv-rN5rZh5kcRa9fwY-9q-gI",
+  "horaires": [
+    "10-20",
+    "10-20",
+    "10-20",
+    "10-20",
+    "10-20",
+    "10-20",
+    "F"
+  ],
+  "intro": "Plus de 370 avis : des dégradés au top, un café offert et une équipe qui met tout le monde à l'aise. Ouvert du lundi au samedi jusqu'à 20h."
+}

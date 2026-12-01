@@ -1,0 +1,37 @@
+{
+  "slug": "cafe-du-marche-beauchamp",
+  "nom": "Café du Marché — Chez Nico",
+  "type": "resto",
+  "commune": "Beauchamp",
+  "adresse": "2 Av. du Général de Gaulle, 95250 Beauchamp",
+  "tel": "01 39 95 11 75",
+  "note": "4,3",
+  "avis": 278,
+  "place_id": "ChIJ3RZKkLJg5kcR5Gtezs3BbK0",
+  "horaires": [
+    "6:30-20",
+    "6:30-23",
+    "6:30-23",
+    "6:30-23",
+    "6:30-23",
+    "6:30-13",
+    "6:30-13:30"
+  ],
+  "metier": "Café-restaurant",
+  "accroche": "Café, restaurant et tapas, près de la gare",
+  "intro": "Nicolas vous reçoit près de la gare de Montigny-Beauchamp : café dès 6h30, plats maison le midi, tapas et planches le soir, et une terrasse au calme à l'arrière.",
+  "services": [
+    [
+      "Café & petit-déjeuner",
+      "Dès 6h30, avant le train."
+    ],
+    [
+      "Le midi",
+      "Plats maison et bon rapport qualité-prix."
+    ],
+    [
+      "Tapas & planches",
+      "Le soir, en terrasse ou en salle."
+    ]
+  ]
+}

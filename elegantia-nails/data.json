@@ -1,0 +1,36 @@
+{
+  "slug": "elegantia-nails",
+  "nom": "Elegantia Nails",
+  "type": "onglerie",
+  "commune": "Taverny",
+  "adresse": "215 Rue d'Herblay, 95150 Taverny",
+  "tel": "06 22 68 01 18",
+  "note": "4,9",
+  "avis": 81,
+  "place_id": "ChIJpWG5znFd5kcR27wfECRkwEQ",
+  "horaires": [
+    "8-16",
+    "8-16",
+    "8-16",
+    "8-16",
+    "8-16",
+    "F",
+    "F"
+  ],
+  "accroche": "Manucure russe, nail art et formations",
+  "intro": "Alessandra soigne chaque détail : manucure russe, soin à la kératine, nail art de mariage, matériel stérilisé. Elle forme aussi celles qui veulent apprendre la pose.",
+  "services": [
+    [
+      "Manucure russe",
+      "Cuticules parfaites, tenue longue durée."
+    ],
+    [
+      "Nail art & mariage",
+      "Essais et conseils pour le grand jour."
+    ],
+    [
+      "Formations",
+      "Apprendre la pose en quelques jours, en petit comité."
+    ]
+  ]
+}

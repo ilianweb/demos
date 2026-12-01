@@ -1,0 +1,36 @@
+{
+  "slug": "ongles-de-sylvie",
+  "nom": "Les Ongles de Sylvie",
+  "type": "onglerie",
+  "commune": "Taverny",
+  "adresse": "141 Rue de Paris, 95150 Taverny",
+  "tel": "06 10 68 06 90",
+  "note": "4,7",
+  "avis": 45,
+  "place_id": "ChIJP6ghUold5kcReIL5g3wq2W0",
+  "horaires": [
+    "9-18:30",
+    "9-18:30",
+    "9-18:30",
+    "9-18:30",
+    "9-18:30",
+    "9-18:30",
+    "F"
+  ],
+  "accroche": "Ongles, pieds et extensions de cils",
+  "intro": "Sylvie s'occupe de vos ongles, de vos pieds et de vos extensions de cils depuis des années à Taverny, avec des produits de qualité et des conseils selon la saison. Elle se rend même disponible pour les mariages.",
+  "services": [
+    [
+      "Mains",
+      "Gel, semi-permanent, nail art."
+    ],
+    [
+      "Pieds",
+      "Beauté des pieds et semi-permanent."
+    ],
+    [
+      "Extensions de cils",
+      "Pose et remplissage, effet naturel ou plus intense."
+    ]
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "the-barber-company-saint-leu",
+  "nom": "The Barber Company",
+  "type": "barbier",
+  "commune": "Saint-Leu-la-Forêt",
+  "adresse": "11 Rue du Général Leclerc, 95320 Saint-Leu-la-Forêt",
+  "tel": "01 39 31 19 04",
+  "note": "4,9",
+  "avis": 50,
+  "place_id": "ChIJf2z9EG1n5kcRpWPjwHbhqA8",
+  "horaires": [
+    "10-19",
+    "10-19",
+    "10-19",
+    "10-19",
+    "10-19",
+    "9-18",
+    "F"
+  ],
+  "intro": "Badr, Geoffrey et l'équipe prennent le temps de bien faire : coupe et barbe sur mesure, café offert, et un vrai savoir-faire de coiffeur, pour les adultes comme pour les enfants."
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "le-20-taverny",
+  "nom": "Le 20",
+  "type": "resto",
+  "commune": "Taverny",
+  "adresse": "20 Av. de la Gare, 95150 Taverny",
+  "tel": "01 39 95 82 83",
+  "note": "4,3",
+  "avis": 391,
+  "place_id": "ChIJEbb5MPNd5kcRyz-JoSw69Tg",
+  "horaires": [
+    "F",
+    "12-14:30,19-22",
+    "12-14:30,19-22",
+    "12-14:30,19-22",
+    "12-14:30,19-22",
+    "12-14:30,19-22",
+    "F"
+  ],
+  "accroche": "Restaurant et pizzas, près de la gare",
+  "intro": "Cuisine maison et produits frais, pizzas, burgers, entrecôte et ravioles à la truffe : un restaurant chaleureux à deux pas de la gare de Taverny.",
+  "services": [
+    [
+      "Cuisine maison",
+      "Plats préparés sur place avec de bons produits."
+    ],
+    [
+      "Pizzas & burgers",
+      "Pour tous les goûts, midi et soir."
+    ],
+    [
+      "Groupes & anniversaires",
+      "Une salle originale pour vos repas à plusieurs."
+    ]
+  ]
+}

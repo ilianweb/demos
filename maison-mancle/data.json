@@ -1,0 +1,22 @@
+{
+  "slug": "maison-mancle",
+  "nom": "Maison Manclé",
+  "type": "boulangerie",
+  "commune": "Taverny",
+  "adresse": "8 Av. de la Gare, 95150 Taverny",
+  "tel": "01 39 60 05 45",
+  "note": "4,5",
+  "avis": 69,
+  "place_id": "ChIJF653841d5kcRnY8Ri_M3o7U",
+  "horaires": [
+    "F",
+    "6-20",
+    "6-20",
+    "6-20",
+    "6-20",
+    "6-20",
+    "7-14"
+  ],
+  "accroche": "La nouvelle boulangerie de l'avenue de la Gare",
+  "intro": "Pains, viennoiseries, choux bien garnis, quiches et gâteaux d'anniversaire commandés à la dernière minute : la nouvelle boulangerie-pâtisserie de l'avenue de la Gare."
+}

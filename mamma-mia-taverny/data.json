@@ -1,0 +1,21 @@
+{
+  "slug": "mamma-mia-taverny",
+  "nom": "Mamma Mia",
+  "type": "pizzeria",
+  "commune": "Taverny",
+  "adresse": "3 Rue Rose Valland, 95150 Taverny",
+  "tel": "01 86 23 07 07",
+  "note": "4,5",
+  "avis": 207,
+  "place_id": "ChIJscOiE1Bn5kcR9gfwabBDY7A",
+  "horaires": [
+    "11-14:30,18-23:30",
+    "11-14:30,18-23:30",
+    "11-14:30,18-23:30",
+    "11-14:30,18-23:30",
+    "11-14:30,18-23:30",
+    "11-14:30,18-23:30",
+    "18-23"
+  ],
+  "intro": "Des pizzas au goût authentique, servies tard le soir par une équipe accueillante, sur place ou à emporter."
+}
