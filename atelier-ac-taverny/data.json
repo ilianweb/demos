@@ -32,5 +32,38 @@
       "Mariées",
       "Essai puis coiffure de la mariée et de ses proches."
     ]
-  ]
+  ],
+  "rdv": [
+    [
+      "Coupe femme + brushing",
+      60,
+      null
+    ],
+    [
+      "Brushing",
+      45,
+      null
+    ],
+    [
+      "Couleur + brushing",
+      120,
+      null
+    ],
+    [
+      "Balayage ou mèches",
+      150,
+      null
+    ],
+    [
+      "Coupe homme",
+      30,
+      null
+    ],
+    [
+      "Essai coiffure de mariée",
+      90,
+      null
+    ]
+  ],
+  "ecraser": true
 }

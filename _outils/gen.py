@@ -262,6 +262,93 @@ def svg(path):
     return f'<svg viewBox="0 0 24 24" aria-hidden="true">{path}</svg>'
 
 
+RDV_CSS = """
+.rdv{background:#fff;border:1px solid #ece8e1;border-radius:20px;padding:24px 18px;margin-top:10px}
+.rdv h3{font-size:15px;margin:18px 0 10px;color:var(--t)}.rdv h3:first-child{margin-top:0}
+.rdv .chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;-webkit-overflow-scrolling:touch}
+.rdv .list{display:grid;gap:8px}
+.rdv button{font:inherit;cursor:pointer;border:1px solid #ddd6cc;background:var(--bg);color:var(--t);border-radius:12px;transition:background .15s,border-color .15s}
+.rdv button[aria-pressed=true]{background:var(--c);border-color:var(--c);color:#111;font-weight:600}
+.rdv button:disabled{opacity:.35;cursor:default}
+.rdv .pr{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px 14px;text-align:left;width:100%}
+.rdv .pr small{color:var(--m);white-space:nowrap}.rdv .pr[aria-pressed=true] small{color:#111}
+.rdv .day{flex:0 0 auto;min-width:62px;padding:9px 6px;text-align:center;line-height:1.25}
+.rdv .day b{display:block;font-size:17px}.rdv .day span{font-size:12px}
+.rdv .slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(74px,1fr));gap:8px}
+.rdv .slot{padding:10px 4px}
+.rdv input[type=text],.rdv input[type=tel]{width:100%;font:inherit;padding:13px 14px;border:1px solid #ddd6cc;border-radius:12px;background:var(--bg);margin-bottom:8px}
+.rdv label.ok{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--m);margin:6px 0 14px}
+.rdv label.ok input{margin-top:3px;accent-color:var(--c)}
+.rdv .hp{position:absolute;left:-9999px}
+.rdv .send{width:100%;justify-content:center;border:0;cursor:pointer;font:inherit;font-weight:700}
+.rdv .msg{margin-top:12px;font-size:14px;color:#b3261e;min-height:1em}
+.rdv .done{text-align:center;padding:10px 0}.rdv .done b{display:block;font-family:var(--h);font-size:22px;margin-bottom:6px}
+.rdv .note{font-size:13px;color:var(--m)}
+"""
+
+
+def rdv_section(p, tel, tel_uri):
+    import json as _j
+    presta = p["rdv"]
+    items = "".join(
+        f'<button type="button" class="pr" aria-pressed="false" data-i="{i}"><span>{e(n)}</span><small>{d} min'
+        + (f" · {e(px)}" if px else "") + "</small></button>"
+        for i, (n, d, px) in enumerate(presta))
+    data = _j.dumps({"h": p["horaires"], "p": [[n, d] for n, d, _ in presta]}, ensure_ascii=False).replace("</", "<\\/")
+    return rf"""<section id="rdv">
+  <div class="wrap rv">
+    <p class="kick">Réservation en ligne</p>
+    <h2>Réservez en 30 secondes</h2>
+    <p class="intro">Choisissez votre prestation, le jour et l'heure. Le salon vous confirme le rendez-vous par SMS.</p>
+    <form class="rdv" id="rdvf" novalidate>
+      <h3>1. La prestation</h3>
+      <div class="list" id="rp">{items}</div>
+      <h3>2. Le jour</h3>
+      <div class="chips" id="rd"></div>
+      <h3>3. L'heure</h3>
+      <div class="slots" id="rs"><p class="note">Choisissez d'abord un jour.</p></div>
+      <h3>4. Vos coordonnées</h3>
+      <input type="text" id="rn" placeholder="Prénom et nom" autocomplete="name" maxlength="60">
+      <input type="tel" id="rt" placeholder="Téléphone mobile" autocomplete="tel" maxlength="20">
+      <input type="text" class="hp" id="rh" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="ok"><input type="checkbox" id="rc"> J'accepte que {e(p["nom"])} utilise mon nom et mon numéro uniquement pour gérer ce rendez-vous.</label>
+      <button class="btn main send" type="submit">Envoyer ma demande</button>
+      <p class="msg" id="rm" role="alert"></p>
+      <p class="note">Besoin d'aide ? <a href="tel:{tel_uri}">{e(tel)}</a></p>
+    </form>
+  </div>
+</section>
+<script>
+(function(){{var D={data},d=document,J=["dim.","lun.","mar.","mer.","jeu.","ven.","sam."],JL=["dimanche","lundi","mardi","mercredi","jeudi","vendredi","samedi"],
+MO=["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."],S={{p:null,d:null,s:null}};
+var rp=d.getElementById("rp"),rd=d.getElementById("rd"),rs=d.getElementById("rs"),f=d.getElementById("rdvf"),rm=d.getElementById("rm");
+function hn(t){{var q=String(t).split(":");return(+q[0]||0)+(+(q[1]||0))/60}}
+function hh(x){{var h=Math.floor(x),m=Math.round((x-h)*60);return h+"h"+(m<10?"0":"")+m}}
+function slots(dt){{var spec=D.h[(dt.getDay()+6)%7];if(!spec||spec==="F")return[];var dur=(S.p===null?30:D.p[S.p][1])/60,out=[],now=new Date(),
+ today=dt.toDateString()===now.toDateString(),lim=now.getHours()+now.getMinutes()/60+1;
+ spec.split(",").forEach(function(r){{var a=r.split("-"),x=hn(a[0]),y=hn(a[1]);for(;x+dur<=y+1e-9;x+=.5){{if(!today||x>=lim)out.push(hh(x))}}}});return out}}
+function press(g,b){{g.querySelectorAll("button").forEach(function(z){{z.setAttribute("aria-pressed","false")}});if(b)b.setAttribute("aria-pressed","true")}}
+function drawSlots(){{rs.textContent="";if(!S.d){{var n=d.createElement("p");n.className="note";n.textContent="Choisissez d'abord un jour.";rs.appendChild(n);return}}
+ var l=slots(S.d);if(!l.length){{var n2=d.createElement("p");n2.className="note";n2.textContent="Plus de créneau ce jour-là.";rs.appendChild(n2);return}}
+ l.forEach(function(t){{var b=d.createElement("button");b.type="button";b.className="slot";b.textContent=t;b.setAttribute("aria-pressed",t===S.s?"true":"false");
+ b.addEventListener("click",function(){{S.s=t;press(rs,b)}});rs.appendChild(b)}})}}
+function drawDays(){{rd.textContent="";var t=new Date();t.setHours(0,0,0,0);for(var i=0;i<21;i++){{var dt=new Date(t);dt.setDate(t.getDate()+i);
+ var b=d.createElement("button");b.type="button";b.className="day";b.innerHTML="<span>"+J[dt.getDay()]+"</span><b>"+dt.getDate()+"</b><span>"+MO[dt.getMonth()]+"</span>";
+ if(!slots(dt).length)b.disabled=true;b.setAttribute("aria-pressed",S.d&&dt.getTime()===S.d.getTime()?"true":"false");
+ (function(x,y){{y.addEventListener("click",function(){{S.d=x;S.s=null;press(rd,y);drawSlots()}})}})(dt,b);rd.appendChild(b)}}}}
+rp.querySelectorAll("button").forEach(function(b){{b.addEventListener("click",function(){{S.p=+b.getAttribute("data-i");press(rp,b);S.s=null;drawDays();drawSlots()}})}});
+drawDays();
+f.addEventListener("submit",function(ev){{ev.preventDefault();var n=d.getElementById("rn").value.trim(),tel=d.getElementById("rt").value.trim(),m="";
+ if(d.getElementById("rh").value)return;
+ if(S.p===null)m="Choisissez une prestation.";else if(!S.d||!S.s)m="Choisissez un jour et une heure.";else if(n.length<2)m="Indiquez votre nom.";
+ else if(!/^(?:\+33\s?|0)[67](?:[\s.-]?\d{{2}}){{4}}$/.test(tel))m="Indiquez un numéro de mobile valide.";else if(!d.getElementById("rc").checked)m="Cochez la case d'accord.";
+ if(m){{rm.textContent=m;return}}
+ var r=D.p[S.p][0]+" · "+JL[S.d.getDay()]+" "+S.d.getDate()+" "+MO[S.d.getMonth()]+" à "+S.s;
+ f.innerHTML='<div class="done"><b>Demande envoyée ✓</b><p></p><p class="note">Le salon vous confirme par SMS.<br>(Démo : aucune donnée n\'est envoyée.)</p></div>';
+ f.querySelector(".done p").textContent=r}})}})();
+</script>"""
+
+
 def render(p):
     pr = PROFILS[p["type"]]
     nom, ville, adr, tel = p["nom"], p["commune"], p["adresse"], p["tel"]
@@ -278,6 +365,8 @@ def render(p):
     avis_url = (f"https://www.google.com/maps/search/?api=1&query={q}&query_place_id={p['place_id']}"
                 if p.get("place_id") else f"https://www.google.com/maps/search/?api=1&query={q}")
     resa = p.get("resa")
+    if p.get("rdv"):
+        resa = "#rdv"
 
     if resa:
         ctas = (f'<a class="btn main" href="{e(resa)}">Réserver en ligne</a><a class="btn " href="tel:{tel_uri}">Appeler</a>'
@@ -325,7 +414,7 @@ def render(p):
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{{--c:{couleur};--ca:{rgba(couleur, .45)};--cb:{rgba(couleur, .22)};--f:{fonce};--bg:#f7f5f1;--t:#1c1c1c;--m:#6b6b6b;--h:Manrope,Inter,sans-serif}}
-{CSS}</style>
+{CSS}{RDV_CSS if p.get('rdv') else ''}</style>
 <script>document.documentElement.className="js"</script>
 </head>
 <body>
@@ -378,11 +467,11 @@ def render(p):
   </div>
 </section>
 
-<section>
+{rdv_section(p, tel, tel_uri) if p.get("rdv") else f'''<section>
   <div class="wrap rv">
     <div class="book"><p class="kick">{e(bk)}</p><h2>{e(bt)}</h2><p>{e(bp)}</p><div class="ctas">{book_ctas}</div></div>
   </div>
-</section>
+</section>'''}
 
 <section class="alt">
   <div class="wrap rv two">

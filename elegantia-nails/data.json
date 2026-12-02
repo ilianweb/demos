@@ -32,5 +32,38 @@
       "Formations",
       "Apprendre la pose en quelques jours, en petit comité."
     ]
-  ]
+  ],
+  "rdv": [
+    [
+      "Manucure russe",
+      60,
+      null
+    ],
+    [
+      "Semi-permanent mains",
+      60,
+      null
+    ],
+    [
+      "Pose gel ou capsules",
+      90,
+      null
+    ],
+    [
+      "Beauté des pieds + semi-permanent",
+      60,
+      null
+    ],
+    [
+      "Soin kératine des ongles",
+      45,
+      null
+    ],
+    [
+      "Essai manucure mariée",
+      90,
+      null
+    ]
+  ],
+  "ecraser": true
 }

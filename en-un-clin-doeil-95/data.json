@@ -33,5 +33,33 @@
       "Yeux sensibles",
       "Toutes les précautions, des produits doux."
     ]
-  ]
+  ],
+  "rdv": [
+    [
+      "Rehaussement de cils coréen + teinture",
+      75,
+      null
+    ],
+    [
+      "Brow lift + teinture",
+      60,
+      null
+    ],
+    [
+      "Rehaussement de cils + brow lift",
+      120,
+      null
+    ],
+    [
+      "Restructuration des sourcils",
+      30,
+      null
+    ],
+    [
+      "Teinture des cils",
+      30,
+      null
+    ]
+  ],
+  "ecraser": true
 }
