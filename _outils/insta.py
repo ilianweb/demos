@@ -32,7 +32,7 @@ body{{font-family:Manrope,sans-serif;background:var(--bg);color:var(--ink);posit
 .chip small{{display:block;font:600 20px Manrope;color:#6c675f;margin-top:4px}}
 .chip i{{width:52px;height:52px;border-radius:15px;display:grid;place-items:center;background:var(--acc);color:#fff;font-style:normal;font-size:26px;flex:none}}
 """
-LOGO = '<svg width="24" height="24" viewBox="0 0 32 32"><path d="M6 9l4 14L16 11l6 12L26 9" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+LOGO = '<svg width="36" height="36" viewBox="0 0 30 30"><path d="M6.5 11 L10 21 L14 14 L18 21 L22 10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M18.9 11.3 L22 10 L23.2 13.4" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 ARROW = '<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
 
 FIT = """<script>document.fonts.ready.then(function(){document.querySelectorAll('h1.d,h2.d,.fit').forEach(function(el){var fs=parseFloat(getComputedStyle(el).fontSize),mh=+el.dataset.h||1e9;el.style.overflowWrap='normal';while((el.scrollWidth>el.clientWidth+1||el.offsetHeight>mh)&&fs>28){fs-=2;el.style.fontSize=fs+'px'}});document.body.dataset.ok=1})</script>"""
@@ -54,7 +54,7 @@ SLIDES = {}
 
 # ───── Carrousel OFFRE (8 slides) ─────
 T = 8
-SLIDES["offre-1"] = page(BRAND, frame(1, T, "Salons · Barbiers · Instituts") +
+SLIDES["offre-1"] = page(BRAND, frame(1, T, "Commerces & artisans") +
     '<div style="position:absolute;inset:0;background:radial-gradient(60% 45% at 85% 30%,rgba(255,90,54,.38),transparent 70%)"></div>'
     '<h1 class="d" data-h="420" style="position:absolute;left:70px;top:150px;font-size:112px;width:940px;z-index:3">Votre salon perd des clients <span class="acc">à 23h.</span></h1>'
     '<p style="position:absolute;left:70px;top:600px;width:440px;font:600 34px/1.35 Manrope;color:#cfc9bf;z-index:3">Voici comment les récupérer, sans payer d\'abonnement.</p>'
@@ -168,9 +168,6 @@ SLIDES["story"] = page(STORY,
     '<div style="font:800 40px/1.2 Manrope">Démo gratuite de votre salon</div><div class="d fit" style="font-size:96px;margin-top:12px;white-space:nowrap;width:832px">Écris « DÉMO »</div></div>')
 
 # ───── Photo de profil ─────
-SLIDES["profil"] = ("<!DOCTYPE html><html><head><style>*{margin:0}html,body{width:1080px;height:1080px}body{background:#ff5a36;display:grid;place-items:center}</style></head><body>"
-    '<svg width="700" height="700" viewBox="0 0 32 32"><path d="M5.5 9l4.2 14.5L16 11l6.3 12.5L26.5 9" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg></body></html>')
-
 # ───── Image de partage du site ─────
 SLIDES["og"] = page("--W:1200px;--H:630px;--bg:#111114;--ink:#fff;--acc:#ff5a36",
     '<div style="position:absolute;inset:0;background:radial-gradient(60% 70% at 85% 30%,rgba(255,90,54,.4),transparent 70%)"></div>'
