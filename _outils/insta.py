@@ -17,9 +17,9 @@ BASE = f"""
 *{{margin:0;padding:0;box-sizing:border-box}}
 html,body{{width:var(--W);height:var(--H);overflow:hidden}}
 body{{font-family:Manrope,sans-serif;background:var(--bg);color:var(--ink);position:relative;-webkit-font-smoothing:antialiased}}
-.d{{font-family:Syne,sans-serif;font-weight:800;letter-spacing:-.04em;line-height:.95}}
+.d{{font-family:Manrope,sans-serif;font-weight:800;letter-spacing:-.035em;line-height:1}}
 .top{{position:absolute;left:70px;right:70px;top:58px;display:flex;justify-content:space-between;align-items:center;font:800 22px/1 Manrope;letter-spacing:.16em;text-transform:uppercase;opacity:.8}}
-.top .lg{{display:flex;align-items:center;gap:14px;letter-spacing:.04em;text-transform:none;font:800 26px/1 Syne;opacity:1}}
+.top .lg{{display:flex;align-items:center;gap:14px;letter-spacing:.04em;text-transform:none;font:800 26px/1 Manrope;letter-spacing:-.01em;opacity:1}}
 .top .lg i{{width:38px;height:38px;border-radius:11px;background:var(--acc);display:grid;place-items:center}}
 .bot{{position:absolute;left:70px;right:70px;bottom:54px;display:flex;justify-content:space-between;align-items:center;font:700 24px/1 Manrope;opacity:.75}}
 .swipe{{display:flex;gap:10px;align-items:center}}
@@ -88,9 +88,9 @@ SLIDES["offre-4"] = page(CREAM, frame(4, T, "Ce que fait votre site") +
 SLIDES["offre-5"] = page(BRAND, frame(5, T, "Comparez") +
     '<h2 class="d" style="position:absolute;left:70px;top:160px;font-size:92px;width:940px">Louer une page, ou <span class="acc">avoir</span> votre site ?</h2>'
     '<div style="position:absolute;left:70px;right:70px;top:500px;display:grid;grid-template-columns:1fr 1fr;gap:22px">'
-    '<div style="background:#1f1f24;border-radius:36px;padding:40px 34px;color:#9b958c"><b style="font:800 34px/1.1 Syne;color:#cfc9bf;display:block;margin-bottom:30px">Plateforme</b>'
+    '<div style="background:#1f1f24;border-radius:36px;padding:40px 34px;color:#9b958c"><b style="font:800 36px/1.1 Manrope;color:#cfc9bf;display:block;margin-bottom:30px">Plateforme</b>'
     + "".join(f'<div style="font:600 28px/1.3 Manrope;margin-bottom:24px;display:flex;gap:14px"><span style="color:#6d675f">✕</span>{t}</div>' for t in ["Abonnement tous les mois", "Concurrents à côté de vous", "Même look que tout le monde", "Vous arrêtez, vous perdez tout"]) +
-    '</div><div style="background:#ff5a36;border-radius:36px;padding:40px 34px;color:#fff"><b style="font:800 34px/1.1 Syne;display:block;margin-bottom:30px">Votre site</b>'
+    '</div><div style="background:#ff5a36;border-radius:36px;padding:40px 34px;color:#fff"><b style="font:800 36px/1.1 Manrope;display:block;margin-bottom:30px">Votre site</b>'
     + "".join(f'<div style="font:700 28px/1.3 Manrope;margin-bottom:24px;display:flex;gap:14px"><span>✓</span>{t}</div>' for t in ["Payé une seule fois", "Zéro concurrent sur votre page", "Design unique, à votre image", "Il vous appartient"]) +
     '</div></div>')
 
