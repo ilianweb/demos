@@ -1,0 +1,37 @@
+{
+  "slug": "o-yeux-dange",
+  "nom": "O' yeux d'Ange",
+  "type": "institut",
+  "commune": "Bessancourt",
+  "adresse": "13 Rue du Clos Ribauds, 95550 Bessancourt",
+  "tel": "06 52 80 52 08",
+  "note": "5,0",
+  "avis": 69,
+  "place_id": "ChIJQ0oVV5Jd5kcR3GOrkHwCmKU",
+  "horaires": [
+    "F",
+    "F",
+    "F",
+    "12:30-19",
+    "12:30-19",
+    "10-19",
+    "F"
+  ],
+  "metier": "Studio regard",
+  "accroche": "Extensions de cils et sourcils, en douceur",
+  "intro": "Leslie est douce, explique chaque geste et prend le temps d'examiner votre regard avant de vous conseiller : extensions de cils, restructuration et brow lift des sourcils.",
+  "services": [
+    [
+      "Extensions de cils",
+      "Le regard que vous souhaitez, posé avec soin."
+    ],
+    [
+      "Restructuration des sourcils",
+      "Une forme précise, adaptée à votre visage."
+    ],
+    [
+      "Brow lift & teinture",
+      "Des sourcils structurés et teintés."
+    ]
+  ]
+}

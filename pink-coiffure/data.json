@@ -1,0 +1,37 @@
+{
+  "slug": "pink-coiffure",
+  "nom": "Pink coiffure",
+  "type": "coiffeur_f",
+  "commune": "Bessancourt",
+  "adresse": "66 Av. de la République, 95550 Bessancourt",
+  "tel": "06 27 43 40 02",
+  "note": "5,0",
+  "avis": 106,
+  "place_id": "ChIJDw532TJd5kcRiAFEq8i0hhY",
+  "horaires": [
+    "8-20",
+    "8-20",
+    "8-20",
+    "8-20",
+    "8-20",
+    "8-16",
+    "F"
+  ],
+  "metier": "Salon de coiffure",
+  "accroche": "Coupe, couleur et balayage, pour toute la famille",
+  "intro": "Lurdes coiffe des familles entières depuis des mois : à l'écoute, de bon conseil, avec des prix raisonnables. Coupes, couleurs, balayages et mèches, du matin à 20h.",
+  "services": [
+    [
+      "Coupe",
+      "Une coupe qui correspond à ce que vous demandez."
+    ],
+    [
+      "Couleur & balayage",
+      "Balayage, mèches, couleur, avec conseils."
+    ],
+    [
+      "Toute la famille",
+      "Femmes, hommes et enfants au même salon."
+    ]
+  ]
+}

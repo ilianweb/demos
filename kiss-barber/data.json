@@ -1,0 +1,37 @@
+{
+  "slug": "kiss-barber",
+  "nom": "Kiss Barber",
+  "type": "barbier",
+  "commune": "Herblay-sur-Seine",
+  "adresse": "30 Rue de Paris, 95220 Herblay-sur-Seine",
+  "tel": "07 53 45 08 86",
+  "note": "4,5",
+  "avis": 50,
+  "place_id": "ChIJQQK-P-9g5kcRSYPtggQlcCs",
+  "horaires": [
+    "F",
+    "10-20",
+    "10-21",
+    "10-20",
+    "10-21",
+    "10-20",
+    "10-20"
+  ],
+  "metier": "Barbershop",
+  "accroche": "Ouvert le dimanche, patient avec les enfants",
+  "intro": "Une équipe sympa, efficace et attentive aux détails, patiente avec les enfants. Kiss Barber vous reçoit du mardi au dimanche, jusqu'à 21h le mercredi et le vendredi.",
+  "services": [
+    [
+      "Coupe homme",
+      "Précision et attention aux détails."
+    ],
+    [
+      "Coupe enfant",
+      "Une équipe patiente avec les petits."
+    ],
+    [
+      "Barbe",
+      "Taille, contours et finitions."
+    ]
+  ]
+}

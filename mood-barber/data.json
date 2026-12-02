@@ -1,0 +1,37 @@
+{
+  "slug": "mood-barber",
+  "nom": "Mood Barber",
+  "type": "barbier",
+  "commune": "Pierrelaye",
+  "adresse": "10 Rue du Général de Gaulle, 95480 Pierrelaye",
+  "tel": "06 98 66 93 88",
+  "note": "5,0",
+  "avis": 51,
+  "place_id": "ChIJF25nseZh5kcR8G7QO-MqmBc",
+  "horaires": [
+    "10-20",
+    "10-20",
+    "10-20",
+    "10-20",
+    "10-20",
+    "10-20",
+    "10-16"
+  ],
+  "metier": "Barbershop",
+  "accroche": "La coupe adaptée à votre visage, café offert",
+  "intro": "Ouvert 7 jours sur 7, Mood Barber coupe selon la forme de votre tête, avec précision et des prix raisonnables. Un café vous est proposé dès l'entrée.",
+  "services": [
+    [
+      "Coupe homme",
+      "Propre et précise, adaptée à votre visage."
+    ],
+    [
+      "Taille de barbe",
+      "Contours nets et finitions soignées."
+    ],
+    [
+      "Accueil",
+      "Un café offert, des barbiers pros et à l'écoute."
+    ]
+  ]
+}
