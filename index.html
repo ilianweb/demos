@@ -1,278 +1,399 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Ilian Web Express — Un site pro pour votre commerce en 48 h</title>
-<meta name="description" content="Site vitrine one-page pour commerces locaux : horaires, carte, appel et itinéraire en un geste. Prêt en 48 h, 350 € tout compris, démo gratuite.">
-<meta name="theme-color" content="#15171c">
-<meta property="og:title" content="Un site pro pour votre commerce en 48 h — 350 €">
-<meta property="og:description" content="Démo gratuite et sans engagement. Vous ne payez que si le site vous plaît.">
-<meta property="og:type" content="website">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ilian Web Express · Le site qui remplit votre agenda</title>
+<meta name="description" content="Sites avec réservation en ligne pour salons de coiffure, barbiers et instituts (et tous commerces). Sans commission, sans abonnement. Démo gratuite en 24 h, en ligne en 48 h, dès 350 €.">
+<meta name="theme-color" content="#111114">
+<meta property="og:title" content="Le site qui remplit votre agenda · Ilian Web Express">
+<meta property="og:description" content="Réservation en ligne, acompte, rappels, carte cadeau. Sans commission ni abonnement. Démo gratuite de votre salon en 24 h.">
+<meta property="og:image" content="https://demos.5zv44jkgf8.workers.dev/insta/og.png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <style>
-:root{
-  --encre:#15171c;--encre-2:#23262e;--fond:#fafaf7;--gris:#5d6170;--ligne:#e7e6e0;--vif:#ff5a36;--vif-f:#e2441f;--blanc:#fff;
-  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
-  --r:16px;
-}
+@font-face{font-family:Syne;src:url(_fonts/syne-latin-700-normal.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:Syne;src:url(_fonts/syne-latin-800-normal.woff2) format('woff2');font-weight:800;font-display:swap}
+@font-face{font-family:Manrope;src:url(_fonts/manrope-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Manrope;src:url(_fonts/manrope-latin-600-normal.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:Manrope;src:url(_fonts/manrope-latin-700-normal.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:Manrope;src:url(_fonts/manrope-latin-800-normal.woff2) format('woff2');font-weight:800;font-display:swap}
+:root{--ink:#111114;--ink2:#1c1c21;--cream:#f4efe6;--cream2:#ebe4d8;--paper:#fffcf6;--muted:#6c675f;--line:#e2d9ca;--hot:#ff5a36;--hot2:#ffb199;--ok:#2f9e63;
+--d:Syne,system-ui,sans-serif;--s:Manrope,system-ui,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font:17px/1.6 var(--sans);color:var(--encre);background:var(--fond)}
-a{color:inherit}
-h1,h2,h3{line-height:1.1;letter-spacing:-.025em}
-h2{font-size:clamp(30px,6.5vw,46px);margin-bottom:14px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-section{padding:68px 0}
-.sur{display:inline-block;font:700 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--vif);margin-bottom:14px}
-.intro{color:var(--gris);max-width:580px;margin-bottom:34px;font-size:18px}
-
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:0 26px;border-radius:999px;font:700 17px/1 var(--sans);text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s}
+html{scroll-behavior:smooth;scroll-padding-top:74px;-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--s);background:var(--cream);color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:84px}
+@media(min-width:900px){body{padding-bottom:0}}
+a{color:inherit;text-decoration:none}
+img,svg{display:block;max-width:100%}
+.w{max-width:1140px;margin:0 auto;padding:0 22px}
+.d{font-family:var(--d);font-weight:800;letter-spacing:-.035em;line-height:.98}
+.k{display:inline-flex;align-items:center;gap:8px;font:800 12px/1 var(--s);letter-spacing:.18em;text-transform:uppercase;color:var(--hot)}
+.k::before{content:"";width:8px;height:8px;border-radius:2px;background:currentColor;transform:rotate(45deg)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:999px;font:800 16px/1 var(--s);border:2px solid transparent;transition:transform .15s,background .2s,box-shadow .2s;white-space:nowrap}
 .btn:active{transform:scale(.97)}
-.btn-vif{background:var(--vif);color:#fff}
-.btn-vif:hover{background:var(--vif-f)}
-.btn-ligne{border-color:rgba(255,255,255,.3);color:#fff}
-.btn-ligne:hover{background:rgba(255,255,255,.08)}
+.btn svg{width:20px;height:20px}
+.hot{background:var(--hot);color:#fff;box-shadow:0 18px 36px -16px var(--hot)}
+.hot:hover{background:#ff6c4b}
+.ghost{border-color:currentColor}
+.dark{background:var(--ink);color:#fff}
+nav{position:sticky;top:0;z-index:50;background:rgba(17,17,20,.88);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);color:#fff}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:66px;gap:14px}
+.logo{display:flex;align-items:center;gap:10px;font:800 18px/1 var(--d);letter-spacing:-.02em}
+.logo svg{width:32px;height:32px}
+.nl{display:none;gap:26px;font-weight:600;font-size:14.5px;color:#c9c5bd}
+.nl a:hover{color:#fff}
+@media(min-width:900px){.nl{display:flex}}
+nav .btn{min-height:42px;padding:0 18px;font-size:14px}
 
-header{position:absolute;top:0;left:0;right:0;z-index:5}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
-.marque{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;color:#fff;text-decoration:none;letter-spacing:-.01em}
-.marque svg{width:30px;height:30px}
-header nav a{color:#c9cbd3;text-decoration:none;font-size:15px;font-weight:600}
+/* héros */
+.hero{background:var(--ink);color:#fff;position:relative;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:-20% -10% auto auto;width:70vw;height:70vw;max-width:820px;max-height:820px;background:radial-gradient(circle,rgba(255,90,54,.34),transparent 62%);z-index:-1}
+.hero .w{display:grid;gap:44px;padding-top:50px;padding-bottom:0}
+@media(min-width:960px){.hero .w{grid-template-columns:1.05fr .95fr;align-items:end;padding-top:90px}}
+.tagline{display:inline-flex;gap:8px;align-items:center;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:600;color:#e7e2d9}
+.tagline i{width:8px;height:8px;border-radius:50%;background:#4cd07d;box-shadow:0 0 0 4px rgba(76,208,125,.2)}
+.hero h1{font-size:clamp(46px,11.5vw,84px);margin:22px 0 22px}
+.hero h1 span{color:var(--hot)}
+.hero h1 u{text-decoration:none;background:linear-gradient(transparent 62%,rgba(255,90,54,.45) 62%)}
+.hero .lead{font-size:18.5px;color:#cfc9bf;max-width:540px}
+.hero .lead b{color:#fff}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.cta .ghost{color:#fff;border-color:rgba(255,255,255,.3)}
+.trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin:28px 0 56px;font-size:14px;color:#bdb7ad}
+.trust span{display:flex;gap:8px;align-items:center}
+.trust svg{width:18px;height:18px;color:var(--hot)}
+.phones{position:relative;height:520px;margin:0 -22px}
+@media(min-width:960px){.phones{height:640px;margin:0}}
+.ph{position:absolute;bottom:-40px;width:230px;border-radius:38px;padding:9px;background:#2a2a30;box-shadow:0 50px 90px -30px rgba(0,0,0,.85),inset 0 0 0 1.5px rgba(255,255,255,.12)}
+.ph img{border-radius:30px;aspect-ratio:390/844;object-fit:cover;object-position:top;width:100%}
+.ph::after{content:"";position:absolute;top:18px;left:50%;transform:translateX(-50%);width:74px;height:22px;border-radius:20px;background:#0c0c0e}
+.ph1{left:50%;transform:translateX(-50%);z-index:3;width:250px;bottom:-60px}
+.ph2{left:calc(50% - 250px);transform:rotate(-8deg);bottom:-90px;z-index:2}
+.ph3{left:calc(50% + 20px);transform:rotate(8deg);bottom:-90px;z-index:1}
+@media(min-width:960px){.ph1{width:280px}.ph2{left:calc(50% - 290px)}.ph3{left:calc(50% + 50px)}}
+.chip{position:absolute;z-index:4;background:#fff;color:var(--ink);border-radius:16px;padding:10px 14px;font-size:13px;font-weight:700;display:flex;gap:9px;align-items:center;box-shadow:0 20px 40px -18px rgba(0,0,0,.7);animation:fl 6s ease-in-out infinite}
+.chip i{width:28px;height:28px;border-radius:9px;display:grid;place-items:center;background:var(--hot);color:#fff;font-style:normal}
+.chip small{display:block;font-weight:600;color:var(--muted);font-size:11.5px}
+.c1{left:4%;top:16%}.c2{right:3%;top:40%;animation-delay:-2s}.c3{left:8%;bottom:16%;animation-delay:-4s}
+@keyframes fl{50%{transform:translateY(-8px)}}
+@media(prefers-reduced-motion:reduce){.chip,.marq div{animation:none!important}}
 
-.hero{background:radial-gradient(120% 80% at 80% 0%,#2b2f3a 0%,var(--encre) 60%);color:#fff;padding:108px 0 0;overflow:hidden}
-.hero .wrap{display:grid;gap:44px}
-.hero h1{font-size:clamp(40px,10vw,72px);margin-bottom:20px}
-.hero h1 em{font-style:normal;color:var(--vif)}
-.hero p{font-size:19px;color:#c9cbd3;max-width:520px;margin-bottom:28px}
-.ctas{display:flex;flex-wrap:wrap;gap:12px}
-.garanties{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:26px;font-size:15px;color:#c9cbd3;list-style:none}
-.garanties li::before{content:"✓";color:var(--vif);font-weight:800;margin-right:7px}
+.marq{background:var(--hot);color:#fff;overflow:hidden;transform:rotate(-1.2deg);margin:-14px -10px 0;position:relative;z-index:5}
+.marq div{display:flex;gap:34px;width:max-content;padding:16px 0;animation:mq 26s linear infinite;font:800 22px/1 var(--d);letter-spacing:-.02em;text-transform:uppercase}
+.marq span::after{content:"✦";margin-left:34px;opacity:.6}
+@keyframes mq{to{transform:translateX(-50%)}}
 
-.telephone{justify-self:center;width:270px;height:560px;border-radius:44px;background:#0b0c0f;padding:12px;box-shadow:0 40px 80px rgba(0,0,0,.5),inset 0 0 0 2px #33363f;position:relative;margin-bottom:-120px;text-decoration:none;display:block}
-.telephone .ecran{width:100%;height:100%;border-radius:34px;overflow:hidden;position:relative;background:#f6f1e7;padding-top:36px}
-.telephone iframe{border:0;width:375px;height:802px;transform:scale(.656);transform-origin:0 0;pointer-events:none}
-.telephone .encoche{position:absolute;top:20px;left:50%;transform:translateX(-50%);width:84px;height:24px;border-radius:20px;background:#0b0c0f;z-index:2}
-.telephone .voir{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);background:rgba(21,23,28,.88);color:#fff;font-size:13px;font-weight:700;padding:8px 14px;border-radius:999px;white-space:nowrap;z-index:2}
+section{padding:96px 0}
+.hd{max-width:720px;margin-bottom:44px}
+.hd h2{font-size:clamp(40px,9vw,76px);margin:16px 0 16px}
+.hd p{font-size:18px;color:var(--muted)}
+.hot-t{color:var(--hot)}
 
-.apres-hero{padding-top:170px}
-.probleme{display:grid;gap:14px}
-.carte{background:var(--blanc);border:1px solid var(--ligne);border-radius:var(--r);padding:24px}
-.carte h3{font-size:20px;margin:10px 0 6px}
-.carte p{color:var(--gris);font-size:16px}
-.ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:#fff1ec;color:var(--vif)}
-.ico svg{width:22px;height:22px}
+/* douleur */
+.pain{display:grid;gap:14px}
+@media(min-width:900px){.pain{grid-template-columns:repeat(3,1fr)}}
+.pc{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:26px}
+.pc .n{font:800 52px/1 var(--d);letter-spacing:-.04em;color:var(--hot)}
+.pc h3{font:800 20px/1.25 var(--s);margin:14px 0 8px}
+.pc p{color:var(--muted);font-size:15px}
 
-.inclus{background:var(--blanc)}
-.liste{display:grid;gap:2px;list-style:none}
-.liste li{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--ligne)}
-.liste li b{display:block}
-.liste li span{color:var(--gris);font-size:15px}
-.coche{flex:none;width:26px;height:26px;border-radius:50%;background:var(--encre);color:#fff;display:grid;place-items:center;font-size:14px;font-weight:800;margin-top:2px}
+/* exemples */
+.ex{background:var(--ink);color:#fff}
+.ex .hd p{color:#b8b2a8}
+.exg{display:grid;gap:18px}
+@media(min-width:900px){.exg{grid-template-columns:repeat(3,1fr)}}
+.exc{border-radius:28px;overflow:hidden;position:relative;display:flex;flex-direction:column;transition:transform .25s}
+.exc:hover{transform:translateY(-6px)}
+.exc .top{padding:30px 30px 0;height:420px;display:flex;justify-content:center;overflow:hidden}
+.exc .top img{width:240px;border-radius:30px 30px 0 0;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);border:8px solid #2a2a30;border-bottom:0;object-fit:cover;object-position:top;aspect-ratio:390/700}
+.exc .bot{padding:22px 24px 24px;background:rgba(0,0,0,.28);backdrop-filter:blur(4px)}
+.exc h3{font:800 26px/1.1 var(--d);letter-spacing:-.03em}
+.exc p{font-size:14px;opacity:.8;margin:6px 0 14px}
+.exc .go{display:inline-flex;gap:8px;align-items:center;font-weight:800;font-size:14.5px}
+.exc .go svg{width:18px;height:18px;transition:transform .2s}
+.exc:hover .go svg{transform:translateX(4px)}
+.e1{background:linear-gradient(160deg,#3a3127,#121212)}
+.e2{background:linear-gradient(160deg,#e9c4a8,#b8613f)}
+.e3{background:linear-gradient(160deg,#f3d1da,#c2557a)}
+.e2 .bot,.e3 .bot{background:rgba(255,255,255,.14)}
+.other{margin-top:22px;border:1px dashed rgba(255,255,255,.25);border-radius:22px;padding:22px 24px;display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between}
+.other p{color:#d9d3c9;max-width:560px}
+.other b{color:#fff}
+.other .links{display:flex;gap:10px;flex-wrap:wrap}
+.other a{border:1.5px solid rgba(255,255,255,.3);border-radius:999px;padding:10px 16px;font-weight:700;font-size:14px}
+.other a:hover{border-color:#fff}
 
-.prix{background:var(--encre);color:#fff;border-radius:24px;padding:32px 26px;position:relative;overflow:hidden}
-.prix::after{content:"";position:absolute;right:-80px;top:-80px;width:220px;height:220px;border-radius:50%;background:var(--vif);opacity:.18}
-.prix .montant{font-size:72px;font-weight:800;letter-spacing:-.04em;line-height:1;margin:10px 0 4px}
-.prix .montant small{display:block;margin-top:8px;font-size:18px;font-weight:600;color:#c9cbd3;letter-spacing:0}
-.prix p{color:#c9cbd3}
-.prix ul{list-style:none;margin:22px 0 26px;display:grid;gap:10px}
-.prix li{padding-left:26px;position:relative}
-.prix li::before{content:"✓";color:var(--vif);font-weight:800;position:absolute;left:0}
-.prix .btn{width:100%}
-.prix .note{font-size:14px;margin-top:14px;text-align:center}
+/* fonctions */
+.ft{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:640px){.ft{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.ft{grid-template-columns:repeat(4,1fr)}}
+.f{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:22px}
+.f .ic{width:46px;height:46px;border-radius:14px;background:var(--ink);color:#fff;display:grid;place-items:center;margin-bottom:16px}
+.f .ic svg{width:22px;height:22px}
+.f h3{font:800 17px/1.3 var(--s);margin-bottom:6px}
+.f p{font-size:14.5px;color:var(--muted)}
+.f.big{grid-column:1/-1;background:var(--hot);color:#fff;border:0;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+.f.big h3{font:800 clamp(26px,5vw,40px)/1.05 var(--d);letter-spacing:-.03em;max-width:620px}
+.f.big p{color:#ffe9e2}
 
-.etapes{display:grid;gap:14px;counter-reset:e;list-style:none}
-.etapes li{background:var(--blanc);border:1px solid var(--ligne);border-radius:var(--r);padding:24px 24px 24px 76px;position:relative}
-.etapes li::before{counter-increment:e;content:counter(e);position:absolute;left:24px;top:22px;width:36px;height:36px;border-radius:50%;background:var(--vif);color:#fff;font-weight:800;display:grid;place-items:center}
-.etapes h3{font-size:19px;margin-bottom:4px}
-.etapes p{color:var(--gris);font-size:16px}
-.etapes .delai{display:inline-block;margin-top:8px;font-size:13px;font-weight:700;color:var(--encre);background:#f1f0ea;padding:4px 10px;border-radius:999px}
+/* comparatif */
+.cmp{display:grid;gap:14px}
+@media(min-width:860px){.cmp{grid-template-columns:1fr 1fr}}
+.col{border-radius:26px;padding:28px}
+.col h3{font:800 24px/1.15 var(--d);letter-spacing:-.02em;margin-bottom:18px}
+.col ul{list-style:none;display:grid;gap:13px}
+.col li{display:flex;gap:12px;align-items:flex-start;font-size:15.5px}
+.col li svg{width:22px;height:22px;flex:none;margin-top:1px}
+.bad{background:var(--cream2);color:#5c564d}
+.bad svg{color:#b6aa98}
+.good{background:var(--ink);color:#fff}
+.good svg{color:var(--hot)}
 
-.faq details{border-bottom:1px solid var(--ligne)}
-.faq summary{list-style:none;cursor:pointer;padding:20px 36px 20px 0;font-weight:700;font-size:17px;position:relative}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";position:absolute;right:4px;top:16px;font-size:26px;font-weight:400;color:var(--vif);transition:transform .2s}
-.faq details[open] summary::after{transform:rotate(45deg)}
-.faq details p{color:var(--gris);padding:0 0 20px}
+/* tarifs */
+.pricing{display:grid;gap:16px}
+@media(min-width:860px){.pricing{grid-template-columns:1fr 1fr;align-items:stretch}}
+.plan{background:var(--paper);border:1px solid var(--line);border-radius:30px;padding:30px;display:flex;flex-direction:column}
+.plan.star{background:var(--ink);color:#fff;border:0;position:relative;box-shadow:0 40px 80px -40px rgba(17,17,20,.8)}
+.plan .tag{position:absolute;top:-14px;right:24px;background:var(--hot);color:#fff;font:800 12px/1 var(--s);letter-spacing:.12em;text-transform:uppercase;padding:9px 13px;border-radius:999px}
+.plan h3{font:800 15px/1 var(--s);letter-spacing:.14em;text-transform:uppercase;color:var(--hot)}
+.price{font:800 clamp(64px,14vw,92px)/1 var(--d);letter-spacing:-.05em;margin:16px 0 4px}
+.price small{font:700 17px var(--s);letter-spacing:0;opacity:.7}
+.plan .once{font-size:14.5px;opacity:.75;margin-bottom:22px}
+.plan ul{list-style:none;display:grid;gap:11px;margin-bottom:26px;flex:1}
+.plan li{display:flex;gap:11px;font-size:15px}
+.plan li svg{width:20px;height:20px;flex:none;color:var(--hot);margin-top:1px}
+.plan .btn{width:100%}
+.guar{margin-top:18px;display:flex;flex-wrap:wrap;gap:10px}
+.guar span{flex:1;min-width:220px;display:flex;gap:10px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:14px 16px;font-size:14px;font-weight:700}
+.guar svg{width:22px;height:22px;color:var(--ok);flex:none}
+.note{font-size:13px;color:var(--muted);margin-top:16px}
 
-.final{background:var(--encre);color:#fff;text-align:center}
-.final h2{max-width:640px;margin:0 auto 14px}
-.final p{color:#c9cbd3;max-width:520px;margin:0 auto 28px}
-.final .ctas{justify-content:center}
-footer{background:#0e0f13;color:#8b8f9c;font-size:14px;padding:26px 0}
-footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+/* étapes */
+.steps{display:grid;gap:14px;counter-reset:s}
+@media(min-width:860px){.steps{grid-template-columns:repeat(3,1fr)}}
+.st{border-top:3px solid var(--ink);padding-top:22px;counter-increment:s}
+.st::before{content:"0" counter(s);font:800 56px/1 var(--d);letter-spacing:-.04em;color:var(--hot);display:block;margin-bottom:10px}
+.st h3{font:800 21px/1.2 var(--s);margin-bottom:6px}
+.st p{color:var(--muted)}
 
-@media (min-width:860px){
-  section{padding:100px 0}
-  .hero{padding-top:130px}
-  .hero .wrap{grid-template-columns:1.2fr 1fr;align-items:end}
-  .telephone{width:300px;height:620px;margin-bottom:-60px}
-  .telephone iframe{transform:scale(.736);height:806px}
-  .apres-hero{padding-top:140px}
-  .probleme{grid-template-columns:repeat(3,1fr)}
-  .inclus .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:56px;align-items:start}
-  .prix{position:sticky;top:30px}
-  .etapes{grid-template-columns:repeat(3,1fr)}
-  .faq .wrap{display:grid;grid-template-columns:1fr 1.6fr;gap:56px}
-}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.faq summary::after{transition:none}}
+/* moi */
+.me{display:grid;gap:26px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:32px;padding:30px}
+@media(min-width:860px){.me{grid-template-columns:auto 1fr;padding:40px}}
+.me .av{width:120px;height:120px;border-radius:32px;background:var(--ink);display:grid;place-items:center}
+.me .av svg{width:70px;height:70px}
+.me h3{font:800 30px/1.1 var(--d);letter-spacing:-.03em;margin-bottom:10px}
+.me p{color:var(--muted);max-width:660px}
+
+/* faq */
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:18px;padding:22px 0;font:800 18px/1.35 var(--s)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:800 26px/1 var(--d);color:var(--hot);transition:transform .2s;flex:none}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 22px;color:var(--muted);max-width:760px}
+
+/* final */
+.fin{background:var(--hot);color:#fff;text-align:center;position:relative;overflow:hidden}
+.fin h2{font-size:clamp(48px,12vw,120px);margin:18px auto 20px;max-width:1000px}
+.fin p{font-size:18.5px;max-width:560px;margin:0 auto 32px;color:#ffe9e2}
+.fin .k{color:#fff}
+.fin .cta{justify-content:center}
+.fin .ghost{color:#fff;border-color:rgba(255,255,255,.55)}
+.contact{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;margin-top:30px;font-weight:700;font-size:15px}
+.contact a{display:flex;gap:8px;align-items:center;opacity:.92}
+.contact svg{width:18px;height:18px}
+footer{background:var(--ink);color:#8f897f;font-size:13.5px;padding:28px 0}
+footer .w{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+.bar{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:60;display:grid;grid-template-columns:1fr 1.7fr;gap:8px;padding:8px;border-radius:22px;background:rgba(17,17,20,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 20px 40px -18px rgba(0,0,0,.6)}
+.bar .btn{min-height:48px;font-size:14.5px}
+.bar .ghost{color:#fff;border-color:rgba(255,255,255,.25)}
+@media(min-width:900px){.bar{display:none}}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.rv.vu{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="marque" href="#"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#fff" fill-opacity=".08"/><path d="M36 8 16 36h14l-4 20 22-30H34z" fill="#ff5a36"/></svg>Ilian Web Express</a>
-    <nav><a href="#tarif">Tarif</a></nav>
+<nav aria-label="Navigation">
+  <div class="w">
+    <a href="#top" class="logo"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#ff5a36"/><path d="M8 10l3.2 12L16 12l4.8 10L24 10" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Ilian Web Express</a>
+    <div class="nl"><a href="#exemples">Exemples</a><a href="#fonctions">Fonctions</a><a href="#offre">Tarifs</a><a href="#faq">Questions</a></div>
+    <a class="btn hot" href="https://wa.me/33665470993?text=Bonjour%20Ilian%2C%20je%20veux%20ma%20d%C3%A9mo%20gratuite%20pour%20mon%20commerce%20%3A%20">Démo gratuite</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="w">
+    <div>
+      <span class="tagline"><i></i>Salons · Barbiers · Instituts · et tous commerces</span>
+      <h1 class="d">Le site qui <u>remplit</u> votre agenda<span>.</span></h1>
+      <p class="lead">Vos clients réservent en 30 secondes, <b>même à 23h</b>. Acompte en ligne, rappel automatique, carte cadeau. <b>Sans commission. Sans abonnement.</b></p>
+      <div class="cta">
+        <a class="btn hot" href="https://wa.me/33665470993?text=Bonjour%20Ilian%2C%20je%20veux%20ma%20d%C3%A9mo%20gratuite%20pour%20mon%20commerce%20%3A%20"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.1-.3.3-.1.6.1.3.7 1.1 1.4 1.8.9.8 1.7 1.1 2 1.2.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l2 .9c.3.2.5.2.5.4.1.1.1.7-.1 1.3z"/></svg>Ma démo gratuite en 24 h</a>
+        <a class="btn ghost" href="#exemples">Voir les exemples</a>
+      </div>
+      <div class="trust">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>En ligne en 48 h</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Payé une seule fois</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Vous payez quand il est en ligne</span>
+      </div>
+    </div>
+    <div class="phones" aria-hidden="true">
+      <div class="ph ph2"><img src="assets/exemple-barbier.webp" alt="" loading="eager"></div>
+      <div class="ph ph3"><img src="assets/exemple-institut.webp" alt="" loading="eager"></div>
+      <div class="ph ph1"><img src="assets/exemple-coiffure.webp" alt="" loading="eager"></div>
+      <div class="chip c1"><i>✓</i><span>RDV confirmé<small>Balayage · sam. 10h</small></span></div>
+      <div class="chip c2"><i>€</i><span>Acompte reçu<small>+ 24 € · 23h12</small></span></div>
+      <div class="chip c3"><i>🔔</i><span>Rappel envoyé<small>la veille à 18h</small></span></div>
+    </div>
   </div>
 </header>
+<div class="marq" aria-hidden="true"><div><span>Réservation en ligne</span><span>Acompte</span><span>Rappels SMS</span><span>Carte cadeau</span><span>Fidélité</span><span>Avis Google</span><span>Zéro commission</span><span>Réservation en ligne</span><span>Acompte</span><span>Rappels SMS</span><span>Carte cadeau</span><span>Fidélité</span><span>Avis Google</span><span>Zéro commission</span></div></div>
 
-<main>
-<section class="hero">
-  <div class="wrap">
-    <div style="padding-bottom:60px">
-      <span class="sur">Sites vitrines pour commerces locaux</span>
-      <h1>Un site pro pour votre commerce, <em>en 48&nbsp;h.</em></h1>
-      <p>Vos clients vous cherchent sur leur téléphone avant de venir. Donnez-leur vos horaires, votre carte et un bouton pour vous appeler, sur un site clair et rapide.</p>
-      <div class="ctas">
-        <a class="btn btn-vif" href="restaurant/">Voir un exemple</a>
-        <a class="btn btn-ligne" href="#tarif">350 € tout compris</a>
-      </div>
-      <ul class="garanties">
-        <li>Démo gratuite</li><li>Sans abonnement</li><li>Vous payez si ça vous plaît</li>
-      </ul>
-    </div>
-    <a class="telephone" href="restaurant/" aria-label="Ouvrir la démo restaurant">
-      <span class="encoche"></span>
-      <span class="ecran"><iframe src="restaurant/?apercu" title="Aperçu de la démo restaurant" loading="lazy" tabindex="-1" scrolling="no"></iframe></span>
-      <span class="voir">Toucher pour voir la démo</span>
-    </a>
-  </div>
-</section>
-
-<section class="apres-hero">
-  <div class="wrap">
-    <span class="sur">Le constat</span>
-    <h2>Sans site, vous perdez des clients sans le savoir</h2>
-    <p class="intro">Une fiche Google incomplète ou une page Facebook pas à jour, et le client part chez le voisin.</p>
-    <div class="probleme">
-      <div class="carte"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span><h3>« C'est ouvert ? »</h3><p>Vos horaires à jour, avec « ouvert maintenant » calculé automatiquement.</p></div>
-      <div class="carte"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span><h3>Un geste pour vous joindre</h3><p>Appeler, réserver par SMS ou lancer l'itinéraire en un seul toucher.</p></div>
-      <div class="carte"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 3h18v18H3z"/><path d="M3 9h18M9 21V9"/></svg></span><h3>Votre carte, vos prix</h3><p>Ce que vous proposez, présenté proprement, lisible sur n'importe quel téléphone.</p></div>
+<section>
+  <div class="w">
+    <div class="hd rv"><span class="k">Le problème</span><h2 class="d">Chaque appel manqué, c'est un client <span class="hot-t">chez le voisin.</span></h2></div>
+    <div class="pain">
+      <div class="pc rv"><div class="n">23h</div><h3>Vos clients réservent le soir</h3><p>Le salon est fermé, le téléphone sonne dans le vide. Ils réservent ailleurs, là où c'est possible en ligne.</p></div>
+      <div class="pc rv"><div class="n">0 €</div><h3>Un rendez-vous oublié = 0 €</h3><p>Sans acompte ni rappel, les lapins vous coûtent des heures de travail chaque mois.</p></div>
+      <div class="pc rv"><div class="n">1 page</div><h3>Une page perdue parmi 50</h3><p>Sur les annuaires et plateformes, votre salon est affiché juste à côté de vos concurrents.</p></div>
     </div>
   </div>
 </section>
 
-<section class="inclus" id="tarif">
-  <div class="wrap">
-    <div>
-      <span class="sur">Ce qui est inclus</span>
-      <h2>Tout ce qu'il faut, rien de superflu</h2>
-      <p class="intro">Un site d'une page, pensé d'abord pour le téléphone, qui se charge en une seconde.</p>
-      <ul class="liste">
-        <li><span class="coche">✓</span><div><b>Design sur mesure à vos couleurs</b><span>Votre nom, votre ambiance, vos photos.</span></div></li>
-        <li><span class="coche">✓</span><div><b>Boutons Appeler, SMS et Itinéraire</b><span>Toujours visibles en bas de l'écran du téléphone.</span></div></li>
-        <li><span class="coche">✓</span><div><b>Horaires avec « ouvert maintenant »</b><span>Le jour actuel est mis en avant automatiquement.</span></div></li>
-        <li><span class="coche">✓</span><div><b>Votre carte, vos tarifs ou vos services</b><span>Classés par catégories, faciles à lire.</span></div></li>
-        <li><span class="coche">✓</span><div><b>Bien référencé sur Google</b><span>Titre, description et informations locales bien renseignés.</span></div></li>
-        <li><span class="coche">✓</span><div><b>Hébergement inclus, sans abonnement</b><span>Pas de frais mensuels cachés.</span></div></li>
-      </ul>
+<section class="ex" id="exemples">
+  <div class="w">
+    <div class="hd rv"><span class="k">Exemples</span><h2 class="d">Touchez, réservez, testez.</h2><p>Trois sites exemples, 100 % fonctionnels. Ouvrez-les sur votre téléphone et faites une fausse réservation : c'est exactement ce que vivront vos clients.</p></div>
+    <div class="exg">
+      <a class="exc e1 rv" href="exemple-barbier/"><div class="top"><img src="assets/exemple-barbier.webp" alt="Site exemple d'un barbier" loading="lazy"></div><div class="bot"><h3>Barbier</h3><p>Noir & laiton · choix du barbier · acompte</p><span class="go">Voir le site <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+      <a class="exc e2 rv" href="exemple-coiffure/"><div class="top"><img src="assets/exemple-coiffure.webp" alt="Site exemple d'un salon de coiffure" loading="lazy"></div><div class="bot"><h3>Salon de coiffure</h3><p>Terracotta & crème · forfait mariée · carte cadeau</p><span class="go">Voir le site <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+      <a class="exc e3 rv" href="exemple-institut/"><div class="top"><img src="assets/exemple-institut.webp" alt="Site exemple d'un institut ongles et cils" loading="lazy"></div><div class="bot"><h3>Ongles & regard</h3><p>Rose nacré · nail art · fidélité digitale</p><span class="go">Voir le site <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
     </div>
-    <div class="prix">
-      <span class="sur">Tarif unique</span>
-      <div class="montant">350 € <small>une seule fois</small></div>
-      <p>Pour un site vitrine complet, en ligne en 48 h.</p>
-      <ul>
-        <li>Démo gratuite avant de décider</li>
-        <li>Une série de retouches incluse</li>
-        <li>Petites mises à jour offertes le 1er mois</li>
-        <li>Mise en ligne en 48 h après validation</li>
-      </ul>
-      <a class="btn btn-vif" href="restaurant/">Voir un exemple de site</a>
-      <p class="note">Nom de domaine personnalisé (votre-commerce.fr) en option.</p>
+    <div class="other rv"><p><b>Pas un salon ?</b> Restaurant, boulangerie, artisan, commerce de quartier : chaque site est conçu pour votre métier (commande de gâteaux, réservation de table, demande de devis…).</p><div class="links"><a href="maison-mancle/">Boulangerie →</a><a href="la-mia-lotta/">Restaurant →</a></div></div>
+  </div>
+</section>
+
+<section id="fonctions">
+  <div class="w">
+    <div class="hd rv"><span class="k">Fonctions</span><h2 class="d">Tout ce qu'un site parfait fait. <span class="hot-t">Pour vous.</span></h2><p>Chaque fonction s'active selon votre métier. Vous ne payez pas pour ce dont vous n'avez pas besoin.</p></div>
+    <div class="ft">
+      <div class="f rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16.5" rx="3"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg></div><h3>Réservation 24h/24</h3><p>Prestation, collaborateur, créneau : en 30 secondes, sans appli.</p></div>
+      <div class="f rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19M6 15h4"/></svg></div><h3>Acompte en ligne</h3><p>Carte, Apple Pay, Google Pay. L'argent arrive sur votre compte.</p></div>
+      <div class="f rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 10-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 01-3.4 0"/></svg></div><h3>Rappels automatiques</h3><p>SMS ou e-mail la veille. Beaucoup moins de rendez-vous oubliés.</p></div>
+      <div class="f rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M12 8v13M3 12h18M12 8c-2-4-6-4-6-1s4 1 6 1c2 0 6 2 6-1s-4-3-6 1"/></svg></div><h3>Carte cadeau</h3><p>Vendue en ligne, même quand vous êtes fermé. Idéal à Noël.</p></div>
+      <div class="f rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6.5 7 .9-5.1 4.8 1.3 7L12 17.8 5.8 21.2l1.3-7L2 9.4l7-.9z"/></svg></div><h3>Vos avis Google</h3><p>Mis en avant pour rassurer les nouveaux clients.</p></div>
+      <div class="f rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Horaires en direct</h3><p>« Ouvert maintenant » ou « ouvre demain à 9h », automatiquement.</p></div>
+      <div class="f rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg></div><h3>Carte de fidélité</h3><p>Digitale : le 10e passage offert, sans carte en carton.</p></div>
+      <div class="f rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><h3>Appel, WhatsApp, itinéraire</h3><p>Un geste depuis le téléphone, là où sont vos clients.</p></div>
+      <div class="f big rv"><div><h3>Votre style, vos couleurs, vos photos.</h3><p style="margin-top:8px">Rien n'est un modèle copié-collé : chaque site est dessiné pour votre commerce, et modifiable à tout moment.</p></div><a class="btn dark" href="https://wa.me/33665470993?text=Bonjour%20Ilian%2C%20je%20veux%20ma%20d%C3%A9mo%20gratuite%20pour%20mon%20commerce%20%3A%20">Je veux le mien</a></div>
     </div>
+  </div>
+</section>
+
+<section style="padding-top:20px">
+  <div class="w">
+    <div class="hd rv"><span class="k">Comparez</span><h2 class="d">Louer une page, ou avoir <span class="hot-t">votre</span> site.</h2></div>
+    <div class="cmp">
+      <div class="col bad rv"><h3>Plateforme de réservation</h3><ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>Abonnement chaque mois, tant que vous l'utilisez</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>Votre page affichée à côté de vos concurrents</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>Même présentation que tout le monde</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>Vous arrêtez de payer, vous perdez tout</li></ul></div>
+      <div class="col good rv"><h3>Votre site Ilian Web Express</h3><ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Payé une seule fois, il vous appartient</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Zéro concurrent sur votre page</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Un design unique, à votre image</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>À mettre en bio Instagram, sur Google et sur votre vitrine</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="offre" style="background:var(--cream2)">
+  <div class="w">
+    <div class="hd rv"><span class="k">Tarifs</span><h2 class="d">Un prix. Une fois. <span class="hot-t">Point.</span></h2><p>Pas d'abonnement, pas de commission sur vos rendez-vous, pas de frais cachés.</p></div>
+    <div class="pricing">
+      <div class="plan rv"><h3>Essentiel</h3><div class="price">350 €<small> une fois</small></div><p class="once">Pour être trouvé et contacté facilement.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Site sur-mesure, pensé pour le téléphone</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Demande de rendez-vous en ligne, reçue sur votre WhatsApp</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Prestations & prix, horaires en direct, avis, galerie</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Boutons appel, WhatsApp, itinéraire</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Retouches comprises pendant 1 mois</li>
+        </ul>
+        <a class="btn ghost" href="https://wa.me/33665470993?text=Bonjour%20Ilian%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20l%27offre%20Essentiel%20pour%20mon%20commerce%20%3A%20">Choisir Essentiel</a></div>
+      <div class="plan star rv"><span class="tag">Recommandé</span><h3>Complet</h3><div class="price">490 €<small> une fois</small></div><p class="once">Pour remplir l'agenda et en finir avec les lapins.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Tout l'Essentiel</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Réservation avec créneaux en temps réel</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Acompte ou paiement en ligne</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Rappels automatiques par e-mail ou SMS</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Carte cadeau en ligne + fidélité digitale</li>
+        </ul>
+        <a class="btn hot" href="https://wa.me/33665470993?text=Bonjour%20Ilian%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20l%27offre%20Compl%C3%A8te%20pour%20mon%20commerce%20%3A%20">Choisir Complet</a></div>
+    </div>
+    <div class="guar">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>Démo de votre commerce offerte, sans engagement</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>Vous payez seulement quand le site est en ligne</span>
+    </div>
+    <p class="note">Nom de domaine (environ 10 €/an) à votre nom. Paiement en ligne : frais bancaires du prestataire de paiement. Rappels SMS : coût des SMS refacturé au prix coûtant (les rappels par e-mail sont gratuits).</p>
   </div>
 </section>
 
 <section>
-  <div class="wrap">
-    <span class="sur">Exemples par métier</span>
-    <h2>Déjà prêts pour des commerces du quartier</h2>
-    <p class="intro">Chaque aperçu est fait sur mesure, avec les vraies infos du commerce. Ouvrez celui qui ressemble au vôtre.</p>
-    <div class="probleme" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr))">
-      <a class="carte" style="text-decoration:none" href="la-bocca/"><b>Restaurant</b><br><span style="color:var(--gris)">Trattoria</span></a>
-      <a class="carte" style="text-decoration:none" href="galfano-pizza/"><b>Pizzeria</b><br><span style="color:var(--gris)">Sur place et livraison</span></a>
-      <a class="carte" style="text-decoration:none" href="big-barber/"><b>Barbier</b><br><span style="color:var(--gris)">Coupe et barbe</span></a>
-      <a class="carte" style="text-decoration:none" href="coiffure-femme-247/"><b>Coiffure</b><br><span style="color:var(--gris)">Salon femme</span></a>
-      <a class="carte" style="text-decoration:none" href="loan-nails/"><b>Onglerie</b><br><span style="color:var(--gris)">Avec réservation</span></a>
-      <a class="carte" style="text-decoration:none" href="institut-evanescence/"><b>Institut</b><br><span style="color:var(--gris)">Soins et massages</span></a>
-      <a class="carte" style="text-decoration:none" href="rd-electricite/"><b>Électricien</b><br><span style="color:var(--gris)">Dépannage 7j/7</span></a>
-      <a class="carte" style="text-decoration:none" href="menuiserie-james/"><b>Menuisier</b><br><span style="color:var(--gris)">Sur mesure</span></a>
-      <a class="carte" style="text-decoration:none" href="latelier-m/"><b>Boulangerie</b><br><span style="color:var(--gris)">Pâtisserie et café</span></a>
+  <div class="w">
+    <div class="hd rv"><span class="k">Comment ça marche</span><h2 class="d">Trois étapes. <span class="hot-t">Zéro prise de tête.</span></h2></div>
+    <div class="steps">
+      <div class="st rv"><h3>Je prépare votre démo</h3><p>Envoyez le nom de votre commerce. En 24 h, vous recevez une démo à votre nom, gratuite.</p></div>
+      <div class="st rv"><h3>Vous ajustez</h3><p>Couleurs, textes, prestations, photos : on change tout ce que vous voulez, par message.</p></div>
+      <div class="st rv"><h3>En ligne en 48 h</h3><p>Le site est en ligne, vous le testez, puis vous payez. Une seule fois.</p></div>
     </div>
   </div>
 </section>
 
-<section>
-  <div class="wrap">
-    <span class="sur">Comment ça marche</span>
-    <h2>Trois étapes, zéro prise de tête</h2>
-    <p class="intro">Vous n'avez rien de technique à faire. Je m'occupe de tout.</p>
-    <ol class="etapes">
-      <li><h3>Je prépare votre démo</h3><p>À partir de vos infos publiques (horaires, adresse, photos), je crée une démo de votre site.</p><span class="delai">Gratuit · 24 h</span></li>
-      <li><h3>Vous la regardez</h3><p>Vous me dites ce que vous voulez changer. Si elle ne vous plaît pas, on en reste là.</p><span class="delai">Sans engagement</span></li>
-      <li><h3>Je la mets en ligne</h3><p>Votre site est publié et vous avez votre lien à partager partout.</p><span class="delai">48 h · 350 €</span></li>
-    </ol>
-  </div>
-</section>
-
-<section class="faq" style="padding-top:0">
-  <div class="wrap">
-    <div>
-      <span class="sur">Questions fréquentes</span>
-      <h2>Vous vous demandez sûrement…</h2>
-    </div>
-    <div>
-      <details><summary>Y a-t-il un abonnement ?</summary><p>Non. Vous payez 350 € une seule fois. L'hébergement du site est inclus, sans frais mensuels.</p></details>
-      <details><summary>Je n'y connais rien en informatique.</summary><p>Ce n'est pas un problème : vous n'avez rien à installer ni à gérer. Vous m'envoyez vos infos par message, je fais le reste.</p></details>
-      <details><summary>Je n'ai pas de belles photos.</summary><p>Les photos prises avec votre téléphone suffisent. Je les recadre et les optimise pour le site.</p></details>
-      <details><summary>Et si je change mes horaires ou ma carte ?</summary><p>Envoyez-moi un message. Les petites mises à jour sont offertes le premier mois, puis à petit prix.</p></details>
-      <details><summary>Puis-je avoir mon propre nom de domaine ?</summary><p>Oui, en option (par exemple votre-commerce.fr). Il est enregistré à votre nom et coûte en général une dizaine d'euros par an.</p></details>
-      <details><summary>Pourquoi pas juste une page Facebook ?</summary><p>Un site vous appartient, apparaît mieux sur Google et s'ouvre sans compte. Il complète vos réseaux au lieu de dépendre d'eux.</p></details>
+<section style="padding-top:10px">
+  <div class="w">
+    <div class="me rv">
+      <div class="av"><svg viewBox="0 0 32 32"><path d="M6 9l4 14L16 11l6 12L26 9" fill="none" stroke="#ff5a36" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div><h3>Moi, c'est Ilian.</h3><p>Je crée des sites pour les commerces du Val-d'Oise et d'Île-de-France, depuis Taverny. Pas d'agence, pas d'intermédiaire : vous parlez directement à la personne qui construit votre site, et je réponds vite.</p></div>
     </div>
   </div>
 </section>
 
-<section class="final">
-  <div class="wrap">
-    <span class="sur">Prêt à vous lancer ?</span>
-    <h2>Votre démo gratuite en 24 h</h2>
-    <p>Vous avez reçu ce lien par message ? Répondez-y simplement avec le nom de votre commerce, je m'occupe du reste.</p>
-    <div class="ctas" id="contact">
-      <a class="btn btn-vif" href="restaurant/">Revoir l'exemple</a>
+<section id="faq" style="padding-top:20px">
+  <div class="w">
+    <div class="hd rv"><span class="k">Questions</span><h2 class="d">Vous vous demandez sûrement…</h2></div>
+    <details><summary>Je n'y connais rien en informatique. C'est grave ?</summary><p>Pas du tout. Je m'occupe de tout : textes, mise en page, mise en ligne. Vous m'envoyez quelques photos depuis votre téléphone, c'est tout.</p></details>
+    <details><summary>Est-ce que je paie avant de voir le site ?</summary><p>Non. La démo est gratuite, et vous payez seulement une fois le site en ligne.</p></details>
+    <details><summary>Y a-t-il un abonnement ?</summary><p>Non. Vous payez une fois. Seuls le nom de domaine (environ 10 €/an, à votre nom) et, si vous les activez, les SMS de rappel et les frais du paiement en ligne ont un coût.</p></details>
+    <details><summary>Je suis déjà sur une plateforme de réservation. Pourquoi un site ?</summary><p>Votre site est à vous : pas de concurrents affichés à côté, un design à votre image, et un lien unique à mettre partout (Instagram, Google, vitrine).</p></details>
+    <details><summary>Je ne suis pas un salon. C'est possible ?</summary><p>Oui : restaurant, boulangerie, artisan, boutique… Le site est adapté à votre métier (commande, réservation de table, demande de devis).</p></details>
+    <details><summary>Et si je veux changer quelque chose plus tard ?</summary><p>Les retouches sont comprises pendant 1 mois. Ensuite, chaque changement se fait rapidement, sur simple message.</p></details>
+  </div>
+</section>
+
+<section class="fin">
+  <div class="w">
+    <span class="k">Démo gratuite</span>
+    <h2 class="d">Votre site, à votre nom, en 24 h.</h2>
+    <p>Envoyez-moi juste le nom de votre commerce. Vous recevez une démo personnalisée, sans engagement.</p>
+    <div class="cta">
+      <a class="btn dark" href="https://wa.me/33665470993?text=Bonjour%20Ilian%2C%20je%20veux%20ma%20d%C3%A9mo%20gratuite%20pour%20mon%20commerce%20%3A%20">Recevoir ma démo sur WhatsApp</a>
+      <a class="btn ghost" href="https://instagram.com/ilianwebexpress">Écrire « DÉMO » sur Instagram</a>
+    </div>
+    <div class="contact">
+      <a href="tel:+33665470993"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.7a2 2 0 01-.5 2.1L8 9.8a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.7.7a2 2 0 011.7 2z"/></svg>06 65 47 09 93</a>
+      <a href="mailto:iliansinseau@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M3 6l9 7 9-7"/></svg>iliansinseau@gmail.com</a>
     </div>
   </div>
 </section>
-</main>
+<footer><div class="w"><span>© Ilian Web Express · Taverny (95)</span><span>Sites pour salons, barbiers, instituts et commerces</span></div></footer>
 
-<footer>
-  <div class="wrap">
-    <span>© <span id="annee">2026</span> Ilian Web Express</span>
-    <span>Sites vitrines pour commerces locaux</span>
-  </div>
-</footer>
+<div class="bar"><a class="btn ghost" href="#exemples">Exemples</a><a class="btn hot" href="https://wa.me/33665470993?text=Bonjour%20Ilian%2C%20je%20veux%20ma%20d%C3%A9mo%20gratuite%20pour%20mon%20commerce%20%3A%20">Démo gratuite</a></div>
 
 <script>
-document.getElementById('annee').textContent=new Date().getFullYear();
-// Pour afficher un bouton de contact, remplir une ou deux lignes ci-dessous
-// (exemple : var EMAIL='moi@exemple.fr'; var TEL='0612345678';)
-var EMAIL='iliansinseau@gmail.com', TEL='0665470993';
-(function(){
-  var zone=document.getElementById('contact');
-  function bouton(href,texte){var a=document.createElement('a');a.className='btn btn-ligne';a.href=href;a.textContent=texte;zone.insertBefore(a,zone.firstChild);}
-  if(EMAIL) bouton('mailto:'+EMAIL+'?subject='+encodeURIComponent('Démo gratuite pour mon commerce'),'Écrire un email');
-  if(TEL) bouton('sms:'+TEL+'?&body='+encodeURIComponent('Bonjour, je veux une démo gratuite pour mon commerce : '),'Envoyer un SMS');
-})();
+(function(){var r=document.querySelectorAll(".rv");if(!("IntersectionObserver" in window)){r.forEach(function(x){x.classList.add("vu")});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("vu");io.unobserve(e.target)}})},{threshold:.1});r.forEach(function(x){io.observe(x)})})();
 </script>
 </body>
 </html>
