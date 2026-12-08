@@ -1,0 +1,134 @@
+{
+ "slug": "auto-ecole-des-brotteaux",
+ "mode": "apercu",
+ "site_actuel": "https://www.auto-ecole-des-brotteaux.fr/",
+ "nom": "Auto-école des Brotteaux",
+ "nom_court": "Auto-école des Brotteaux",
+ "baseline": "Lyon 6e",
+ "ville": "Lyon",
+ "titre_page": "Auto-école à Lyon 6e",
+ "accent": "#F2542D",
+ "motif": "route",
+ "devis": "auto-ecole",
+ "initiales": "AB",
+ "avis": true,
+ "hero_etiquette": "Lyon 6e · 75 et 98 cours Vitton",
+ "titre": [
+  "Le permis à Lyon,",
+  "en famille,",
+  "depuis plus de 30 ans."
+ ],
+ "accroche": "Auto, moto, bateau et conduite accompagnée, avec simulateur illimité, cours de code avec un enseignant et échauffement le jour de l'examen.",
+ "faits": [
+  {
+   "t": "Éligible CPF",
+   "icone": "permis"
+  },
+  {
+   "t": "Permis à 1 € par jour",
+   "icone": "euro"
+  }
+ ],
+ "services_titre": "Nos formations",
+ "services_intro": "Une entreprise familiale, la famille Claret, et des enseignants qualifiés.",
+ "services": [
+  {
+   "t": "Permis B",
+   "d": "Boîte manuelle, avec évaluation de départ. Sans code : 1 199 €.",
+   "icone": "volant"
+  },
+  {
+   "t": "Boîte automatique",
+   "d": "Moins d'heures en moyenne, idéal en ville.",
+   "icone": "voiture"
+  },
+  {
+   "t": "Conduite accompagnée",
+   "d": "Pour arriver à l'examen avec de l'expérience.",
+   "icone": "personnes"
+  },
+  {
+   "t": "Permis moto et 125 cm³",
+   "d": "Permis moto 749 €, formation 125 cm³ de 7 h à 349 €.",
+   "icone": "outil"
+  },
+  {
+   "t": "Permis bateau",
+   "d": "Côtier, avec notre école bateau.",
+   "icone": "repere"
+  },
+  {
+   "t": "Récupération de points",
+   "d": "Stages et formations complémentaires.",
+   "icone": "permis"
+  }
+ ],
+ "engagements_titre": "Ce qui nous différencie",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Un suivi personnalisé",
+   "icone": "personnes"
+  },
+  {
+   "t": "Un échauffement le jour de l'examen",
+   "icone": "volant"
+  },
+  {
+   "t": "Le simulateur en illimité",
+   "icone": "graphique"
+  },
+  {
+   "t": "Des cours de code avec un enseignant",
+   "icone": "permis"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Pré-inscription",
+   "d": "En ligne, en trois champs, ou à l'agence."
+  },
+  {
+   "t": "Évaluation de départ",
+   "d": "Pour savoir combien de leçons il vous faut."
+  },
+  {
+   "t": "Vous conduisez",
+   "d": "Jusqu'à l'examen, avec un échauffement le jour J."
+  }
+ ],
+ "devis_titre": "Votre pré-inscription",
+ "devis_bouton": "Être rappelé",
+ "cta": "Je me pré-inscris",
+ "cta_court": "S'inscrire",
+ "devis_intro": "Dites-nous ce qui vous intéresse, on vous rappelle.",
+ "contact": {
+  "tel": "04 78 89 40 15",
+  "adresse": "75 et 98 cours Vitton, 69006 Lyon",
+  "horaires": [
+   [
+    "Lundi",
+    "14 h – 19 h"
+   ],
+   [
+    "Mardi – mercredi",
+    "9 h – 19 h"
+   ],
+   [
+    "Jeudi – vendredi",
+    "9 h – 12 h, 14 h – 19 h"
+   ],
+   [
+    "Samedi",
+    "9 h – 13 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Votre site passe de Joomla à une page rapide, pensée pour le téléphone",
+  "Fautes corrigées : « acccompagné », « PERMIS M OTO », « Beneficiez »…",
+  "Le lien « Permis moto » mène au permis moto, plus à la page bateau",
+  "Les adresses des deux agences écrites en clair, pas seulement sur une carte",
+  "Pré-inscription en trois champs, en haut de page"
+ ]
+}

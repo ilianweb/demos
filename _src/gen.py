@@ -151,14 +151,14 @@ def render(d):
     if apercu:
         preview = f'''<div class="preview"><div class="wrap preview__in">
   <p><b>Aperçu</b> de votre nouveau site · Ilian Web Express</p>
-  <a href="{e(d["site_actuel"])}" target="_blank" rel="noopener nofollow">Site actuel ↗</a>
+  {f'<a href="{e(d["site_actuel"])}" target="_blank" rel="noopener nofollow">Site actuel ↗</a>' if d.get("site_actuel") else ''}
   <button type="button" data-changes aria-expanded="false" aria-controls="changes">Ce qui change</button>
 </div></div>'''
         lis = "".join(f"<li>{e(x)}</li>" for x in d.get("changements", []))
         changes = f'''<aside class="changes-box" id="changes" hidden aria-label="Ce qui change">
-  <button class="x" type="button" aria-label="Fermer">{ico("fleche").replace("<svg", "<svg style='transform:rotate(180deg);width:16px;height:16px'")}</button>
-  <h2>Ce qui change par rapport à votre site</h2><ul>{lis}</ul>
-  <p>Vos textes, vos services et votre nom sont conservés. Aperçu non publié, visible uniquement avec ce lien.</p>
+  <button class="x" type="button" aria-label="Fermer"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="2"/></svg></button>
+  <h2>{e(d.get("changements_titre", "Ce qui change par rapport à votre site"))}</h2><ul>{lis}</ul>
+  <p>{e(d.get("changements_note", "Vos textes, vos services et votre nom sont conservés. Aperçu non publié, visible uniquement avec ce lien."))}</p>
 </aside>'''
     elif exemple:
         preview = '''<div class="preview"><div class="wrap preview__in">
@@ -169,6 +169,8 @@ def render(d):
     title_lines = d["titre"]
     h1 = "<br>".join(e(x) if i < len(title_lines) - 1 else f"<em>{e(x)}</em>" for i, x in enumerate(title_lines))
     facts = "".join(f"<li>{ico(f.get('icone', 'check'))}{e(f['t'])}</li>" for f in d.get("faits", []))
+    if d.get("avis"):
+        facts += f'<li>{ico("etoile")}<a href="{maps}" target="_blank" rel="noopener">Nos avis Google</a></li>'
     svcs = "".join(f'<li class="rv">{ico(s.get("icone", "check"))}<h3>{e(s["t"])}</h3><p>{e(s["d"])}</p></li>' for s in d["services"])
     pledges = "".join(f'<li class="rv">{ico(p.get("icone", "check"))}<span>{e(p["t"])}</span></li>' for p in d.get("engagements", []))
     steps = "".join(f'<li class="rv"><h3>{e(s["t"])}</h3><p>{e(s["d"])}</p></li>' for s in d.get("etapes", []))
@@ -236,7 +238,7 @@ def render(d):
   <div class="contact">
     <div><h3>Adresse</h3><p>{e(c.get("adresse", ""))}</p><p style="margin-top:10px"><a href="{maps}" target="_blank" rel="noopener">Itinéraire ↗</a></p></div>
     <div><h3>Contact</h3>{f'<p><a class="big-tel" href="tel:{tel_uri(tel)}">{e(tel)}</a></p>' if tel else ''}{f'<p style="margin-top:8px"><a href="mailto:{e(c["email"])}">{e(c["email"])}</a></p>' if c.get("email") else ''}</div>
-    <div><h3>Horaires</h3><ul>{hours}</ul></div>
+    {f'<div><h3>Horaires</h3><ul>{hours}</ul></div>' if hours else ''}
   </div></div></section>
 </main>
 <footer class="ft"><div class="wrap">

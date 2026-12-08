@@ -1,0 +1,88 @@
+{
+ "slug": "auto-ecole-saint-tronc",
+ "mode": "apercu",
+ "nom": "Auto-école Saint Tronc",
+ "nom_court": "Auto-école Saint Tronc",
+ "baseline": "Marseille 10e",
+ "ville": "Marseille",
+ "titre_page": "Auto-école à Marseille 10e",
+ "accent": "#2E6BFF",
+ "motif": "route",
+ "devis": "auto-ecole",
+ "initiales": "ST",
+ "avis": true,
+ "hero_etiquette": "Marseille 10e · quartier Saint-Tronc",
+ "titre": [
+  "Votre permis",
+  "à Saint-Tronc,",
+  "depuis 1988."
+ ],
+ "accroche": "Une entreprise familiale du quartier : formation à la conduite en boîte manuelle et automatique, leçons du lundi au samedi.",
+ "faits": [
+  {
+   "t": "Entreprise familiale",
+   "icone": "personnes"
+  },
+  {
+   "t": "Depuis 1988",
+   "icone": "horloge"
+  }
+ ],
+ "services_titre": "Nos formations",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Permis B, boîte manuelle",
+   "d": "La formation classique, avec un moniteur qui vous suit.",
+   "icone": "volant"
+  },
+  {
+   "t": "Permis B, boîte automatique",
+   "d": "Souvent moins d'heures, idéal en ville.",
+   "icone": "voiture"
+  },
+  {
+   "t": "Leçons du lundi au samedi",
+   "d": "Le bureau vous accueille du lundi au vendredi.",
+   "icone": "calendrier"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Pré-inscription",
+   "d": "En trois champs, depuis votre téléphone."
+  },
+  {
+   "t": "On vous rappelle",
+   "d": "Pour choisir la formule et la boîte."
+  },
+  {
+   "t": "Vous conduisez",
+   "d": "Avec un moniteur du quartier, jusqu'à l'examen."
+  }
+ ],
+ "devis_titre": "Votre pré-inscription",
+ "devis_bouton": "Être rappelé",
+ "cta": "Je me pré-inscris",
+ "cta_court": "S'inscrire",
+ "devis_intro": "Dites-nous ce qui vous intéresse, on vous rappelle.",
+ "contact": {
+  "tel": "04 91 26 20 88",
+  "adresse": "223 boulevard Paul Claudel, 13010 Marseille",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "10 h – 12 h 30, 15 h – 18 h"
+   ]
+  ]
+ },
+ "changements_titre": "Ce que ce site vous apporte",
+ "changements_note": "Préparé à partir de vos informations publiques. Aperçu non publié, visible uniquement avec ce lien.",
+ "changements": [
+  "Aujourd'hui, vos futurs élèves ne trouvent que votre fiche Google : pas de site à votre nom",
+  "Une page à votre nom, avec vos formations et vos horaires",
+  "Une pré-inscription en trois champs, directement depuis le téléphone",
+  "Un lien direct vers vos avis Google",
+  "Votre numéro cliquable, et une barre « Appeler / S'inscrire » en bas de l'écran"
+ ]
+}

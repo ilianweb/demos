@@ -1,0 +1,118 @@
+{
+ "slug": "tds-demenagement",
+ "mode": "apercu",
+ "site_actuel": "https://www.tds-toulouse.fr/",
+ "nom": "TDS Déménagement",
+ "nom_court": "TDS Déménagement",
+ "baseline": "Déménageur · Toulouse",
+ "ville": "Toulouse",
+ "titre_page": "Déménageur à Toulouse",
+ "accent": "#E4572E",
+ "motif": "cartons",
+ "devis": "demenagement",
+ "initiales": "TDS",
+ "avis": true,
+ "hero_etiquette": "Toulouse, France et Europe",
+ "titre": [
+  "Votre déménageur",
+  "à Toulouse,",
+  "depuis 30 ans."
+ ],
+ "accroche": "Particuliers et entreprises, en France et en Europe. Une cinquantaine de camions, 6 monte-meubles et une société familiale pour un devis sur mesure.",
+ "faits": [
+  {
+   "t": "30 ans d'expertise",
+   "icone": "horloge"
+  },
+  {
+   "t": "Membre de la Chambre syndicale du déménagement",
+   "icone": "bouclier"
+  }
+ ],
+ "services_titre": "Ce que nous faisons pour vous",
+ "services_intro": "Quatre formules, Ergo, Ergo+, Standard et Prestige, pour payer seulement ce dont vous avez besoin.",
+ "services": [
+  {
+   "t": "Déménagement de particuliers",
+   "d": "En France et en Europe, avec la formule qui vous convient.",
+   "icone": "maison"
+  },
+  {
+   "t": "Entreprises et transferts",
+   "d": "Bureaux, locaux, archives : une organisation sur mesure.",
+   "icone": "personnes"
+  },
+  {
+   "t": "Garde-meubles et stockage",
+   "d": "3 entrepôts, 4 000 m³ pour garder vos affaires entre deux logements.",
+   "icone": "cle"
+  },
+  {
+   "t": "Monte-meubles avec technicien",
+   "d": "6 monte-meubles et échelles électriques pour les étages difficiles.",
+   "icone": "outil"
+  },
+  {
+   "t": "Véhicules de collection et de luxe",
+   "d": "Un transport dédié pour les voitures qui comptent.",
+   "icone": "voiture"
+  },
+  {
+   "t": "Levage et grutage",
+   "d": "Pour les objets lourds ou volumineux.",
+   "icone": "camion"
+  }
+ ],
+ "engagements_titre": "Déménager, et penser à la planète",
+ "engagements_intro": "Des engagements concrets, rares dans le métier.",
+ "engagements": [
+  {
+   "t": "Visite à distance par visioconférence",
+   "icone": "bulle"
+  },
+  {
+   "t": "Cartons réutilisables",
+   "icone": "carton"
+  },
+  {
+   "t": "Un arbre planté par déménagement avec Reforest'Action",
+   "icone": "brillant"
+  },
+  {
+   "t": "Livraisons en véhicule électrique ou vélo cargo",
+   "icone": "camion"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous décrivez votre déménagement",
+   "d": "Adresse de départ, d'arrivée et date : c'est tout."
+  },
+  {
+   "t": "Visite et devis",
+   "d": "À distance en visio ou sur place, puis votre devis détaillé."
+  },
+  {
+   "t": "Le jour J",
+   "d": "Notre équipe s'occupe de tout, avec la formule choisie."
+  }
+ ],
+ "contact": {
+  "tel": "05 31 61 41 42",
+  "email": "contact@tds-toulouse.fr",
+  "adresse": "3 rue du Languedoc, 31000 Toulouse",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "9 h – 19 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Les blocs « Accordion Label » et « Read More » laissés vides deviennent de vrais contenus",
+  "Un seul chiffre partout : nombre d'agences et délai du devis harmonisés (à confirmer avec vous)",
+  "Appel et devis à portée de pouce sur téléphone, sur toute la page",
+  "Vos engagements écologiques mis en avant : ils vous distinguent",
+  "Une page plus courte, sans blocs répétés"
+ ]
+}

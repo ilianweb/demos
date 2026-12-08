@@ -1,0 +1,112 @@
+{
+ "slug": "bac-eco",
+ "mode": "apercu",
+ "site_actuel": "https://www.bac-eco.com/",
+ "nom": "BAC ECO",
+ "nom_court": "BAC ECO",
+ "baseline": "Déménagement zéro déchet · Nantes",
+ "ville": "Nantes",
+ "titre_page": "Déménagement zéro déchet à Nantes",
+ "accent": "#3FB06B",
+ "motif": "cartons",
+ "devis": "demenagement",
+ "initiales": "BE",
+ "avis": true,
+ "hero_etiquette": "Nantes, Pays de la Loire et Bretagne",
+ "titre": [
+  "Le déménagement",
+  "zéro déchet,",
+  "à Nantes depuis 2009."
+ ],
+ "accroche": "Des bacs réutilisables à la place des cartons, des encombrants revalorisés ou recyclés : un déménagement sur mesure pour les particuliers et les professionnels.",
+ "faits": [
+  {
+   "t": "Depuis 2009",
+   "icone": "horloge"
+  },
+  {
+   "t": "Devis gratuit",
+   "icone": "euro"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "Nantes, Loire-Atlantique, Vendée et Bretagne, de Saint-Nazaire à Vannes.",
+ "services": [
+  {
+   "t": "Déménagement zéro déchet",
+   "d": "Pour particuliers et professionnels, avec des bacs réutilisables.",
+   "icone": "camion"
+  },
+  {
+   "t": "Location de bacs",
+   "d": "Livrés chez vous, à la place des cartons jetables.",
+   "icone": "carton"
+  },
+  {
+   "t": "Évacuation d'encombrants",
+   "d": "Revalorisés ou recyclés.",
+   "icone": "brillant"
+  },
+  {
+   "t": "Montage et démontage",
+   "d": "Vos meubles démontés et remontés.",
+   "icone": "outil"
+  },
+  {
+   "t": "Garde-meubles",
+   "d": "Pour stocker vos affaires le temps qu'il faut.",
+   "icone": "cle"
+  }
+ ],
+ "engagements_titre": "Pourquoi le zéro déchet",
+ "engagements_intro": "Plus sûr pour vos affaires, et rien qui finit à la poubelle.",
+ "engagements": [
+  {
+   "t": "Des bacs solides, plus sûrs que le carton",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Des encombrants revalorisés",
+   "icone": "brillant"
+  },
+  {
+   "t": "Une équipe professionnelle et respectueuse",
+   "icone": "personnes"
+  },
+  {
+   "t": "Un accompagnement personnalisé",
+   "icone": "bulle"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Devis gratuit",
+   "d": "Chez vous ou dans vos locaux, sur rendez-vous."
+  },
+  {
+   "t": "Livraison des bacs",
+   "d": "Vos bacs livrés à domicile."
+  },
+  {
+   "t": "Le jour J",
+   "d": "On déménage, puis les bacs repartent servir."
+  }
+ ],
+ "contact": {
+  "tel": "06 50 37 15 26",
+  "adresse": "5 rue des Petites Industries, 44470 Carquefou",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "8 h 30 – 18 h 30"
+   ]
+  ]
+ },
+ "changements": [
+  "Votre concept zéro déchet expliqué en un coup d'œil, avec les étapes",
+  "Un formulaire de devis directement sur l'accueil",
+  "Un lien direct vers vos avis Google, pas seulement la note",
+  "Libellés harmonisés (garde-meubles, encombrants)",
+  "Numéro mobile cliquable en haut de chaque page"
+ ]
+}

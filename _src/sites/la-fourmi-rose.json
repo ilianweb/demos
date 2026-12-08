@@ -1,0 +1,98 @@
+{
+ "slug": "la-fourmi-rose",
+ "mode": "apercu",
+ "site_actuel": "https://demenagementlafourmirose.com/",
+ "nom": "La Fourmi Rose Déménagement",
+ "nom_court": "La Fourmi Rose",
+ "baseline": "Déménagement · Toulouse",
+ "ville": "Toulouse",
+ "titre_page": "Déménagement à Toulouse",
+ "accent": "#EC5B93",
+ "motif": "cartons",
+ "devis": "demenagement",
+ "initiales": "FR",
+ "avis": true,
+ "hero_etiquette": "Toulouse et toute l'Occitanie",
+ "titre": [
+  "Le spécialiste",
+  "du déménagement",
+  "à Toulouse."
+ ],
+ "accroche": "Local ou régional, on vous accompagne du début à la fin. Devis personnalisé gratuit et sans engagement, biens assurés pendant tout le déménagement.",
+ "faits": [
+  {
+   "t": "Devis gratuit, sans engagement",
+   "icone": "euro"
+  },
+  {
+   "t": "Biens assurés",
+   "icone": "bouclier"
+  }
+ ],
+ "services_titre": "Nos offres",
+ "services_intro": "Du grand déménagement aux quelques meubles, il y a une formule pour vous.",
+ "services": [
+  {
+   "t": "Déménagement complet",
+   "d": "Chargement, transport et livraison, protection sous couvertures, emballage possible, démontage et remontage.",
+   "icone": "camion"
+  },
+  {
+   "t": "Petits déménagements",
+   "d": "Quelques meubles, des cartons ou un petit studio : transport et aide à la manipulation.",
+   "icone": "carton"
+  },
+  {
+   "t": "Camion avec chauffeur",
+   "d": "La solution la moins chère : notre chauffeur transporte et peut aider au chargement.",
+   "icone": "voiture"
+  }
+ ],
+ "engagements_titre": "Nos points forts",
+ "engagements_intro": "Ce qui fait que nos clients nous recommandent.",
+ "engagements": [
+  {
+   "t": "Des tarifs compétitifs et garantis",
+   "icone": "euro"
+  },
+  {
+   "t": "Les meubles transportés à l'unité",
+   "icone": "carton"
+  },
+  {
+   "t": "Un ou plusieurs points de livraison",
+   "icone": "repere"
+  },
+  {
+   "t": "Des déménageurs confirmés",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez votre devis",
+   "d": "Le formulaire ci-dessous, ou un appel."
+  },
+  {
+   "t": "On vous répond rapidement",
+   "d": "Avec un devis personnalisé, gratuit et sans engagement."
+  },
+  {
+   "t": "On déménage",
+   "d": "Vous déménagez sereinement, vos biens sont assurés."
+  }
+ ],
+ "contact": {
+  "tel": "06 05 89 28 87",
+  "email": "demenagementlafourmirose@gmail.com",
+  "adresse": "203 avenue de Fronton, 31200 Toulouse",
+  "horaires": []
+ },
+ "changements": [
+  "Les boutons « Devis gratuit » mènent enfin au formulaire (aujourd'hui ils ne mènent nulle part)",
+  "Fautes corrigées : « répondrons », « certifies », « assureés », « peut de meubles »…",
+  "Un formulaire de devis court, en haut de page sur téléphone",
+  "Un lien direct vers vos avis Google",
+  "Numéro cliquable partout, et une barre « Appeler / Devis » en bas de l'écran"
+ ]
+}

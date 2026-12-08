@@ -1,0 +1,122 @@
+{
+ "slug": "lively-demenagement",
+ "mode": "apercu",
+ "site_actuel": "https://www.livelydemenagement.com/",
+ "nom": "Lively Déménagement",
+ "nom_court": "Lively Déménagement",
+ "baseline": "Déménagement · Lyon",
+ "ville": "Lyon",
+ "titre_page": "Déménagement à Lyon",
+ "accent": "#12B5A6",
+ "motif": "cartons",
+ "devis": "demenagement",
+ "initiales": "L",
+ "avis": true,
+ "hero_etiquette": "Lyon, France et international",
+ "titre": [
+  "Votre partenaire",
+  "de confiance",
+  "pour déménager serein."
+ ],
+ "accroche": "Courte ou longue distance, en France et à l'international : devis gratuit et visite technique dans tout Lyon et ses environs.",
+ "faits": [
+  {
+   "t": "Devis gratuit",
+   "icone": "euro"
+  },
+  {
+   "t": "Visite technique",
+   "icone": "maison"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "Pour les particuliers et les professionnels, de Villeurbanne à Tassin-la-Demi-Lune.",
+ "services": [
+  {
+   "t": "Courte distance",
+   "d": "Dans Lyon et ses environs, rapide et soigné.",
+   "icone": "camion"
+  },
+  {
+   "t": "Longue distance",
+   "d": "Partout en France, avec un service sur mesure.",
+   "icone": "repere"
+  },
+  {
+   "t": "International",
+   "d": "Suisse, Italie, Espagne, Belgique, Luxembourg, Allemagne, Monaco.",
+   "icone": "voiture"
+  },
+  {
+   "t": "Emballage et montage",
+   "d": "Emballage, déballage, démontage et remontage de vos meubles.",
+   "icone": "carton"
+  },
+  {
+   "t": "Objets lourds ou précieux",
+   "d": "Transport sécurisé pour ce qui compte le plus.",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Garde-meuble",
+   "d": "Pour garder vos affaires le temps qu'il faut.",
+   "icone": "cle"
+  }
+ ],
+ "engagements_titre": "Pourquoi Lively",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Une équipe de déménageurs expérimentés",
+   "icone": "personnes"
+  },
+  {
+   "t": "La flexibilité sur vos dates",
+   "icone": "calendrier"
+  },
+  {
+   "t": "Des prix compétitifs",
+   "icone": "euro"
+  },
+  {
+   "t": "Le respect des délais",
+   "icone": "horloge"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez votre devis",
+   "d": "Le formulaire ci-dessous ou un appel."
+  },
+  {
+   "t": "Visite technique",
+   "d": "Dans Lyon et ses environs, pour un devis juste."
+  },
+  {
+   "t": "Le jour J",
+   "d": "On s'occupe de tout, vous déménagez serein."
+  }
+ ],
+ "contact": {
+  "tel": "06 03 39 21 66",
+  "email": "lively.demenagement@gmail.com",
+  "adresse": "La Mulatière (69350), près de Lyon",
+  "horaires": [
+   [
+    "Lundi – samedi",
+    "8 h – 19 h"
+   ],
+   [
+    "Dimanche",
+    "Fermé"
+   ]
+  ]
+ },
+ "changements": [
+  "Le bouton « Devis gratuit » ouvre enfin un formulaire (aujourd'hui il ne mène à rien)",
+  "Les rubriques « Mécanique, Carrosserie, Dépannage » héritées d'un autre site retirées du menu",
+  "Fautes corrigées : « Entreprese », « Villeurbaine »",
+  "Une adresse claire, au lieu de Lyon et La Mulatière mélangés",
+  "Un lien direct vers vos avis Google, pas seulement une note"
+ ]
+}

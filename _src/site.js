@@ -45,5 +45,4 @@ if (box && open) {
   open.addEventListener('click', () => set(box.hidden));
   $('.x', box).addEventListener('click', () => { set(false); open.focus(); });
   addEventListener('keydown', (e) => { if (e.key === 'Escape' && !box.hidden) { set(false); open.focus(); } });
-  setTimeout(() => { if (box.hidden && scrollY < 200) set(true); }, 2600);
 }

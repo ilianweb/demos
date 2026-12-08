@@ -1,0 +1,112 @@
+{
+ "slug": "medard-demenagements",
+ "mode": "apercu",
+ "site_actuel": "https://www.demenagements-nantes.fr/",
+ "nom": "Médard Déménagements",
+ "nom_court": "Médard Déménagements",
+ "baseline": "Déménagement · Nantes",
+ "ville": "Nantes",
+ "titre_page": "Déménagement à Nantes",
+ "accent": "#2D6CDF",
+ "motif": "cartons",
+ "devis": "demenagement",
+ "initiales": "M",
+ "avis": true,
+ "hero_etiquette": "Nantes et Loire-Atlantique · depuis 2012",
+ "titre": [
+  "Le déménagement",
+  "en toute",
+  "sérénité."
+ ],
+ "accroche": "Depuis 2012, une entreprise familiale qui déménage les particuliers et les entreprises à Nantes et dans toute la Loire-Atlantique.",
+ "faits": [
+  {
+   "t": "Entreprise familiale depuis 2012",
+   "icone": "personnes"
+  },
+  {
+   "t": "Devis gratuit",
+   "icone": "euro"
+  }
+ ],
+ "services_titre": "Nos formules",
+ "services_intro": "Rezé, Saint-Herblain, Saint-Nazaire, Carquefou, Orvault et toute la Loire-Atlantique.",
+ "services": [
+  {
+   "t": "Formule Confort",
+   "d": "Protection, chargement, transport et livraison de vos biens.",
+   "icone": "camion"
+  },
+  {
+   "t": "Formule Confort +",
+   "d": "On fait même le démontage et le remontage des meubles.",
+   "icone": "outil"
+  },
+  {
+   "t": "Déménagement d'entreprise",
+   "d": "Une formule sur mesure, adaptée à votre secteur d'activité.",
+   "icone": "personnes"
+  },
+  {
+   "t": "Stockage et garde-meuble",
+   "d": "Pour garder vos affaires en sécurité entre deux logements.",
+   "icone": "cle"
+  }
+ ],
+ "engagements_titre": "Les forces de Médard Déménagements",
+ "engagements_intro": "Une relation fondée sur la confiance et des services personnalisés.",
+ "engagements": [
+  {
+   "t": "Une entreprise locale",
+   "icone": "repere"
+  },
+  {
+   "t": "Des services réactifs",
+   "icone": "horloge"
+  },
+  {
+   "t": "Proches de nos clients",
+   "icone": "personnes"
+  },
+  {
+   "t": "Votre mobilier protégé",
+   "icone": "bouclier"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous nous contactez",
+   "d": "Par téléphone ou avec le formulaire."
+  },
+  {
+   "t": "On choisit la formule ensemble",
+   "d": "Avec nos conseillers, selon votre budget."
+  },
+  {
+   "t": "On déménage, vous vous installez",
+   "d": "En toute sérénité, avec les services + si besoin."
+  }
+ ],
+ "contact": {
+  "tel": "07 68 63 07 99",
+  "email": "secretariat@demenagements-nantes.fr",
+  "adresse": "2 place Jean V, Bureau 3, 44000 Nantes",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "9 h – 18 h, non-stop"
+   ],
+   [
+    "Samedi",
+    "9 h – 12 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Votre numéro visible en haut de chaque page (il n'apparaît pas sur votre accueil actuel)",
+  "Un vrai formulaire de devis sur l'accueil, au lieu d'un lien vers une autre page",
+  "Titres en double supprimés, petites fautes corrigées",
+  "Vos 4 étapes résumées en 3, plus lisibles sur téléphone",
+  "Un lien direct vers vos avis Google"
+ ]
+}

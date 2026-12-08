@@ -1,0 +1,123 @@
+{
+ "slug": "conciergerie-tete-dor",
+ "mode": "apercu",
+ "site_actuel": "https://conciergerietetedor.fr/",
+ "nom": "Conciergerie Tête-d'Or",
+ "nom_court": "Conciergerie Tête-d'Or",
+ "baseline": "Location courte durée · Lyon",
+ "ville": "Lyon",
+ "titre_page": "Conciergerie Airbnb à Lyon",
+ "accent": "#D4A24C",
+ "fond": "#12100C",
+ "motif": "maisons",
+ "devis": "conciergerie",
+ "initiales": "TO",
+ "avis": true,
+ "hero_etiquette": "Lyon, Paris et Annecy",
+ "titre": [
+  "Transformez",
+  "votre logement",
+  "en source de revenus."
+ ],
+ "accroche": "Annonce, accueil, ménage et maintenance : votre logement prêt à la location en 48 heures, pour 20 % de frais de gestion par réservation.",
+ "faits": [
+  {
+   "t": "Prêt en 48 heures",
+   "icone": "horloge"
+  },
+  {
+   "t": "20 % de frais de gestion",
+   "icone": "euro"
+  },
+  {
+   "t": "Vu sur Le Figaro",
+   "icone": "etoile"
+  }
+ ],
+ "services_titre": "Ce que la conciergerie fait pour vous",
+ "services_intro": "Lyon, Villeurbanne, Caluire-et-Cuire, Tassin-la-Demi-Lune, Champagne-au-Mont-d'Or, Paris et Annecy.",
+ "services": [
+  {
+   "t": "Accueil des voyageurs",
+   "d": "Arrivées et départs gérés, pour que vous n'ayez pas à vous déplacer.",
+   "icone": "cle"
+  },
+  {
+   "t": "Entretien et maintenance",
+   "d": "Nettoyage après chaque départ, petites réparations.",
+   "icone": "brillant"
+  },
+  {
+   "t": "Optimisation de l'annonce",
+   "d": "Une annonce soignée et un prix adapté au marché lyonnais.",
+   "icone": "graphique"
+  },
+  {
+   "t": "Interlocuteur dédié",
+   "d": "Une seule personne qui connaît votre logement.",
+   "icone": "personnes"
+  },
+  {
+   "t": "Suivi des revenus",
+   "d": "Vous savez à tout moment ce que rapporte votre bien.",
+   "icone": "euro"
+  },
+  {
+   "t": "Appartements à thème",
+   "d": "Love room, univers sorcier, gaming, balnéo : des logements qui se démarquent.",
+   "icone": "maison"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous confier votre logement",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Une tarification transparente",
+   "icone": "euro"
+  },
+  {
+   "t": "Un service complet, nettoyage compris",
+   "icone": "brillant"
+  },
+  {
+   "t": "La tranquillité d'esprit, loin de chez vous",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Des disponibilités flexibles pour vous",
+   "icone": "calendrier"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Remplissez le formulaire",
+   "d": "Trente secondes pour décrire votre logement."
+  },
+  {
+   "t": "On optimise votre offre",
+   "d": "Notre équipe vous recontacte et prépare l'annonce."
+  },
+  {
+   "t": "L'annonce est en ligne",
+   "d": "Votre logement est loué, vous suivez vos revenus."
+  }
+ ],
+ "devis_titre": "Estimez vos revenus",
+ "devis_bouton": "Proposer mon logement",
+ "cta": "Proposer mon logement",
+ "cta_court": "Estimation",
+ "devis_intro": "Trois informations, et on vous rappelle avec une estimation.",
+ "contact": {
+  "tel": "06 52 03 85 25",
+  "email": "contact@conciergerietetedor.fr",
+  "adresse": "133 rue Vauban, 69006 Lyon",
+  "horaires": []
+ },
+ "changements": [
+  "Votre numéro en haut de page (aujourd'hui seulement en pied de page)",
+  "Les liens « Nos services » et « Lisez nos avis » réparés (ils pointent vers « # »)",
+  "Avis en double et dates « 30 novembre -0001 » retirés",
+  "Chaque service a sa description",
+  "Copyright 2024 et mentions en anglais corrigés"
+ ]
+}

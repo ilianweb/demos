@@ -1,0 +1,113 @@
+{
+ "slug": "nice-renting",
+ "mode": "apercu",
+ "site_actuel": "https://nice-renting.com/",
+ "nom": "Nice Renting",
+ "nom_court": "Nice Renting",
+ "baseline": "Conciergerie Airbnb · Nice",
+ "ville": "Nice",
+ "titre_page": "Conciergerie Airbnb à Nice",
+ "accent": "#2A9DF4",
+ "motif": "maisons",
+ "devis": "conciergerie",
+ "initiales": "NR",
+ "avis": true,
+ "hero_etiquette": "Nice, Antibes et Côte d'Azur",
+ "titre": [
+  "Déléguez votre",
+  "location Airbnb.",
+  "Percevez vos revenus."
+ ],
+ "accroche": "Annonce, prix, voyageurs 7 j/7, conformité avec la mairie de Nice : on gère votre logement, vous percevez vos revenus sans contrainte.",
+ "faits": [
+  {
+   "t": "Plus de 80 logements gérés",
+   "icone": "maison"
+  },
+  {
+   "t": "Réponse sous 24 h",
+   "icone": "horloge"
+  }
+ ],
+ "services_titre": "Ce qu'on gère pour vous",
+ "services_intro": "Une gestion clé en main, pour les propriétaires à Nice et à Antibes.",
+ "services": [
+  {
+   "t": "Revenus optimisés",
+   "d": "Une tarification dynamique qui suit la demande et les saisons.",
+   "icone": "graphique"
+  },
+  {
+   "t": "Accueil des voyageurs 7 j/7",
+   "d": "Arrivées, départs et messages, tous les jours.",
+   "icone": "cle"
+  },
+  {
+   "t": "Conformité mairie de Nice",
+   "d": "Enregistrement du logement et taxe de séjour gérés pour vous.",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Estimation gratuite",
+   "d": "Ce que votre logement peut rapporter, avec une réponse sous 24 h.",
+   "icone": "euro"
+  }
+ ],
+ "engagements_titre": "Pourquoi les propriétaires nous confient leur logement",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Une équipe locale, à Nice",
+   "icone": "repere"
+  },
+  {
+   "t": "Des voyageurs accueillis 7 j/7",
+   "icone": "personnes"
+  },
+  {
+   "t": "Vos obligations auprès de la mairie suivies",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Une réponse sous 24 h",
+   "icone": "horloge"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Estimation gratuite",
+   "d": "Trois informations, une réponse sous 24 h."
+  },
+  {
+   "t": "Mise en location",
+   "d": "Annonce, prix et démarches auprès de la mairie."
+  },
+  {
+   "t": "Vous percevez vos revenus",
+   "d": "On gère les voyageurs, vous suivez vos revenus."
+  }
+ ],
+ "devis_titre": "Combien peut rapporter votre logement ?",
+ "devis_bouton": "Recevoir mon estimation",
+ "cta": "Estimer mes revenus",
+ "cta_court": "Estimation",
+ "devis_intro": "Gratuit, sans engagement, réponse sous 24 h.",
+ "contact": {
+  "tel": "06 64 31 61 23",
+  "email": "contact@nice-renting.com",
+  "adresse": "26 boulevard Victor Hugo, 06000 Nice",
+  "horaires": [
+   [
+    "Contact",
+    "7 j / 7"
+   ]
+  ]
+ },
+ "changements": [
+  "Une page pensée pour les propriétaires : votre offre de gestion arrive en premier, pas en bas de page",
+  "L'estimation de revenus en 3 champs, visible dès l'ouverture",
+  "Titres en double corrigés (« Promenade Promenade Promenade des Anglais »)",
+  "Tout en français pour vos propriétaires, sans mélange de langues",
+  "Adresse et horaires visibles"
+ ]
+}
