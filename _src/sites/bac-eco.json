@@ -105,9 +105,35 @@
  "changements": [
   "Votre concept zéro déchet expliqué en un coup d'œil, avec les étapes",
   "Un formulaire de devis directement sur l'accueil",
-  "Un lien direct vers vos avis Google, pas seulement la note",
-  "Libellés harmonisés (garde-meubles, encombrants)",
+  "Vos 105 avis à 5,0 affichés avec leur nombre, pas seulement « 5/5 »",
+  "Vos clients pros (Shopopop, Atlanpole, La Cantine…) à mettre en avant pour les entreprises",
   "Numéro mobile cliquable en haut de chaque page"
  ],
- "theme": "light"
+ "theme": "light",
+ "note": "5,0/5",
+ "note_detail": "105 avis Google",
+ "avis_url": "https://www.google.com/maps/place/?q=place_id:ChIJ1wvTuKbvBUgRjh_UJt5teu0",
+ "chiffres": [
+  {
+   "n": "2009",
+   "t": "année de création"
+  },
+  {
+   "n": "0",
+   "t": "carton jetable"
+  },
+  {
+   "n": "105",
+   "t": "avis Google, 5,0 de moyenne"
+  }
+ ],
+ "villes": [
+  "Nantes",
+  "Carquefou",
+  "Saint-Nazaire",
+  "La Baule",
+  "Vannes",
+  "Vendée"
+ ],
+ "avis_intro": "Pas une casse, pas un carton jetable, une équipe attentive jusque dans les débarras après un décès : nos clients le racontent sur Google."
 }

@@ -105,9 +105,32 @@
  "changements": [
   "Votre numéro visible en haut de chaque page (il n'apparaît pas sur votre accueil actuel)",
   "Un vrai formulaire de devis sur l'accueil, au lieu d'un lien vers une autre page",
-  "Titres en double supprimés, petites fautes corrigées",
-  "Vos 4 étapes résumées en 3, plus lisibles sur téléphone",
-  "Un lien direct vers vos avis Google"
+  "Titres en double supprimés (« Déménagement Nantes (44) », « Faites-nous confiance ! »)",
+  "Le lien « Contact » mène au contact, plus à la page devis",
+  "Une animation 3D à vos couleurs, légère sur téléphone"
  ],
- "theme": "light"
+ "theme": "light",
+ "note": "4,8/5",
+ "note_detail": "139 avis Google",
+ "avis_url": "https://www.google.com/maps/place/?q=place_id:ChIJUTidc5TxBUgR__YfvkWBU6o",
+ "chiffres": [
+  {
+   "n": "2012",
+   "t": "année de création"
+  },
+  {
+   "n": "139",
+   "t": "avis Google, 4,8 de moyenne"
+  }
+ ],
+ "villes": [
+  "Nantes",
+  "Rezé",
+  "Saint-Herblain",
+  "Saint-Nazaire",
+  "Carquefou",
+  "Orvault",
+  "Toute la Loire-Atlantique"
+ ],
+ "avis_intro": "Équipe à l'heure, meubles protégés, déballage à l'arrivée, même pour 90 m³ : nos clients le racontent sur Google."
 }

@@ -115,11 +115,35 @@
  },
  "changements": [
   "Votre numéro en haut de page (aujourd'hui seulement en pied de page)",
-  "Les liens « Nos services » et « Lisez nos avis » réparés (ils pointent vers « # »)",
   "Avis en double et dates « 30 novembre -0001 » retirés",
-  "Chaque service a sa description",
-  "Copyright 2024 et mentions en anglais corrigés"
+  "Votre commission de 20 % et ce qu'elle comprend, dits clairement : c'est la première question d'un propriétaire",
+  "Copyright 2024 et textes alternatifs en anglais (« Apron mockup featuring… ») corrigés",
+  "Vos deux fiches Google (rue Barrème et rue Vauban) à regrouper : la seconde n'a aucun avis"
  ],
  "theme": "dark",
- "typo": "classique"
+ "typo": "classique",
+ "note": "4,7/5",
+ "note_detail": "63 avis Google",
+ "avis_url": "https://www.google.com/maps/place/?q=place_id:ChIJf5jHRaLr9EcRuRYLSAy45Nc",
+ "chiffres": [
+  {
+   "n": "20 %",
+   "t": "de commission, ménage payé par le voyageur"
+  },
+  {
+   "n": "48",
+   "t": "heures pour être prêt à louer"
+  }
+ ],
+ "villes": [
+  "Lyon",
+  "Villeurbanne",
+  "Écully",
+  "Caluire-et-Cuire",
+  "Tassin-la-Demi-Lune",
+  "Champagne-au-Mont-d'Or",
+  "Paris",
+  "Annecy"
+ ],
+ "avis_intro": "Réactivité, échanges clairs, logement impeccable, même pour des voyageurs venus de très loin : ils le racontent sur Google."
 }

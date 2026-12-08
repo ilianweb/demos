@@ -162,6 +162,13 @@ def form_html(d):
 </form>'''
 
 
+def fmt_n(n):
+    s = str(n)
+    if s.isdigit() and len(s) >= 4 and not (1900 < int(s) < 2100):
+        return f"{int(s):,}".replace(",", "\u202f")
+    return s
+
+
 def split_title(lines):
     out = []
     for i, x in enumerate(lines):
@@ -208,7 +215,7 @@ def render(d):
         facts += f'<li>{ico("etoile")}<a href="{maps}" target="_blank" rel="noopener">Avis Google{note}</a></li>'
     svcs = "".join(f'''<li class="svc__i reveal"><span class="svc__n">{i + 1:02d}</span><span class="svc__ic">{ico(x.get("icone", "check"))}</span><div><h3>{e(x["t"])}</h3><p>{e(x["d"])}</p>{f'<p class="svc__px">{e(x["prix"])}</p>' if x.get("prix") else ''}</div></li>''' for i, x in enumerate(d["services"]))
     pledges = "".join(f'<li class="reveal">{ico(p.get("icone", "check"))}<span>{e(p["t"])}</span></li>' for p in d.get("engagements", []))
-    nums = "".join(f'<li class="reveal"><b{f' data-count="{x["n"]}"' if str(x["n"]).isdigit() else ""}>{e(str(x["n"]))}</b><span>{e(x["t"])}</span></li>' for x in d.get("chiffres", []))
+    nums = "".join(f'<li class="reveal"><b{f' data-count="{x["n"]}"' if str(x["n"]).isdigit() else ""}>{e(fmt_n(x["n"]))}</b><span>{e(x["t"])}</span></li>' for x in d.get("chiffres", []))
     steps = d.get("etapes", [])
     marq_items = d.get("bandeau") or [x["t"] for x in d["services"]] + d.get("villes", [])[:6]
     marq = "".join(f"<span>{e(x)}</span>" for x in marq_items)

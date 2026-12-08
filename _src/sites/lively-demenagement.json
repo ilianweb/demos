@@ -113,11 +113,38 @@
   ]
  },
  "changements": [
-  "Le bouton « Devis gratuit » ouvre enfin un formulaire (aujourd'hui il ne mène à rien)",
-  "Les rubriques « Mécanique, Carrosserie, Dépannage » héritées d'un autre site retirées du menu",
+  "Le bouton « Devis gratuit » ouvre enfin un formulaire (aujourd'hui il pointe vers « # »)",
+  "Les rubriques « Mécanique, Carrosserie, Dépannage » héritées d'un autre site retirées",
+  "Vos 205 avis à 5,0 affichés avec leur nombre : votre site ne montre que la note",
   "Fautes corrigées : « Entreprese », « Villeurbaine »",
-  "Une adresse claire, au lieu de Lyon et La Mulatière mélangés",
-  "Un lien direct vers vos avis Google, pas seulement une note"
+  "Une animation 3D à vos couleurs, légère sur téléphone"
  ],
- "theme": "light"
+ "theme": "light",
+ "note": "5,0/5",
+ "note_detail": "205 avis Google",
+ "avis_url": "https://www.google.com/maps/place/?q=place_id:ChIJe_N1PmNFkqERcRQiIdlf3Wg",
+ "chiffres": [
+  {
+   "n": "205",
+   "t": "avis Google, 5,0 de moyenne"
+  },
+  {
+   "n": "7",
+   "t": "pays desservis en Europe"
+  }
+ ],
+ "villes": [
+  "Lyon",
+  "Villeurbanne",
+  "Tassin-la-Demi-Lune",
+  "La Mulatière",
+  "Suisse",
+  "Italie",
+  "Espagne",
+  "Belgique",
+  "Luxembourg",
+  "Allemagne",
+  "Monaco"
+ ],
+ "avis_intro": "Ponctualité, armoires démontées et remontées sans une rayure, cartons livrés avant le jour J : c'est ce que nos clients racontent sur Google."
 }

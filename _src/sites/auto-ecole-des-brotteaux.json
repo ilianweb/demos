@@ -122,14 +122,38 @@
     "Samedi",
     "9 h – 13 h"
    ]
-  ]
+  ],
+  "email": "autoecoledesbrotteaux@orange.fr"
  },
  "changements": [
   "Votre site passe de Joomla à une page rapide, pensée pour le téléphone",
   "Fautes corrigées : « acccompagné », « PERMIS M OTO », « Beneficiez »…",
   "Le lien « Permis moto » mène au permis moto, plus à la page bateau",
-  "Les adresses des deux agences écrites en clair, pas seulement sur une carte",
+  "Vos 431 avis Google mis en avant : aujourd'hui votre site n'en montre aucun",
   "Pré-inscription en trois champs, en haut de page"
  ],
- "theme": "light"
+ "theme": "light",
+ "note": "4,7/5",
+ "note_detail": "431 avis Google",
+ "avis_url": "https://www.google.com/maps/place/?q=place_id:ChIJaRQ_Xo7q9EcRPC2GKGUR2bI",
+ "chiffres": [
+  {
+   "n": "30",
+   "t": "ans et plus, en famille"
+  },
+  {
+   "n": "431",
+   "t": "avis Google, 4,7 de moyenne"
+  },
+  {
+   "n": "2",
+   "t": "agences, cours Vitton"
+  }
+ ],
+ "villes": [
+  "75 cours Vitton",
+  "98 cours Vitton",
+  "Lyon 6e"
+ ],
+ "avis_intro": "Code et permis du premier coup, moniteurs patients, et beaucoup d'élèves non francophones accompagnés jusqu'à l'examen : ils le racontent sur Google."
 }

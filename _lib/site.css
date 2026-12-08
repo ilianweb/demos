@@ -143,7 +143,7 @@ html.js .reveal.in{opacity:1;transform:none}
 }
 
 /* Engagements */
-.nums{list-style:none;margin:10px 0 44px;padding:0;display:flex;flex-wrap:wrap;gap:16px 48px}
+.nums{list-style:none;margin:10px 0 44px;padding:0;display:flex;flex-wrap:wrap;gap:16px 40px;max-width:660px}
 .nums b{display:block;font-stretch:125%;font-weight:800;font-size:clamp(2.6rem,6vw,4.8rem);line-height:1;letter-spacing:-.05em;color:var(--acc-text);font-variant-numeric:tabular-nums}
 .nums span{display:block;color:var(--mute);margin-top:6px;max-width:20ch}
 .pledges{list-style:none;margin:0;padding:0;display:grid;gap:10px;max-width:640px}

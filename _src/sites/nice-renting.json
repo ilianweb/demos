@@ -104,11 +104,31 @@
   ]
  },
  "changements": [
-  "Une page pensée pour les propriétaires : votre offre de gestion arrive en premier, pas en bas de page",
-  "L'estimation de revenus en 3 champs, visible dès l'ouverture",
-  "Titres en double corrigés (« Promenade Promenade Promenade des Anglais »)",
-  "Tout en français pour vos propriétaires, sans mélange de langues",
-  "Adresse et horaires visibles"
+  "Une page pensée pour le propriétaire qui hésite : votre offre de gestion d'abord, les séjours ensuite",
+  "Vos 189 avis Google (4,7/5) mis en avant comme preuve, pas seulement des avis Airbnb en trois langues",
+  "Les points qu'un propriétaire cherche avant d'appeler : qui vous êtes, comment vous êtes payés, ce que vous gérez",
+  "Petites coquilles corrigées (« Promenade Promenade Promenade des Anglais », « Cote d'Azur »)",
+  "Estimation gratuite accessible depuis chaque écran"
  ],
- "theme": "light"
+ "theme": "light",
+ "note": "4,7/5",
+ "note_detail": "189 avis Google",
+ "avis_url": "https://www.google.com/maps/place/?q=place_id:ChIJcVrWb9nbzRIRmDxupqp1KZU",
+ "chiffres": [
+  {
+   "n": "80+",
+   "t": "logements gérés"
+  },
+  {
+   "n": "24",
+   "t": "heures maximum pour vous répondre"
+  }
+ ],
+ "villes": [
+  "Nice",
+  "Antibes",
+  "Côte d'Azur"
+ ],
+ "avis_intro": "Propreté, emplacement, une clé oubliée réglée en quelques minutes à minuit : les voyageurs le racontent sur Google. Ce sont ces avis qui remplissent votre calendrier.",
+ "changements_titre": "Votre site est déjà propre. Voici ce qui change"
 }

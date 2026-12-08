@@ -110,10 +110,39 @@
  },
  "changements": [
   "Les blocs « Accordion Label » et « Read More » laissés vides deviennent de vrais contenus",
-  "Un seul chiffre partout : nombre d'agences et délai du devis harmonisés (à confirmer avec vous)",
-  "Appel et devis à portée de pouce sur téléphone, sur toute la page",
-  "Vos engagements écologiques mis en avant : ils vous distinguent",
-  "Une page plus courte, sans blocs répétés"
+  "Vos chiffres (30 ans, 3 000 déménagements par an, 6 monte-meubles) mis en avant au lieu d'être noyés dans le texte",
+  "Un seul délai de devis et un seul nombre d'agences sur toute la page (à confirmer avec vous)",
+  "Le lien « Garde-meubles » mène au garde-meubles, plus à la page cartons",
+  "Votre note Google, 4,9/5 sur 122 avis, visible dès l'ouverture"
  ],
- "theme": "light"
+ "theme": "light",
+ "note": "4,9/5",
+ "note_detail": "122 avis Google",
+ "avis_url": "https://www.google.com/maps/place/?q=place_id:ChIJz6Hb-OK7rhIRvSBXxFYAvLo",
+ "chiffres": [
+  {
+   "n": "30",
+   "t": "ans d'expérience, en famille"
+  },
+  {
+   "n": "3000",
+   "t": "déménagements par an"
+  },
+  {
+   "n": "6",
+   "t": "monte-meubles"
+  },
+  {
+   "n": "4000",
+   "t": "m³ de garde-meuble"
+  }
+ ],
+ "villes": [
+  "Toulouse",
+  "Lille",
+  "Toulon",
+  "Toute la France",
+  "Europe"
+ ],
+ "avis_intro": "Devis rapide, échanges par WhatsApp, meubles protégés et installés dans la bonne pièce, jusqu'aux déménagements internationaux : nos clients le racontent sur Google."
 }

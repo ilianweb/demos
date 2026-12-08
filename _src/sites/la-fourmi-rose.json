@@ -89,11 +89,15 @@
   "horaires": []
  },
  "changements": [
-  "Les boutons « Devis gratuit » mènent enfin au formulaire (aujourd'hui ils ne mènent nulle part)",
+  "Les boutons « Devis gratuit » ouvrent enfin le formulaire (aujourd'hui ils pointent vers « # »)",
+  "Votre note Google, 4,9/5 sur 137 avis, visible dès l'ouverture : aujourd'hui votre site n'affiche aucun avis",
   "Fautes corrigées : « répondrons », « certifies », « assureés », « peut de meubles »…",
-  "Un formulaire de devis court, en haut de page sur téléphone",
-  "Un lien direct vers vos avis Google",
-  "Numéro cliquable partout, et une barre « Appeler / Devis » en bas de l'écran"
+  "Appel et devis à portée de pouce, avec une barre en bas de l'écran sur téléphone",
+  "Une animation 3D à vos couleurs (carton, camion, maison), légère sur téléphone"
  ],
- "theme": "light"
+ "theme": "light",
+ "note": "4,9/5",
+ "note_detail": "137 avis Google",
+ "avis_url": "https://www.google.com/maps/place/?q=place_id:ChIJ3TgthOalrhIRdkaMzCKf_7E",
+ "avis_intro": "Ponctualité, meubles protégés, prix raisonnables même pour un petit déménagement : c'est ce que nos clients racontent sur Google."
 }

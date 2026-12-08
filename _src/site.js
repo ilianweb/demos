@@ -67,7 +67,7 @@ requestAnimationFrame(() => $$('.hero [data-split], .hero .reveal').forEach((el,
 function count(el) {
   if (REDUCE || el.dataset.done) return; el.dataset.done = 1;
   const n = +el.dataset.count, from = n > 1900 && n < 2100 ? n - 40 : 0, t0 = performance.now();
-  const step = (t) => { const k = Math.min(1, (t - t0) / 1400); el.textContent = Math.round(from + (n - from) * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(step); };
+  const step = (t) => { const k = Math.min(1, (t - t0) / 1400); const v = Math.round(from + (n - from) * (1 - Math.pow(1 - k, 3))); el.textContent = n >= 10000 || (n >= 1000 && (n < 1900 || n > 2100)) ? v.toLocaleString('fr-FR') : v; if (k < 1) requestAnimationFrame(step); };
   requestAnimationFrame(step);
 }
 
