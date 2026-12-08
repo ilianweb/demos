@@ -1,4 +1,4 @@
-# En-têtes de sécurité (Cloudflare Workers, fichiers statiques)
+# En-têtes (Cloudflare Workers, fichiers statiques)
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
@@ -7,14 +7,23 @@
   Strict-Transport-Security: max-age=31536000
   Cross-Origin-Opener-Policy: same-origin
 
+/
+  Cache-Control: no-cache
+
+/index.html
+  Cache-Control: no-cache
+
 /pour/*
   X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-cache
 
 /exemples/*
   X-Robots-Tag: noindex
+  Cache-Control: no-cache
 
+# Fichiers versionnés (?v=empreinte, voir _src/stamp.py)
 /_lib/*
-  Cache-Control: public, max-age=86400
+  Cache-Control: public, max-age=31536000, immutable
 
 /_fonts/*
   Cache-Control: public, max-age=31536000, immutable
