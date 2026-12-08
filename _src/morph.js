@@ -132,6 +132,7 @@ export function mount(canvas) {
       sd += w * (s.dataset.dim && !(small && 'stage' in s.dataset) ? +s.dataset.dim : 1);
     }
     if (tot > 0) { for (let k = 0; k < K; k++) target[k] /= tot; tx = sx / tot; tDim = sd / tot; }
+    else if (!secs.length) { target[0] = 1; }
   };
 
   const mouse = new Vector3(99, 99, 0), mTarget = new Vector3(99, 99, 0);
