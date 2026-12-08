@@ -111,6 +111,7 @@ export function mount(canvas) {
   const target = new Array(K).fill(0), cur = new Array(K).fill(0); cur[0] = 1;
   const mobY = +(canvas.dataset.mobileY ?? 1.55), mobS = +(canvas.dataset.mobileScale ?? 0.68), sideX = +(canvas.dataset.side ?? 3.3);
   let tx = 0, cx = 0, tDim = 1, cDim = 1;
+  const ox = +(canvas.dataset.ox || 0), oy = +(canvas.dataset.oy || 0), os = +(canvas.dataset.os || 1);
   const read = () => {
     target.fill(0); let sx = 0, sd = 0, tot = 0;
     const vh = innerHeight, mid = vh * (small ? 0.62 : 0.5);
@@ -158,9 +159,9 @@ export function mount(canvas) {
     const u = mat.uniforms;
     u.uTime.value = t; u.uW.value = cur; u.uScatter.value = scatterK >= 0 ? cur[scatterK] : 0; u.uLime.value = lime; u.uDim.value = cDim; u.uMouse.value.copy(mouse);
     u.uIntro.value = intro; u.uVel.value = REDUCE ? 0 : vel; u.uMorph.value = REDUCE ? 0 : Math.pow(Math.max(0, 1 - top), 1.2) * (scatterK >= 0 ? 1 - cur[scatterK] : 1);
-    pts.position.x = cx;
-    pts.position.y = small ? mobY : 0;
-    pts.scale.setScalar(small ? mobS : 1);
+    pts.position.x = cx + ox;
+    pts.position.y = (small ? mobY : 0) + oy;
+    pts.scale.setScalar((small ? mobS : 1) * os);
     pts.rotation.y = Math.sin(t * 0.2) * 0.3 + (REDUCE ? 0 : Math.sin(spin) * 0.45);
     pts.rotation.x = Math.sin(t * 0.15) * 0.1;
     renderer.render(scene, camera);

@@ -42,12 +42,19 @@ function split(el) {
 function fit() {
   $$('.h1, .h2').forEach((el) => {
     el.style.fontSize = '';
+    const par = el.parentElement, cs = getComputedStyle(par);
+    const avail = par.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+    const words = $$('.w', el);
+    const widest = () => (words.length ? Math.max(...words.map((w) => w.getBoundingClientRect().width)) : el.scrollWidth);
     let size = parseFloat(getComputedStyle(el).fontSize), n = 0;
-    while (el.scrollWidth > el.clientWidth + 1 && size > 22 && n++ < 40) { size -= 1; el.style.fontSize = size + 'px'; }
+    while (widest() > avail + 1 && size > 22 && n++ < 40) { size -= 1; el.style.fontSize = size + 'px'; }
   });
 }
 $$('[data-split]').forEach(split);
-fit(); document.fonts && document.fonts.ready.then(fit); addEventListener('resize', fit);
+fit();
+if (document.fonts) { document.fonts.ready.then(fit); document.fonts.load('800 40px Archivo').then(fit).catch(() => {}); }
+addEventListener('load', fit); setTimeout(fit, 600); setTimeout(fit, 1600);
+let rw = innerWidth; addEventListener('resize', () => { if (innerWidth !== rw) { rw = innerWidth; fit(); } });
 
 // Apparitions (décalées entre voisins)
 const io = new IntersectionObserver((es) => es.forEach((e) => {
@@ -62,7 +69,7 @@ const io = new IntersectionObserver((es) => es.forEach((e) => {
 }), { rootMargin: '0px 0px -10% 0px' });
 $$('[data-split], .reveal').forEach((el) => (REDUCE ? el.classList.add('in') : io.observe(el)));
 // le hero apparaît en premier, sans attendre le scroll
-requestAnimationFrame(() => $$('.hero [data-split], .hero .reveal').forEach((el, i) => { el.style.transitionDelay ||= (250 + i * 110) + 'ms'; el.classList.add('in'); }));
+requestAnimationFrame(() => $$('.hero [data-split], .hero .reveal').forEach((el, i) => { if (el.classList.contains('reveal')) el.style.transitionDelay ||= (250 + i * 110) + 'ms'; el.classList.add('in'); }));
 
 function count(el) {
   if (REDUCE || el.dataset.done) return; el.dataset.done = 1;
