@@ -71,8 +71,8 @@ function count(el) {
   requestAnimationFrame(step);
 }
 
-// En-tête, récit épinglé, bandeau
-const hd = $('.hd'), story = $('.story'), steps = $$('.step'), bar = $('.story__bar');
+// En-tête, bandeau
+const hd = $('.hd');
 const marq = $('.marq__t');
 let lastY = scrollY, mx = 0, mv = 0, dir = 1;
 const onScroll = () => {
@@ -80,15 +80,8 @@ const onScroll = () => {
   if (hd) { hd.classList.toggle('is-solid', y > 10); hd.classList.toggle('is-hidden', y > lastY && y > innerHeight * 0.9); }
   mv += Math.abs(y - lastY) * 0.06; if (y !== lastY) dir = y > lastY ? 1 : -1;
   lastY = y;
-  if (story && !REDUCE) {
-    const r = story.getBoundingClientRect(), p = Math.min(1, Math.max(0, -r.top / (r.height - innerHeight)));
-    const idx = Math.min(steps.length - 1, Math.floor(p * steps.length * 0.999));
-    steps.forEach((s, i) => { s.classList.toggle('is-on', i === idx); s.classList.toggle('is-past', i < idx); });
-    if (bar) bar.style.setProperty('--p', p.toFixed(3));
-  }
 };
 addEventListener('scroll', onScroll, { passive: true }); onScroll();
-if (steps[0]) steps[0].classList.add('is-on');
 
 if (marq && !REDUCE) {
   let last = performance.now();

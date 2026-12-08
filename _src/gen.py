@@ -220,16 +220,12 @@ def render(d):
 
     sec_story = ""
     if steps:
-        arts = "".join(f'<article class="step"><span class="step__n">{i + 1:02d}<small>/{len(steps):02d}</small></span><h3>{e(x["t"])}</h3><p>{e(x["d"])}</p></article>' for i, x in enumerate(steps))
-        seq = ",".join(sh["seq"].split(",")[:len(steps)]) if len(steps) <= 3 else sh["seq"]
-        sec_story = f'''<section class="story" data-seq="{seq}" data-side="r" style="--n:{len(steps)}" aria-label="{e(d.get("etapes_titre", "Comment ça se passe"))}">
-  <div class="story__pin"><div class="wrap story__in">
-    <p class="kick">{e(d.get("etapes_titre", "Comment ça se passe"))}</p>
-    <div class="story__steps">{arts}</div>
-    <div class="story__bar" aria-hidden="true"><i></i></div>
-    <a class="story__skip" href="#{'pourquoi' if pledges else 'zone'}">Passer{ico("fleche")}</a>
-  </div></div>
-</section>'''
+        seq = sh["seq"].split(",")
+        arts = "".join(f'''<li class="steps__i" data-shape="{seq[min(i, len(seq) - 1)]}" data-side="r"><span class="step__n reveal">{i + 1:02d}<small>/{len(steps):02d}</small></span><div><h3 data-split>{e(x["t"])}</h3><p class="reveal">{e(x["d"])}</p></div></li>''' for i, x in enumerate(steps))
+        sec_story = f'''<section class="sec steps" aria-label="{e(d.get("etapes_titre", "Comment ça se passe"))}"><div class="wrap">
+  <p class="kick">{e(d.get("etapes_titre", "Comment ça se passe"))}</p>
+  <ol class="steps__l">{arts}</ol>
+</div></section>'''
 
     sec_eng = f'''<section class="sec" id="pourquoi" data-shape="{sh["eng"]}" data-side="r" data-dim=".7" data-stage><div class="wrap">
   <div class="col">

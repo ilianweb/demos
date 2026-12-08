@@ -66,20 +66,9 @@ const onScroll = () => {
   top.classList.toggle('is-solid', y > innerHeight * 0.6);
   top.classList.toggle('is-hidden', y > lastY && y > innerHeight);
   lastY = y;
-  story(); hscroll();
+  hscroll();
 };
 addEventListener('scroll', onScroll, { passive: true });
-
-// Récit épinglé
-const st = $('.story'), steps = $$('[data-story-steps] li'), bar = $('.story__bar span');
-function story() {
-  if (!st || REDUCE) return;
-  const r = st.getBoundingClientRect(), total = r.height - innerHeight;
-  const p = Math.min(1, Math.max(0, -r.top / total));
-  const idx = Math.min(steps.length - 1, Math.floor(p * steps.length * 0.999));
-  steps.forEach((s, i) => { s.classList.toggle('is-on', i === idx); s.classList.toggle('is-past', i < idx); });
-  if (bar) bar.style.setProperty('--p', p * 100 + '%');
-}
 
 // Exemples : défilement horizontal épinglé sur grand écran
 const hs = $('.hscroll'), track = $('[data-htrack]');
