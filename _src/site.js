@@ -1,44 +1,137 @@
-// Interactions des sites clients (exemples et aperçus).
+// Sites clients v2 : particules 3D au scroll, défilement fluide, titres mot à mot, récit épinglé, bandeau réactif.
+import Lenis from 'lenis';
+import { mount } from './morph.js';
+
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const REDUCE = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const FINE = matchMedia('(hover: hover) and (pointer: fine)').matches;
 
-const hd = $('.hd');
-if (hd) addEventListener('scroll', () => hd.classList.toggle('is-solid', scrollY > 8), { passive: true });
+const gl = $('canvas[data-morph]');
+if (gl) mount(gl);
 
-// Masque la barre du bas quand le formulaire de devis est à l'écran
+// Défilement fluide (souris uniquement, le tactile garde le défilement natif)
+let lenis = null;
+if (FINE && !REDUCE) {
+  lenis = new Lenis({ lerp: 0.09 });
+  const raf = (t) => { lenis.raf(t); requestAnimationFrame(raf); };
+  requestAnimationFrame(raf);
+  $$('a[href^="#"]').forEach((a) => a.addEventListener('click', (e) => {
+    const id = a.getAttribute('href'); if (id.length < 2) return;
+    const t = $(id); if (!t) return; e.preventDefault(); lenis.scrollTo(t, { offset: -80 });
+  }));
+}
+
+// Titres découpés en mots
+function split(el) {
+  const walk = (node) => [...node.childNodes].forEach((n) => {
+    if (n.nodeType === 3) {
+      const frag = document.createDocumentFragment();
+      n.textContent.split(/(\s+)/).forEach((p) => {
+        if (!p) return;
+        if (/^\s+$/.test(p)) { frag.appendChild(document.createTextNode(' ')); return; }
+        const w = document.createElement('span'); w.className = 'w';
+        const i = document.createElement('span'); i.textContent = p; w.appendChild(i); frag.appendChild(w);
+      });
+      n.replaceWith(frag);
+    } else if (n.nodeType === 1 && n.tagName !== 'BR') walk(n);
+  });
+  walk(el);
+  $$('.w>span', el).forEach((s, i) => { s.style.transitionDelay = Math.min(i * 55, 700) + 'ms'; });
+}
+function fit() {
+  $$('.h1, .h2').forEach((el) => {
+    el.style.fontSize = '';
+    let size = parseFloat(getComputedStyle(el).fontSize), n = 0;
+    while (el.scrollWidth > el.clientWidth + 1 && size > 22 && n++ < 40) { size -= 1; el.style.fontSize = size + 'px'; }
+  });
+}
+$$('[data-split]').forEach(split);
+fit(); document.fonts && document.fonts.ready.then(fit); addEventListener('resize', fit);
+
+// Apparitions (décalées entre voisins)
+const io = new IntersectionObserver((es) => es.forEach((e) => {
+  if (!e.isIntersecting) return;
+  const el = e.target;
+  if (el.classList.contains('reveal') && !el.style.transitionDelay) {
+    const sib = [...el.parentElement.children].filter((c) => c.classList.contains('reveal'));
+    el.style.transitionDelay = Math.min(5, sib.indexOf(el)) * 70 + 'ms';
+  }
+  el.classList.add('in'); io.unobserve(el);
+  $$('[data-count]', el).forEach(count);
+}), { rootMargin: '0px 0px -10% 0px' });
+$$('[data-split], .reveal').forEach((el) => (REDUCE ? el.classList.add('in') : io.observe(el)));
+// le hero apparaît en premier, sans attendre le scroll
+requestAnimationFrame(() => $$('.hero [data-split], .hero .reveal').forEach((el, i) => { el.style.transitionDelay ||= (250 + i * 110) + 'ms'; el.classList.add('in'); }));
+
+function count(el) {
+  if (REDUCE || el.dataset.done) return; el.dataset.done = 1;
+  const n = +el.dataset.count, from = n > 1900 && n < 2100 ? n - 40 : 0, t0 = performance.now();
+  const step = (t) => { const k = Math.min(1, (t - t0) / 1400); el.textContent = Math.round(from + (n - from) * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(step); };
+  requestAnimationFrame(step);
+}
+
+// En-tête, récit épinglé, bandeau
+const hd = $('.hd'), story = $('.story'), steps = $$('.step'), bar = $('.story__bar');
+const marq = $('.marq__t');
+let lastY = scrollY, mx = 0, mv = 0, dir = 1;
+const onScroll = () => {
+  const y = scrollY;
+  if (hd) { hd.classList.toggle('is-solid', y > 10); hd.classList.toggle('is-hidden', y > lastY && y > innerHeight * 0.9); }
+  mv += Math.abs(y - lastY) * 0.06; if (y !== lastY) dir = y > lastY ? 1 : -1;
+  lastY = y;
+  if (story && !REDUCE) {
+    const r = story.getBoundingClientRect(), p = Math.min(1, Math.max(0, -r.top / (r.height - innerHeight)));
+    const idx = Math.min(steps.length - 1, Math.floor(p * steps.length * 0.999));
+    steps.forEach((s, i) => { s.classList.toggle('is-on', i === idx); s.classList.toggle('is-past', i < idx); });
+    if (bar) bar.style.setProperty('--p', p.toFixed(3));
+  }
+};
+addEventListener('scroll', onScroll, { passive: true }); onScroll();
+if (steps[0]) steps[0].classList.add('is-on');
+
+if (marq && !REDUCE) {
+  let last = performance.now();
+  const tick = (t) => {
+    const dt = Math.min(0.05, (t - last) / 1000); last = t;
+    mv *= Math.pow(0.04, dt);
+    mx -= (40 + mv * 12) * dt * dir;
+    const w = marq.scrollWidth / 2; if (w) { if (mx <= -w) mx += w; if (mx > 0) mx -= w; }
+    marq.style.transform = `translate3d(${mx}px,0,0)`;
+    requestAnimationFrame(tick);
+  };
+  requestAnimationFrame(tick);
+}
+
+// Boutons aimantés (souris)
+if (FINE && !REDUCE) $$('[data-magnet]').forEach((b) => {
+  b.addEventListener('pointermove', (e) => {
+    const r = b.getBoundingClientRect(), x = e.clientX - r.left - r.width / 2, y = e.clientY - r.top - r.height / 2;
+    b.style.transform = `translate(${x * 0.18}px, ${y * 0.28}px)`;
+  });
+  b.addEventListener('pointerleave', () => { b.style.transform = ''; });
+});
+
+// Barre du bas masquée quand le formulaire est à l'écran
 const dock = $('.dock'), form = $('#devis');
-if (dock && form) new IntersectionObserver(([e]) => dock.classList.toggle('is-hidden', e.isIntersecting), { threshold: 0.2 }).observe(form);
-
-// Apparitions douces
-const rv = $$('.rv');
-if (!REDUCE && 'IntersectionObserver' in window) {
-  const io = new IntersectionObserver((es) => es.forEach((e) => {
-    if (!e.isIntersecting) return;
-    const sib = [...e.target.parentElement.children].filter((c) => c.classList.contains('rv'));
-    e.target.style.transitionDelay = Math.min(4, sib.indexOf(e.target)) * 60 + 'ms';
-    e.target.classList.add('in'); io.unobserve(e.target);
-  }), { rootMargin: '0px 0px -10% 0px' });
-  rv.forEach((r) => io.observe(r));
-} else rv.forEach((r) => r.classList.add('in'));
+if (dock && form) new IntersectionObserver(([e]) => dock.classList.toggle('is-hidden', e.isIntersecting), { threshold: 0.15 }).observe(form);
 
 // Formulaire de devis
 const f = $('form[data-devis]');
 if (f) f.addEventListener('submit', (e) => {
   e.preventDefault();
   if (!f.reportValidity()) return;
-  const demo = f.dataset.devis === 'demo';
   const ok = $('.form__ok', f);
-  if (demo) {
+  if (f.dataset.devis === 'demo') {
     ok.hidden = false;
-    ok.textContent = "Aperçu : dans la version en ligne, cette demande arrive directement dans votre boîte mail et sur votre téléphone.";
+    ok.textContent = "Aperçu : sur le site en ligne, cette demande arrive directement dans votre boîte mail et sur votre téléphone.";
     return;
   }
   const lines = $$('input,select,textarea', f).filter((i) => i.name && i.value).map((i) => `${i.dataset.label || i.name} : ${i.value}`);
   location.href = `mailto:${f.dataset.to}?subject=${encodeURIComponent('Demande de devis')}&body=${encodeURIComponent(lines.join('\n'))}`;
 });
 
-// Encadré « ce qui change » sur les aperçus
+// Encadré « ce qui change » (aperçus)
 const box = $('.changes-box'), open = $('[data-changes]');
 if (box && open) {
   const set = (v) => { box.hidden = !v; open.setAttribute('aria-expanded', v); if (v) $('.x', box).focus(); };

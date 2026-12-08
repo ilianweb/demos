@@ -119,5 +119,7 @@
   "Avis en double et dates « 30 novembre -0001 » retirés",
   "Chaque service a sa description",
   "Copyright 2024 et mentions en anglais corrigés"
- ]
+ ],
+ "theme": "dark",
+ "typo": "classique"
 }

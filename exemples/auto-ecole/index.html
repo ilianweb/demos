@@ -1,57 +1,82 @@
 <!doctype html>
-<html lang="fr" style="--acc:#4C8DFF;--acc-ink:#111417;--bg:#0C111A;--on-bg:#EDEDE8;--paper:#EFF1F5;--mute:#66686B;--line:rgba(17,20,23,.13);--line-2:rgba(17,20,23,.22)">
+<html lang="fr" class="t-light" style="--bg:#F3F5F8;--fg:#111417;--mute:#626568;--panel:#FFFFFF;--line:rgba(17,20,23,.12);--acc:#4C8DFF;--acc-ink:#111417;--acc-text:#0560FF;--deep:#0C1017;--on-deep:#EDEEEA;--acc-on-deep:#4C8DFF">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Auto-école Virage · Permis B à Marseille</title>
 <meta name="description" content="Code en ligne, leçons en boîte manuelle ou automatique, créneaux le soir et le samedi. Inscription en 5 minutes.">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#0C111A">
+<meta name="theme-color" content="#F3F5F8">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%234C8DFF%22/%3E%3C/svg%3E">
 <link rel="preload" href="/_fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/_lib/site.css">
 <script>document.documentElement.classList.add('js')</script>
-<script type="module" src="/_lib/scene.js"></script>
 <script type="module" src="/_lib/site.js"></script>
 </head>
 <body>
+<canvas class="gl" data-morph data-shapes="volant,voiture,route,permis,bouclier,star,repere,valide" data-theme="light" data-a="#1C2A41" data-b="#4C8DFF" data-bg="#F3F5F8" data-side="3" aria-hidden="true"></canvas>
+<a class="skip" href="#contenu">Aller au contenu</a>
 <div class="preview"><div class="wrap preview__in">
-  <p><b>Site exemple</b> · entreprise fictive</p>
+  <p><b>Site exemple</b> · entreprise fictive, créée pour la démonstration</p>
   <a href="/">Ilian Web Express ↗</a>
 </div></div>
 <header class="hd"><div class="wrap hd__in">
   <a class="logo" href="#"><span class="logo__m">V</span><span class="logo__t">Auto-école Virage<small>Marseille 6e</small></span></a>
   <nav aria-label="Sections"><a href="#services">Services</a><a href="#pourquoi">Pourquoi nous</a><a href="#contact">Contact</a></nav>
-  <a class="b b--sm b--ghost hd__tel" href="tel:+33465710145"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 6.8 6.8l1.4-2.2 4.3 1.7V19a1.5 1.5 0 0 1-1.6 1.5C10.6 20 4 13.4 3.5 5.1A1.5 1.5 0 0 1 5 3.5z"/></svg>04 65 71 01 45</a>
-  <a class="b b--sm" href="#devis">S&#x27;inscrire</a>
+  <a class="b b--sm b--ghost hd__tel" href="tel:+33465710145"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 6.8 6.8l1.4-2.2 4.3 1.7V19a1.5 1.5 0 0 1-1.6 1.5C10.6 20 4 13.4 3.5 5.1A1.5 1.5 0 0 1 5 3.5z"/></svg><span>04 65 71 01 45</span></a>
+  <a class="b b--sm" href="#devis" data-magnet>S&#x27;inscrire</a>
 </div></header>
-<main>
-<section class="hero" data-scene-host>
-  <canvas data-scene="route" data-accent="#4C8DFF" data-bg="#0C111A" data-ink="#EDEDE8" aria-hidden="true"></canvas>
+<main id="contenu">
+<section class="hero" data-shape="0" data-side="r">
   <div class="wrap hero__in">
-    <p class="hero__k rise"><i></i>Marseille 6e · Permis B et conduite accompagnée</p>
-    <h1 class="rise">Le permis,<br>à votre rythme.<br><em>Et du premier coup.</em></h1>
-    <p class="hero__p rise">Code en ligne, leçons en boîte manuelle ou automatique, créneaux le soir et le samedi. Inscription en 5 minutes.</p>
-    <div class="hero__cta rise"><a class="b" href="#devis">Je m&#x27;inscris<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h14M13 6.5l5.5 5.5-5.5 5.5"/></svg></a><a class="b b--ghost" href="tel:+33465710145"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 6.8 6.8l1.4-2.2 4.3 1.7V19a1.5 1.5 0 0 1-1.6 1.5C10.6 20 4 13.4 3.5 5.1A1.5 1.5 0 0 1 5 3.5z"/></svg>Appeler</a></div>
-    <ul class="facts rise"><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>Inscription en 5 minutes</li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 6.5a6.5 6.5 0 1 0 0 11"/><path d="M4.5 10.5h9M4.5 13.5h9"/></svg>Paiement en plusieurs fois</li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><circle cx="8.5" cy="11" r="2"/><path d="M5.8 15.5c.5-1.5 1.5-2.2 2.7-2.2s2.2.7 2.7 2.2M13.5 10h5M13.5 13.5h4"/></svg>Éligible CPF</li></ul>
+    <p class="kick reveal"><i></i>Marseille 6e · Permis B et conduite accompagnée</p>
+    <h1 class="h1 h1--large" data-split>Le permis,<br>à votre rythme.<br><em>Et du premier coup.</em></h1>
+    <p class="hero__p reveal">Code en ligne, leçons en boîte manuelle ou automatique, créneaux le soir et le samedi. Inscription en 5 minutes.</p>
+    <div class="cta reveal"><a class="b" href="#devis" data-magnet>Je m&#x27;inscris<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h14M13 6.5l5.5 5.5-5.5 5.5"/></svg></a><a class="b b--ghost" href="tel:+33465710145"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 6.8 6.8l1.4-2.2 4.3 1.7V19a1.5 1.5 0 0 1-1.6 1.5C10.6 20 4 13.4 3.5 5.1A1.5 1.5 0 0 1 5 3.5z"/></svg>Appeler</a></div>
+    <ul class="facts reveal"><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>Inscription en 5 minutes</li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 6.5a6.5 6.5 0 1 0 0 11"/><path d="M4.5 10.5h9M4.5 13.5h9"/></svg>Paiement en plusieurs fois</li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><circle cx="8.5" cy="11" r="2"/><path d="M5.8 15.5c.5-1.5 1.5-2.2 2.7-2.2s2.2.7 2.7 2.2M13.5 10h5M13.5 13.5h4"/></svg>Éligible CPF</li></ul>
   </div>
+  <a class="cue" href="#services" aria-label="Voir la suite"><i></i></a>
 </section>
-<section class="sec" id="services"><div class="wrap">
-  <h2 class="h2">Nos formations</h2>
-  <p class="lead">Une formule pour chaque situation, et un moniteur qui vous suit du début à la fin.</p>
-  <ul class="svc"><li class="rv"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="2.2"/><path d="M3.8 10.5h6M14.2 10.5h6M12 14.2V20.5"/></svg><h3>Permis B</h3><p>Code et conduite, avec un plan de leçons adapté à votre niveau de départ.</p></li><li class="rv"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 19.5c.5-3.5 3-5.5 6-5.5s5.5 2 6 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c2.6.2 4.4 2 4.8 5.3"/></svg><h3>Conduite accompagnée</h3><p>Dès 15 ans, pour arriver à l&#x27;examen avec de l&#x27;expérience.</p></li><li class="rv"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15.5v-3l2-5h12l2 5v3"/><path d="M3 15.5h18v3H3z"/><circle cx="7.5" cy="18.5" r="1.5"/><circle cx="16.5" cy="18.5" r="1.5"/></svg><h3>Boîte automatique</h3><p>Moins d&#x27;heures en moyenne, idéal en ville.</p></li><li class="rv"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><circle cx="8.5" cy="11" r="2"/><path d="M5.8 15.5c.5-1.5 1.5-2.2 2.7-2.2s2.2.7 2.7 2.2M13.5 10h5M13.5 13.5h4"/></svg><h3>Code de la route</h3><p>En ligne, à votre rythme, avec des séances en salle pour les questions.</p></li><li class="rv"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5h16M6.5 16V11M11 16V6.5M15.5 16v-7M20 16v-3"/></svg><h3>Remise à niveau</h3><p>Vous avez le permis mais plus confiance ? Quelques heures suffisent.</p></li><li class="rv"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><h3>Stage accéléré</h3><p>Pour ceux qui ont une date à tenir : un emploi, un déménagement, un départ.</p></li></ul></div></section>
-<section class="sec dark" id="pourquoi"><div class="wrap">
-  <h2 class="h2">Pourquoi Virage</h2>
-  <p class="lead">Le permis coûte cher et compte beaucoup. On vous le fait passer sans mauvaise surprise.</p>
-  <ul class="pledges"><li class="rv"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 19.5c.5-3.5 3-5.5 6-5.5s5.5 2 6 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c2.6.2 4.4 2 4.8 5.3"/></svg><span>Le même moniteur du début à la fin</span></li><li class="rv"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Vos leçons réservables en ligne</span></li><li class="rv"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5h16M6.5 16V11M11 16V6.5M15.5 16v-7M20 16v-3"/></svg><span>Un bilan clair toutes les 5 leçons</span></li><li class="rv"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 6.5a6.5 6.5 0 1 0 0 11"/><path d="M4.5 10.5h9M4.5 13.5h9"/></svg><span>Le prix total annoncé dès l&#x27;inscription</span></li></ul></div></section>
-<section class="sec"><div class="wrap">
-  <h2 class="h2">Comment ça se passe</h2>
-  <ol class="steps"><li class="rv"><h3>Vous vous inscrivez</h3><p>En ligne ou à l&#x27;agence, en 5 minutes.</p></li><li class="rv"><h3>Évaluation de départ</h3><p>Une heure pour savoir combien de leçons il vous faut.</p></li><li class="rv"><h3>Vous conduisez</h3><p>Avec votre moniteur, jusqu&#x27;au jour de l&#x27;examen.</p></li></ol></div></section>
-<section class="sec" style="padding-top:0"><div class="wrap quote">
-  <div><h2 class="h2">Votre inscription commence ici</h2>
-  <p class="lead">Dites-nous ce qui vous intéresse, on vous rappelle pour fixer votre évaluation de départ.</p>
-  <p><a class="big-tel" style="color:var(--ink)" href="tel:+33465710145">04 65 71 01 45</a></p></div>
-  <form class="form rv" id="devis" data-devis="demo" data-to="bonjour@virage.example" novalidate>
+<div class="marq" aria-hidden="true"><div class="marq__t"><span>Permis B</span><span>Conduite accompagnée</span><span>Boîte automatique</span><span>Code de la route</span><span>Remise à niveau</span><span>Stage accéléré</span><span>Permis B</span><span>Conduite accompagnée</span><span>Boîte automatique</span><span>Code de la route</span><span>Remise à niveau</span><span>Stage accéléré</span></div></div>
+<section class="sec" id="services" data-shape="1" data-side="l" data-stage><div class="wrap grid2"><div class="gap" aria-hidden="true"></div><div>
+  <p class="kick">Ce que nous faisons</p>
+  <h2 class="h2" data-split>Nos formations</h2>
+  <p class="lead reveal">Une formule pour chaque situation, et un moniteur qui vous suit du début à la fin.</p>
+  <ol class="svc"><li class="svc__i reveal"><span class="svc__n">01</span><span class="svc__ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="2.2"/><path d="M3.8 10.5h6M14.2 10.5h6M12 14.2V20.5"/></svg></span><div><h3>Permis B</h3><p>Code et conduite, avec un plan de leçons adapté à votre niveau de départ.</p></div></li><li class="svc__i reveal"><span class="svc__n">02</span><span class="svc__ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 19.5c.5-3.5 3-5.5 6-5.5s5.5 2 6 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c2.6.2 4.4 2 4.8 5.3"/></svg></span><div><h3>Conduite accompagnée</h3><p>Dès 15 ans, pour arriver à l&#x27;examen avec de l&#x27;expérience.</p></div></li><li class="svc__i reveal"><span class="svc__n">03</span><span class="svc__ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15.5v-3l2-5h12l2 5v3"/><path d="M3 15.5h18v3H3z"/><circle cx="7.5" cy="18.5" r="1.5"/><circle cx="16.5" cy="18.5" r="1.5"/></svg></span><div><h3>Boîte automatique</h3><p>Moins d&#x27;heures en moyenne, idéal en ville.</p></div></li><li class="svc__i reveal"><span class="svc__n">04</span><span class="svc__ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><circle cx="8.5" cy="11" r="2"/><path d="M5.8 15.5c.5-1.5 1.5-2.2 2.7-2.2s2.2.7 2.7 2.2M13.5 10h5M13.5 13.5h4"/></svg></span><div><h3>Code de la route</h3><p>En ligne, à votre rythme, avec des séances en salle pour les questions.</p></div></li><li class="svc__i reveal"><span class="svc__n">05</span><span class="svc__ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5h16M6.5 16V11M11 16V6.5M15.5 16v-7M20 16v-3"/></svg></span><div><h3>Remise à niveau</h3><p>Vous avez le permis mais plus confiance ? Quelques heures suffisent.</p></div></li><li class="svc__i reveal"><span class="svc__n">06</span><span class="svc__ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span><div><h3>Stage accéléré</h3><p>Pour ceux qui ont une date à tenir : un emploi, un déménagement, un départ.</p></div></li></ol>
+</div></div></section>
+<section class="story" data-seq="0,2,3" data-side="r" style="--n:3" aria-label="Comment ça se passe">
+  <div class="story__pin"><div class="wrap story__in">
+    <p class="kick">Comment ça se passe</p>
+    <div class="story__steps"><article class="step"><span class="step__n">01<small>/03</small></span><h3>Vous vous inscrivez</h3><p>En ligne ou à l&#x27;agence, en 5 minutes.</p></article><article class="step"><span class="step__n">02<small>/03</small></span><h3>Évaluation de départ</h3><p>Une heure pour savoir combien de leçons il vous faut.</p></article><article class="step"><span class="step__n">03<small>/03</small></span><h3>Vous conduisez</h3><p>Avec votre moniteur, jusqu&#x27;au jour de l&#x27;examen.</p></article></div>
+    <div class="story__bar" aria-hidden="true"><i></i></div>
+    <a class="story__skip" href="#pourquoi">Passer<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h14M13 6.5l5.5 5.5-5.5 5.5"/></svg></a>
+  </div></div>
+</section>
+<section class="sec" id="pourquoi" data-shape="4" data-side="r" data-dim=".7" data-stage><div class="wrap">
+  <div class="col">
+    <p class="kick">Pourquoi nous</p>
+    <h2 class="h2" data-split>Pourquoi Virage</h2>
+    <p class="lead reveal">Le permis coûte cher et compte beaucoup. On vous le fait passer sans mauvaise surprise.</p>
+  </div>
+  
+  <ul class="pledges"><li class="reveal"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 19.5c.5-3.5 3-5.5 6-5.5s5.5 2 6 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c2.6.2 4.4 2 4.8 5.3"/></svg><span>Le même moniteur du début à la fin</span></li><li class="reveal"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Vos leçons réservables en ligne</span></li><li class="reveal"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5h16M6.5 16V11M11 16V6.5M15.5 16v-7M20 16v-3"/></svg><span>Un bilan clair toutes les 5 leçons</span></li><li class="reveal"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 6.5a6.5 6.5 0 1 0 0 11"/><path d="M4.5 10.5h9M4.5 13.5h9"/></svg><span>Le prix total annoncé dès l&#x27;inscription</span></li></ul>
+</div></section>
+
+<section class="sec" id="zone" data-shape="6" data-side="r" data-stage><div class="wrap"><div class="col">
+  <p class="kick">Où nous trouver</p>
+  <h2 class="h2" data-split>À Marseille et autour.</h2>
+  <p class="lead reveal">Une formule pour chaque situation, et un moniteur qui vous suit du début à la fin.</p>
+  
+  <p class="addr reveal"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg><span>48 boulevard de l&#x27;Exemple, 13006 Marseille<br><a href="https://www.google.com/maps/search/?api=1&query=Auto-%C3%A9cole+Virage+48+boulevard+de+l%27Exemple%2C+13006+Marseille" target="_blank" rel="noopener">Itinéraire ↗</a></span></p>
+</div></div></section>
+<section class="sec quote-sec" id="devis-zone" data-shape="7" data-side="c" data-dim=".35"><div class="wrap quote">
+  <div class="quote__txt">
+    <p class="kick">Devis gratuit</p>
+    <h2 class="h2" data-split>Votre inscription commence ici</h2>
+    <p class="lead reveal">Dites-nous ce qui vous intéresse, on vous rappelle pour fixer votre évaluation de départ.</p>
+    <p class="reveal">Plus rapide : <a class="big-tel" href="tel:+33465710145">04 65 71 01 45</a></p>
+  </div>
+  <form class="form reveal" id="devis" data-devis="demo" data-to="bonjour@virage.example" novalidate>
   <div class="row"><label>Votre nom<input name="nom" data-label="Nom" autocomplete="name" required></label>
   <label>Téléphone<input name="tel" data-label="Téléphone" type="tel" inputmode="tel" autocomplete="tel" required></label></div>
   <div class="row"><label>Formule<select name="formule" data-label="Formule"><option>Permis B</option><option>Conduite accompagnée</option><option>Boîte automatique</option><option>Code seul</option><option>Je ne sais pas encore</option></select></label><label>Vos disponibilités<input type="text" name="dispo" data-label="Vos disponibilités"></label></div>
@@ -60,15 +85,16 @@
   <small>Réponse rapide. Vos informations servent uniquement à vous recontacter.</small>
 </form>
 </div></section>
-<section class="sec dark" id="contact"><div class="wrap">
-  <h2 class="h2">Nous trouver</h2>
-  <div class="contact">
-    <div><h3>Adresse</h3><p>48 boulevard de l&#x27;Exemple, 13006 Marseille</p><p style="margin-top:10px"><a href="https://www.google.com/maps/search/?api=1&query=Auto-%C3%A9cole+Virage+48+boulevard+de+l%27Exemple%2C+13006+Marseille" target="_blank" rel="noopener">Itinéraire ↗</a></p></div>
-    <div><h3>Contact</h3><p><a class="big-tel" href="tel:+33465710145">04 65 71 01 45</a></p><p style="margin-top:8px"><a href="mailto:bonjour@virage.example">bonjour@virage.example</a></p></div>
-    <div><h3>Horaires</h3><ul><li><span>Lundi – vendredi</span><span>9 h – 19 h 30</span></li><li><span>Samedi</span><span>9 h – 13 h</span></li><li><span>Dimanche</span><span>Fermé</span></li></ul></div>
-  </div></div></section>
+<section class="contact" id="contact"><div class="wrap contact__in">
+  <h2 class="h2 h2--deep" data-split>On en parle ?</h2>
+  <div class="contact__grid">
+    <div><h3>Adresse</h3><p>48 boulevard de l&#x27;Exemple, 13006 Marseille</p><p><a href="https://www.google.com/maps/search/?api=1&query=Auto-%C3%A9cole+Virage+48+boulevard+de+l%27Exemple%2C+13006+Marseille" target="_blank" rel="noopener">Itinéraire ↗</a></p></div>
+    <div><h3>Contact</h3><p><a class="big-tel" href="tel:+33465710145">04 65 71 01 45</a></p><p><a href="mailto:bonjour@virage.example">bonjour@virage.example</a></p></div>
+    <div><h3>Horaires</h3><ul class="hours"><li><span>Lundi – vendredi</span><span>9 h – 19 h 30</span></li><li><span>Samedi</span><span>9 h – 13 h</span></li><li><span>Dimanche</span><span>Fermé</span></li></ul></div>
+  </div>
+</div></section>
 </main>
-<footer class="ft"><div class="wrap">
+<footer class="ft"><div class="wrap ft__in">
   <p>© Auto-école Virage · 48 boulevard de l&#x27;Exemple, 13006 Marseille</p>
   <p>Site exemple, entreprise fictive. Réalisé par Ilian Web Express.</p>
 </div></footer>

@@ -183,7 +183,7 @@ export function volant(n, out) {
   turn(out, out.length - n * 3, -0.42, 0.35);
 }
 export function route(n, out) {
-  const P = (s) => [1.5 * Math.sin(s * Math.PI * 1.5), -1.9 + s * 0.4, 3.2 - s * 15];
+  const P = (s) => [1.5 * Math.sin(s * Math.PI * 1.5), -1.25 + s * 0.9, 2.6 - s * 14];
   for (let i = 0; i < n; i++) {
     const s = Math.pow(R(), 0.8), c = P(s), c2 = P(Math.min(1, s + 0.01));
     const dx = c2[0] - c[0], dz = c2[2] - c[2], l = Math.hypot(dx, dz) || 1, nx = -dz / l, nz = dx / l, r = R();
@@ -241,6 +241,22 @@ export function valide(n, out) {
   turn(out, out.length - n * 3, -0.15, 0.35);
 }
 
-export const LIB = { ring, scatter, phone, bars, star, globe, carton, camion, maison, repere, volant, route, voiture, permis, cle, immeuble, valide };
+export function bouclier(n, out) {
+  const sh = [], q = (p0, p1, p2, t) => [(1 - t) ** 2 * p0[0] + 2 * (1 - t) * t * p1[0] + t * t * p2[0], (1 - t) ** 2 * p0[1] + 2 * (1 - t) * t * p1[1] + t * t * p2[1]];
+  for (let k = 0; k <= 16; k++) { const t = k / 16; sh.push([-1.75 + 3.5 * t, 1.95 + 0.2 * Math.sin(t * Math.PI)]); }
+  sh.push([1.75, 0.5]);
+  for (let k = 1; k <= 20; k++) sh.push(q([1.75, 0.5], [1.65, -1.3], [0, -2.35], k / 20));
+  for (let k = 19; k >= 0; k--) { const [x, y] = q([1.75, 0.5], [1.65, -1.3], [0, -2.35], k / 20); sh.push([-x, y]); }
+  sh.push([-1.75, 0.5]);
+  const a = [-0.9, 0.2, 0.16], b = [-0.25, -0.5, 0.16], c = [1.0, 0.95, 0.16];
+  for (let i = 0; i < n; i++) {
+    const r = R();
+    if (r < 0.62) push(out, extruded(sh, 0.45, 0.5, 0.22), 0.015);
+    else { const p = R() < 0.35 ? seg(a, b) : seg(b, c); const t = R() * Math.PI * 2, q = 0.16 * Math.sqrt(R()); push(out, [p[0] + Math.cos(t) * q * 0.7, p[1] + Math.cos(t) * q * 0.7, 0.26 + Math.sin(t) * q * 0.5]); }
+  }
+  turn(out, out.length - n * 3, 0.12, -0.4);
+}
+
+export const LIB = { ring, scatter, phone, bars, star, globe, carton, camion, maison, repere, volant, route, voiture, permis, cle, immeuble, valide, bouclier };
 // part de couleur d'accent par forme
-export const TINT = { ring: 0.85, scatter: 0.08, phone: 0.95, bars: 1, star: 1, globe: 0.65, carton: 0.7, camion: 0.6, maison: 0.6, repere: 0.9, volant: 0.7, route: 0.45, voiture: 0.6, permis: 0.7, cle: 0.75, immeuble: 0.5, valide: 1 };
+export const TINT = { ring: 0.85, scatter: 0.08, phone: 0.95, bars: 1, star: 1, globe: 0.65, carton: 0.7, camion: 0.6, maison: 0.6, repere: 0.9, volant: 0.7, route: 0.45, voiture: 0.6, permis: 0.7, cle: 0.75, immeuble: 0.5, valide: 1, bouclier: 0.8 };

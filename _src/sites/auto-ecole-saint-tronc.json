@@ -84,5 +84,6 @@
   "Une pré-inscription en trois champs, directement depuis le téléphone",
   "Un lien direct vers vos avis Google",
   "Votre numéro cliquable, et une barre « Appeler / S'inscrire » en bas de l'écran"
- ]
+ ],
+ "theme": "light"
 }

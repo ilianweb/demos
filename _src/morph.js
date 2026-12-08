@@ -122,7 +122,7 @@ export function mount(canvas) {
       if (w <= 0) continue;
       if (s.dataset.seq) {
         const seq = s.dataset.seq.split(',').map(Number), p = Math.min(0.999, Math.max(0, -r.top / Math.max(1, r.height - vh)));
-        const f = p * seq.length, i = Math.floor(f), fr = f - i, blend = Math.min(1, Math.max(0, (fr - 0.78) / 0.22));
+        const f = p * seq.length, i = Math.floor(f), fr = f - i, blend = Math.min(1, Math.max(0, (fr - 0.86) / 0.14));
         target[seq[i]] += w * (1 - blend); if (seq[i + 1] !== undefined) target[seq[i + 1]] += w * blend; else target[seq[i]] += w * blend;
       } else target[+s.dataset.shape] += w;
       tot += w;

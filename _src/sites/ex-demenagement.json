@@ -1,22 +1,123 @@
 {
- "slug": "demenagement", "mode": "exemple", "nom": "Déménagements Altaïr", "nom_court": "Altaïr", "baseline": "Déménagement · Lyon",
- "ville": "Lyon", "titre_page": "Déménagement à Lyon", "accent": "#F28C28", "motif": "cartons", "devis": "demenagement",
+ "slug": "demenagement",
+ "mode": "exemple",
+ "nom": "Déménagements Altaïr",
+ "nom_court": "Altaïr",
+ "baseline": "Déménagement · Lyon",
+ "ville": "Lyon",
+ "titre_page": "Déménagement à Lyon",
+ "accent": "#F28C28",
+ "motif": "cartons",
+ "devis": "demenagement",
  "hero_etiquette": "Lyon, Rhône et partout en France",
- "titre": ["Votre déménagement,", "sans y laisser", "votre week-end."],
- "accroche": "Particuliers et entreprises : on emballe, on porte, on livre, on remonte. Vous recevez votre devis détaillé sous 24 h.",
- "faits": [{"t": "Devis gratuit sous 24 h", "icone": "horloge"}, {"t": "Assurance incluse", "icone": "bouclier"}, {"t": "Prix ferme, sans surprise", "icone": "euro"}],
- "services_titre": "Tout ce qu'on prend en charge", "services_intro": "Choisissez ce que vous faites vous-même. On s'occupe du reste.",
- "services": [
-  {"t": "Déménagement complet", "d": "Emballage, démontage, transport, remontage. Vous arrivez, tout est en place.", "icone": "camion"},
-  {"t": "Formule économique", "d": "Vous préparez vos cartons, on porte et on transporte. Le bon compromis.", "icone": "carton"},
-  {"t": "Monte-meubles", "d": "Pour les étages sans ascenseur ou les meubles qui ne passent pas l'escalier.", "icone": "outil"},
-  {"t": "Déménagement de bureaux", "d": "Le week-end ou la nuit, pour que votre activité ne s'arrête pas.", "icone": "personnes"},
-  {"t": "Garde-meubles", "d": "Un espace sécurisé quand les dates de sortie et d'entrée ne collent pas.", "icone": "cle"},
-  {"t": "Cartons et matériel", "d": "Livrés chez vous, avec le papier bulle et l'adhésif.", "icone": "carton"}
+ "titre": [
+  "Votre déménagement,",
+  "sans y laisser",
+  "votre week-end."
  ],
- "engagements_titre": "Ce qu'on vous garantit", "engagements_intro": "Un déménagement, c'est vos affaires et votre temps. On traite les deux avec soin.",
- "engagements": [{"t": "Un seul interlocuteur du devis au dernier carton", "icone": "personnes"}, {"t": "Une visite technique gratuite pour les gros volumes", "icone": "maison"}, {"t": "Vos meubles protégés par des housses et couvertures", "icone": "bouclier"}, {"t": "Un prix ferme, écrit sur le devis", "icone": "euro"}],
- "etapes": [{"t": "Vous décrivez votre déménagement", "d": "En 30 secondes, avec le formulaire ou par téléphone."}, {"t": "Vous recevez votre devis", "d": "Détaillé et ferme, sous 24 h."}, {"t": "Le jour J, on s'occupe de tout", "d": "Vous n'avez qu'à indiquer où va chaque carton."}],
- "devis_titre": "Votre devis en 30 secondes", "devis_bouton": "Recevoir mon devis gratuit",
- "contact": {"tel": "04 65 71 01 23", "email": "contact@altair.example", "adresse": "12 rue des Lumières, 69007 Lyon", "horaires": [["Lundi – vendredi", "8 h – 19 h"], ["Samedi", "9 h – 17 h"], ["Dimanche", "Fermé"]]}
+ "accroche": "Particuliers et entreprises : on emballe, on porte, on livre, on remonte. Vous recevez votre devis détaillé sous 24 h.",
+ "faits": [
+  {
+   "t": "Devis gratuit sous 24 h",
+   "icone": "horloge"
+  },
+  {
+   "t": "Assurance incluse",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Prix ferme, sans surprise",
+   "icone": "euro"
+  }
+ ],
+ "services_titre": "Tout ce qu'on prend en charge",
+ "services_intro": "Choisissez ce que vous faites vous-même. On s'occupe du reste.",
+ "services": [
+  {
+   "t": "Déménagement complet",
+   "d": "Emballage, démontage, transport, remontage. Vous arrivez, tout est en place.",
+   "icone": "camion"
+  },
+  {
+   "t": "Formule économique",
+   "d": "Vous préparez vos cartons, on porte et on transporte. Le bon compromis.",
+   "icone": "carton"
+  },
+  {
+   "t": "Monte-meubles",
+   "d": "Pour les étages sans ascenseur ou les meubles qui ne passent pas l'escalier.",
+   "icone": "outil"
+  },
+  {
+   "t": "Déménagement de bureaux",
+   "d": "Le week-end ou la nuit, pour que votre activité ne s'arrête pas.",
+   "icone": "personnes"
+  },
+  {
+   "t": "Garde-meubles",
+   "d": "Un espace sécurisé quand les dates de sortie et d'entrée ne collent pas.",
+   "icone": "cle"
+  },
+  {
+   "t": "Cartons et matériel",
+   "d": "Livrés chez vous, avec le papier bulle et l'adhésif.",
+   "icone": "carton"
+  }
+ ],
+ "engagements_titre": "Ce qu'on vous garantit",
+ "engagements_intro": "Un déménagement, c'est vos affaires et votre temps. On traite les deux avec soin.",
+ "engagements": [
+  {
+   "t": "Un seul interlocuteur du devis au dernier carton",
+   "icone": "personnes"
+  },
+  {
+   "t": "Une visite technique gratuite pour les gros volumes",
+   "icone": "maison"
+  },
+  {
+   "t": "Vos meubles protégés par des housses et couvertures",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Un prix ferme, écrit sur le devis",
+   "icone": "euro"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous décrivez votre déménagement",
+   "d": "En 30 secondes, avec le formulaire ou par téléphone."
+  },
+  {
+   "t": "Vous recevez votre devis",
+   "d": "Détaillé et ferme, sous 24 h."
+  },
+  {
+   "t": "Le jour J, on s'occupe de tout",
+   "d": "Vous n'avez qu'à indiquer où va chaque carton."
+  }
+ ],
+ "devis_titre": "Votre devis en 30 secondes",
+ "devis_bouton": "Recevoir mon devis gratuit",
+ "contact": {
+  "tel": "04 65 71 01 23",
+  "email": "contact@altair.example",
+  "adresse": "12 rue des Lumières, 69007 Lyon",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "8 h – 19 h"
+   ],
+   [
+    "Samedi",
+    "9 h – 17 h"
+   ],
+   [
+    "Dimanche",
+    "Fermé"
+   ]
+  ]
+ },
+ "theme": "dark"
 }

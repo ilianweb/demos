@@ -94,5 +94,6 @@
   "Un formulaire de devis court, en haut de page sur téléphone",
   "Un lien direct vers vos avis Google",
   "Numéro cliquable partout, et une barre « Appeler / Devis » en bas de l'écran"
- ]
+ ],
+ "theme": "light"
 }

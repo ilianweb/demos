@@ -130,5 +130,6 @@
   "Le lien « Permis moto » mène au permis moto, plus à la page bateau",
   "Les adresses des deux agences écrites en clair, pas seulement sur une carte",
   "Pré-inscription en trois champs, en haut de page"
- ]
+ ],
+ "theme": "light"
 }

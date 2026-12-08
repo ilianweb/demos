@@ -84,7 +84,10 @@ html.js .reveal.in{opacity:1;transform:none}
 .marquee__track span::after{content:"";width:12px;height:12px;border-radius:50%;background:var(--lime)}
 @keyframes marq{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.marquee__track{animation:none;flex-wrap:wrap}}
-.story{height:400vh;position:relative}
+.story{height:calc(100svh + 5 * 34svh);position:relative}
+.story__skip{display:inline-flex;align-items:center;gap:8px;margin-top:22px;min-height:44px;padding:0 18px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--line);background:rgba(12,16,13,.6);color:var(--fog);font-size:.85rem;font-weight:600;text-decoration:none;transition:color 160ms ease,box-shadow 160ms ease}
+.story__skip svg{width:14px;height:14px}
+.story__skip:hover{color:var(--chalk);box-shadow:inset 0 0 0 1px var(--fog)}
 .story__pin{position:sticky;top:0;height:100svh;display:flex;align-items:center}
 .story__pin>.wrap{width:100%}
 .story__label{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--lime);margin:0 0 28px;font-stretch:112%}
@@ -94,7 +97,7 @@ html.js .reveal.in{opacity:1;transform:none}
 .story__steps li.is-past{opacity:0;transform:translateY(-40px);filter:blur(8px)}
 .story__bar{margin-top:40px;height:2px;background:var(--line);max-width:420px}
 .story__bar span{display:block;height:100%;width:var(--p,0%);background:var(--lime)}
-@media (prefers-reduced-motion:reduce){.story{height:auto;padding-block:var(--sec)}.story__pin{position:static;height:auto}.story__steps{height:auto}.story__steps li{position:static;opacity:1;transform:none;filter:none;margin-bottom:.4em}.story__bar{display:none}}
+@media (prefers-reduced-motion:reduce){.story{height:auto;padding-block:var(--sec)}.story__pin{position:static;height:auto}.story__steps{height:auto}.story__steps li{position:static;opacity:1;transform:none;filter:none;margin-bottom:.4em}.story__bar,.story__skip{display:none}}
 .sec{position:relative;padding-block:var(--sec)}
 .split{display:grid;grid-template-columns:minmax(0,1fr);gap:44px}
 @media (min-width:960px){.split{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:80px;align-items:center}}

@@ -108,5 +108,6 @@
   "Un lien direct vers vos avis Google, pas seulement la note",
   "Libellés harmonisés (garde-meubles, encombrants)",
   "Numéro mobile cliquable en haut de chaque page"
- ]
+ ],
+ "theme": "light"
 }

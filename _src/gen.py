@@ -69,20 +69,47 @@ def contrast(a, b):
     la, lb = sorted((lum(a), lum(b)), reverse=True); return (la + 0.05) / (lb + 0.05)
 
 
+def readable(acc, bg, target=4.5):
+    """Éclaircit ou fonce l'accent jusqu'à un contraste lisible sur le fond."""
+    h, l, s = colorsys.rgb_to_hls(*acc)
+    step = 0.02 if lum(bg) < 0.3 else -0.02
+    c = acc
+    for _ in range(50):
+        if contrast(c, bg) >= target: break
+        l = max(0, min(1, l + step)); c = colorsys.hls_to_rgb(h, l, s)
+    return c
+
+
 def palette(d):
     acc = hx(d["accent"])
     h, l, s = colorsys.rgb_to_hls(*acc)
-    bg = hx(d["fond"]) if d.get("fond") else colorsys.hls_to_rgb(h, 0.075, min(0.35, s * 0.5))
-    paper = colorsys.hls_to_rgb(h, 0.95, min(0.22, s * 0.3))
+    dark = d.get("theme", "dark") == "dark"
     ink = (0.067, 0.078, 0.09)
-    on_bg = (0.93, 0.93, 0.91) if lum(bg) < 0.25 else ink
+    deep = hx(d["fond"]) if d.get("fond") else colorsys.hls_to_rgb(h, 0.07, min(0.3, s * 0.45))
+    if dark:
+        bg, fg = deep, (0.93, 0.94, 0.91)
+        panel, line = mix(bg, fg, 0.06), "rgba(255,255,255,.12)"
+        pa = mix(fg, acc, 0.12)
+    else:
+        bg, fg = colorsys.hls_to_rgb(h, 0.962, min(0.28, s * 0.4)), ink
+        panel, line = (1, 1, 1), "rgba(17,20,23,.12)"
+        pa = mix(ink, acc, 0.18)
     acc_ink = ink if contrast(acc, ink) >= contrast(acc, (1, 1, 1)) else (1, 1, 1)
-    mute = mix(ink, paper, 0.38)
     return {
-        "--acc": tohex(acc), "--acc-ink": tohex(acc_ink), "--bg": tohex(bg), "--on-bg": tohex(on_bg),
-        "--paper": tohex(paper), "--mute": tohex(mute),
-        "--line": "rgba(17,20,23,.13)", "--line-2": "rgba(17,20,23,.22)",
+        "--bg": tohex(bg), "--fg": tohex(fg), "--mute": tohex(mix(fg, bg, 0.36)), "--panel": tohex(panel), "--line": line,
+        "--acc": tohex(acc), "--acc-ink": tohex(acc_ink), "--acc-text": tohex(readable(acc, bg)),
+        "--deep": tohex(deep), "--on-deep": "#EDEEEA", "--acc-on-deep": tohex(readable(acc, deep)),
+        "_pa": tohex(pa), "_pb": tohex(readable(acc, bg, 2.2) if not dark else acc), "_dark": dark,
     }
+
+
+SHAPES = {  # liste des formes (8 max) puis index : hero, services, récit, engagements, avis, zone, devis
+    "demenagement": {"list": "carton,camion,phone,maison,bouclier,star,repere,valide", "hero": 0, "svc": 1, "seq": "2,0,3", "eng": 4, "avis": 5, "zone": 6, "devis": 7},
+    "auto-ecole": {"list": "volant,voiture,route,permis,bouclier,star,repere,valide", "hero": 0, "svc": 1, "seq": "0,2,3", "eng": 4, "avis": 5, "zone": 6, "devis": 7},
+    "conciergerie": {"list": "cle,maison,phone,bars,bouclier,star,repere,valide", "hero": 0, "svc": 1, "seq": "2,0,3", "eng": 4, "avis": 5, "zone": 6, "devis": 7},
+    "immobilier": {"list": "maison,cle,immeuble,phone,bouclier,star,repere,valide", "hero": 0, "svc": 2, "seq": "3,1,0", "eng": 4, "avis": 5, "zone": 6, "devis": 7},
+    "general": {"list": "globe,phone,star,bars,bouclier,repere,valide", "hero": 0, "svc": 3, "seq": "1,3,6", "eng": 4, "avis": 2, "zone": 5, "devis": 6},
+}
 
 
 def tel_uri(t):
@@ -125,7 +152,7 @@ def form_html(d):
         rows.append(f"<label>{e(label)}{ctl}</label>")
     pairs = "".join(f'<div class="row">{"".join(rows[i:i + 2])}</div>' if i + 1 < len(rows) else rows[i] for i in range(0, len(rows), 2))
     mode = "demo" if d["mode"] in ("apercu", "exemple") else "live"
-    return f'''<form class="form rv" id="devis" data-devis="{mode}" data-to="{e(d["contact"].get("email", ""))}" novalidate>
+    return f'''<form class="form reveal" id="devis" data-devis="{mode}" data-to="{e(d["contact"].get("email", ""))}" novalidate>
   <div class="row"><label>Votre nom<input name="nom" data-label="Nom" autocomplete="name" required></label>
   <label>Téléphone<input name="tel" data-label="Téléphone" type="tel" inputmode="tel" autocomplete="tel" required></label></div>
   {pairs}
@@ -135,22 +162,31 @@ def form_html(d):
 </form>'''
 
 
+def split_title(lines):
+    out = []
+    for i, x in enumerate(lines):
+        out.append(f"<em>{e(x)}</em>" if i == len(lines) - 1 else e(x))
+    return "<br>".join(out)
+
+
 def render(d):
     pal = palette(d)
-    style = ";".join(f"{k}:{v}" for k, v in pal.items())
+    style = ";".join(f"{k}:{v}" for k, v in pal.items() if k.startswith("--"))
+    dark = pal["_dark"]
     c = d["contact"]
     nom = d["nom"]
     tel = c.get("tel", "")
     initials = d.get("initiales") or "".join(w[0] for w in re.findall(r"[A-Za-zÀ-ÿ]+", nom)[:2]).upper()
-    maps = "https://www.google.com/maps/search/?api=1&query=" + quote_plus(f'{nom} {c.get("adresse", d.get("ville", ""))}')
+    maps = d.get("avis_url") or ("https://www.google.com/maps/search/?api=1&query=" + quote_plus(f'{nom} {c.get("adresse", d.get("ville", ""))}'))
     apercu = d["mode"] == "apercu"
     exemple = d["mode"] == "exemple"
+    sh = SHAPES.get(d.get("devis", "general"), SHAPES["general"])
+    typo = d.get("typo", "large")
 
-    preview = ""
-    changes = ""
+    preview = changes = ""
     if apercu:
         preview = f'''<div class="preview"><div class="wrap preview__in">
-  <p><b>Aperçu</b> de votre nouveau site · Ilian Web Express</p>
+  <p><b>Aperçu</b> de votre nouveau site · préparé par Ilian Web Express</p>
   {f'<a href="{e(d["site_actuel"])}" target="_blank" rel="noopener nofollow">Site actuel ↗</a>' if d.get("site_actuel") else ''}
   <button type="button" data-changes aria-expanded="false" aria-controls="changes">Ce qui change</button>
 </div></div>'''
@@ -158,36 +194,75 @@ def render(d):
         changes = f'''<aside class="changes-box" id="changes" hidden aria-label="Ce qui change">
   <button class="x" type="button" aria-label="Fermer"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="2"/></svg></button>
   <h2>{e(d.get("changements_titre", "Ce qui change par rapport à votre site"))}</h2><ul>{lis}</ul>
-  <p>{e(d.get("changements_note", "Vos textes, vos services et votre nom sont conservés. Aperçu non publié, visible uniquement avec ce lien."))}</p>
+  <p>{e(d.get("changements_note", "Vos textes, vos services et votre nom sont conservés. Couleurs et photos ajustables. Aperçu non publié, visible uniquement avec ce lien."))}</p>
 </aside>'''
     elif exemple:
         preview = '''<div class="preview"><div class="wrap preview__in">
-  <p><b>Site exemple</b> · entreprise fictive</p>
+  <p><b>Site exemple</b> · entreprise fictive, créée pour la démonstration</p>
   <a href="/">Ilian Web Express ↗</a>
 </div></div>'''
 
-    title_lines = d["titre"]
-    h1 = "<br>".join(e(x) if i < len(title_lines) - 1 else f"<em>{e(x)}</em>" for i, x in enumerate(title_lines))
     facts = "".join(f"<li>{ico(f.get('icone', 'check'))}{e(f['t'])}</li>" for f in d.get("faits", []))
     if d.get("avis"):
-        facts += f'<li>{ico("etoile")}<a href="{maps}" target="_blank" rel="noopener">Nos avis Google</a></li>'
-    svcs = "".join(f'<li class="rv">{ico(s.get("icone", "check"))}<h3>{e(s["t"])}</h3><p>{e(s["d"])}</p></li>' for s in d["services"])
-    pledges = "".join(f'<li class="rv">{ico(p.get("icone", "check"))}<span>{e(p["t"])}</span></li>' for p in d.get("engagements", []))
-    steps = "".join(f'<li class="rv"><h3>{e(s["t"])}</h3><p>{e(s["d"])}</p></li>' for s in d.get("etapes", []))
-    hours = "".join(f"<li><span>{e(j)}</span><span>{e(h)}</span></li>" for j, h in d["contact"].get("horaires", []))
-    tel_btn = f'<a class="b b--sm b--ghost hd__tel" href="tel:{tel_uri(tel)}">{ico("tel")}{e(tel)}</a>' if tel else ""
+        note = f' · {e(d["note"])}' if d.get("note") else ""
+        facts += f'<li>{ico("etoile")}<a href="{maps}" target="_blank" rel="noopener">Avis Google{note}</a></li>'
+    svcs = "".join(f'''<li class="svc__i reveal"><span class="svc__n">{i + 1:02d}</span><span class="svc__ic">{ico(x.get("icone", "check"))}</span><div><h3>{e(x["t"])}</h3><p>{e(x["d"])}</p>{f'<p class="svc__px">{e(x["prix"])}</p>' if x.get("prix") else ''}</div></li>''' for i, x in enumerate(d["services"]))
+    pledges = "".join(f'<li class="reveal">{ico(p.get("icone", "check"))}<span>{e(p["t"])}</span></li>' for p in d.get("engagements", []))
+    nums = "".join(f'<li class="reveal"><b{f' data-count="{x["n"]}"' if str(x["n"]).isdigit() else ""}>{e(str(x["n"]))}</b><span>{e(x["t"])}</span></li>' for x in d.get("chiffres", []))
+    steps = d.get("etapes", [])
+    marq_items = d.get("bandeau") or [x["t"] for x in d["services"]] + d.get("villes", [])[:6]
+    marq = "".join(f"<span>{e(x)}</span>" for x in marq_items)
+    villes = "".join(f"<li>{e(v)}</li>" for v in d.get("villes", []))
+    hours = "".join(f"<li><span>{e(j)}</span><span>{e(h)}</span></li>" for j, h in c.get("horaires", []))
+    tel_hd = f'<a class="b b--sm b--ghost hd__tel" href="tel:{tel_uri(tel)}">{ico("tel")}<span>{e(tel)}</span></a>' if tel else ""
     robots = '<meta name="robots" content="noindex, nofollow">' if (apercu or exemple) else ""
+    arrow = ico("fleche")
 
-    sec_pledges = f'''<section class="sec dark" id="pourquoi"><div class="wrap">
-  <h2 class="h2">{e(d.get("engagements_titre", "Pourquoi nous choisir"))}</h2>
-  <p class="lead">{e(d.get("engagements_intro", ""))}</p>
-  <ul class="pledges">{pledges}</ul></div></section>''' if pledges else ""
-    sec_steps = f'''<section class="sec"><div class="wrap">
-  <h2 class="h2">{e(d.get("etapes_titre", "Comment ça se passe"))}</h2>
-  <ol class="steps">{steps}</ol></div></section>''' if steps else ""
+    sec_story = ""
+    if steps:
+        arts = "".join(f'<article class="step"><span class="step__n">{i + 1:02d}<small>/{len(steps):02d}</small></span><h3>{e(x["t"])}</h3><p>{e(x["d"])}</p></article>' for i, x in enumerate(steps))
+        seq = ",".join(sh["seq"].split(",")[:len(steps)]) if len(steps) <= 3 else sh["seq"]
+        sec_story = f'''<section class="story" data-seq="{seq}" data-side="r" style="--n:{len(steps)}" aria-label="{e(d.get("etapes_titre", "Comment ça se passe"))}">
+  <div class="story__pin"><div class="wrap story__in">
+    <p class="kick">{e(d.get("etapes_titre", "Comment ça se passe"))}</p>
+    <div class="story__steps">{arts}</div>
+    <div class="story__bar" aria-hidden="true"><i></i></div>
+    <a class="story__skip" href="#{'pourquoi' if pledges else 'zone'}">Passer{ico("fleche")}</a>
+  </div></div>
+</section>'''
 
+    sec_eng = f'''<section class="sec" id="pourquoi" data-shape="{sh["eng"]}" data-side="r" data-dim=".7" data-stage><div class="wrap">
+  <div class="col">
+    <p class="kick">{e(d.get("engagements_kicker", "Pourquoi nous"))}</p>
+    <h2 class="h2" data-split>{e(d.get("engagements_titre", "Pourquoi nous choisir"))}</h2>
+    {f'<p class="lead reveal">{e(d["engagements_intro"])}</p>' if d.get("engagements_intro") else ''}
+  </div>
+  {f'<ul class="nums">{nums}</ul>' if nums else ''}
+  <ul class="pledges">{pledges}</ul>
+</div></section>''' if pledges else ""
+
+    sec_avis = ""
+    if d.get("avis"):
+        score = f'<p class="score reveal"><b>{e(d["note"])}</b>{f"<span>{e(d['note_detail'])}</span>" if d.get("note_detail") else ""}</p>' if d.get("note") else ""
+        sec_avis = f'''<section class="sec" id="avis" data-shape="{sh["avis"]}" data-side="l" data-dim=".85" data-stage><div class="wrap grid2"><div class="gap" aria-hidden="true"></div><div>
+  <p class="kick">Avis Google</p>
+  <h2 class="h2" data-split>{e(d.get("avis_titre", "Avant de choisir, lisez nos clients."))}</h2>
+  {score}
+  <p class="lead reveal">{e(d.get("avis_intro", "Nos clients racontent leur expérience sur Google. Lisez-les, ce sont eux qui en parlent le mieux."))}</p>
+  <a class="b reveal" href="{maps}" target="_blank" rel="noopener" data-magnet>Lire les avis sur Google{ico("ext")}</a>
+</div></div></section>'''
+
+    sec_zone = f'''<section class="sec" id="zone" data-shape="{sh["zone"]}" data-side="r" data-stage><div class="wrap"><div class="col">
+  <p class="kick">{e(d.get("zone_kicker", "Où nous trouver"))}</p>
+  <h2 class="h2" data-split>{e(d.get("zone_titre", "À " + d.get("ville", "") + " et autour."))}</h2>
+  {f'<p class="lead reveal">{e(d["services_intro"])}</p>' if d.get("services_intro") and not villes else ''}
+  {f'<ul class="chips reveal">{villes}</ul>' if villes else ''}
+  <p class="addr reveal">{ico("repere")}<span>{e(c.get("adresse", ""))}<br><a href="{maps}" target="_blank" rel="noopener">Itinéraire ↗</a></span></p>
+</div></div></section>'''
+
+    title_size = "h1 h1--" + typo
     return f'''<!doctype html>
-<html lang="fr" style="{style}">
+<html lang="fr" class="{'t-dark' if dark else 't-light'}" style="{style}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -199,49 +274,59 @@ def render(d):
 <link rel="preload" href="/_fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/_lib/site.css">
 <script>document.documentElement.classList.add('js')</script>
-<script type="module" src="/_lib/scene.js"></script>
 <script type="module" src="/_lib/site.js"></script>
 </head>
 <body>
+<canvas class="gl" data-morph data-shapes="{sh["list"]}" data-theme="{'dark' if dark else 'light'}" data-a="{pal["_pa"]}" data-b="{pal["_pb"]}" data-bg="{pal["--bg"]}" data-side="3" aria-hidden="true"></canvas>
+<a class="skip" href="#contenu">Aller au contenu</a>
 {preview}
 <header class="hd"><div class="wrap hd__in">
   <a class="logo" href="#"><span class="logo__m">{e(initials)}</span><span class="logo__t">{e(d.get("nom_court", nom))}<small>{e(d.get("baseline", ""))}</small></span></a>
-  <nav aria-label="Sections"><a href="#services">Services</a>{'<a href="#pourquoi">Pourquoi nous</a>' if pledges else ''}<a href="#contact">Contact</a></nav>
-  {tel_btn}
-  <a class="b b--sm" href="#devis">{e(d.get("cta_court", "Devis gratuit"))}</a>
+  <nav aria-label="Sections"><a href="#services">{e(d.get("nav_services", "Services"))}</a>{'<a href="#pourquoi">Pourquoi nous</a>' if pledges else ''}{'<a href="#avis">Avis</a>' if d.get("avis") else ''}<a href="#contact">Contact</a></nav>
+  {tel_hd}
+  <a class="b b--sm" href="#devis" data-magnet>{e(d.get("cta_court", "Devis gratuit"))}</a>
 </div></header>
-<main>
-<section class="hero" data-scene-host>
-  <canvas data-scene="{e(d["motif"])}" data-accent="{pal["--acc"]}" data-bg="{pal["--bg"]}" data-ink="{pal["--on-bg"]}" aria-hidden="true"></canvas>
+<main id="contenu">
+<section class="hero" data-shape="{sh["hero"]}" data-side="r">
   <div class="wrap hero__in">
-    <p class="hero__k rise"><i></i>{e(d.get("hero_etiquette", d.get("ville", "")))}</p>
-    <h1 class="rise">{h1}</h1>
-    <p class="hero__p rise">{e(d["accroche"])}</p>
-    <div class="hero__cta rise"><a class="b" href="#devis">{e(d.get("cta", "Demander un devis gratuit"))}{ico("fleche")}</a>{f'<a class="b b--ghost" href="tel:{tel_uri(tel)}">{ico("tel")}Appeler</a>' if tel else ''}</div>
-    <ul class="facts rise">{facts}</ul>
+    <p class="kick reveal"><i></i>{e(d.get("hero_etiquette", d.get("ville", "")))}</p>
+    <h1 class="{title_size}" data-split>{split_title(d["titre"])}</h1>
+    <p class="hero__p reveal">{e(d["accroche"])}</p>
+    <div class="cta reveal"><a class="b" href="#devis" data-magnet>{e(d.get("cta", "Demander un devis gratuit"))}{arrow}</a>{f'<a class="b b--ghost" href="tel:{tel_uri(tel)}">{ico("tel")}Appeler</a>' if tel else ''}</div>
+    <ul class="facts reveal">{facts}</ul>
   </div>
+  <a class="cue" href="#services" aria-label="Voir la suite"><i></i></a>
 </section>
-<section class="sec" id="services"><div class="wrap">
-  <h2 class="h2">{e(d.get("services_titre", "Nos services"))}</h2>
-  <p class="lead">{e(d.get("services_intro", ""))}</p>
-  <ul class="svc">{svcs}</ul></div></section>
-{sec_pledges}
-{sec_steps}
-<section class="sec" style="padding-top:0"><div class="wrap quote">
-  <div><h2 class="h2">{e(d.get("devis_titre", "Votre devis gratuit"))}</h2>
-  <p class="lead">{e(d.get("devis_intro", "Quelques informations suffisent. On vous rappelle rapidement."))}</p>
-  {f'<p><a class="big-tel" style="color:var(--ink)" href="tel:{tel_uri(tel)}">{e(tel)}</a></p>' if tel else ''}</div>
+<div class="marq" aria-hidden="true"><div class="marq__t">{marq}{marq}</div></div>
+<section class="sec" id="services" data-shape="{sh["svc"]}" data-side="l" data-stage><div class="wrap grid2"><div class="gap" aria-hidden="true"></div><div>
+  <p class="kick">{e(d.get("services_kicker", "Ce que nous faisons"))}</p>
+  <h2 class="h2" data-split>{e(d.get("services_titre", "Nos services"))}</h2>
+  {f'<p class="lead reveal">{e(d["services_intro"])}</p>' if d.get("services_intro") else ''}
+  <ol class="svc">{svcs}</ol>
+</div></div></section>
+{sec_story}
+{sec_eng}
+{sec_avis}
+{sec_zone}
+<section class="sec quote-sec" id="devis-zone" data-shape="{sh["devis"]}" data-side="c" data-dim=".35"><div class="wrap quote">
+  <div class="quote__txt">
+    <p class="kick">{e(d.get("devis_kicker", "Devis gratuit"))}</p>
+    <h2 class="h2" data-split>{e(d.get("devis_titre", "Votre devis gratuit"))}</h2>
+    <p class="lead reveal">{e(d.get("devis_intro", "Quelques informations suffisent. On vous rappelle rapidement."))}</p>
+    {f'<p class="reveal">Plus rapide : <a class="big-tel" href="tel:{tel_uri(tel)}">{e(tel)}</a></p>' if tel else ''}
+  </div>
   {form_html(d)}
 </div></section>
-<section class="sec dark" id="contact"><div class="wrap">
-  <h2 class="h2">{e(d.get("contact_titre", "Nous trouver"))}</h2>
-  <div class="contact">
-    <div><h3>Adresse</h3><p>{e(c.get("adresse", ""))}</p><p style="margin-top:10px"><a href="{maps}" target="_blank" rel="noopener">Itinéraire ↗</a></p></div>
-    <div><h3>Contact</h3>{f'<p><a class="big-tel" href="tel:{tel_uri(tel)}">{e(tel)}</a></p>' if tel else ''}{f'<p style="margin-top:8px"><a href="mailto:{e(c["email"])}">{e(c["email"])}</a></p>' if c.get("email") else ''}</div>
-    {f'<div><h3>Horaires</h3><ul>{hours}</ul></div>' if hours else ''}
-  </div></div></section>
+<section class="contact" id="contact"><div class="wrap contact__in">
+  <h2 class="h2 h2--deep" data-split>{e(d.get("contact_titre", "On en parle ?"))}</h2>
+  <div class="contact__grid">
+    <div><h3>Adresse</h3><p>{e(c.get("adresse", ""))}</p><p><a href="{maps}" target="_blank" rel="noopener">Itinéraire ↗</a></p></div>
+    <div><h3>Contact</h3>{f'<p><a class="big-tel" href="tel:{tel_uri(tel)}">{e(tel)}</a></p>' if tel else ''}{f'<p><a href="mailto:{e(c["email"])}">{e(c["email"])}</a></p>' if c.get("email") else ''}</div>
+    {f'<div><h3>Horaires</h3><ul class="hours">{hours}</ul></div>' if hours else ''}
+  </div>
+</div></section>
 </main>
-<footer class="ft"><div class="wrap">
+<footer class="ft"><div class="wrap ft__in">
   <p>© {e(nom)}{(" · " + e(c.get("adresse", ""))) if c.get("adresse") else ""}</p>
   <p>{'Aperçu préparé par Ilian Web Express, non publié.' if apercu else ('Site exemple, entreprise fictive. Réalisé par Ilian Web Express.' if exemple else 'Site réalisé par Ilian Web Express.')}</p>
 </div></footer>

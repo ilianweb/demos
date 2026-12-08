@@ -1,57 +1,82 @@
 <!doctype html>
-<html lang="fr" style="--acc:#F28C28;--acc-ink:#111417;--bg:#1A130C;--on-bg:#EDEDE8;--paper:#F5F2EF;--mute:#686869;--line:rgba(17,20,23,.13);--line-2:rgba(17,20,23,.22)">
+<html lang="fr" class="t-dark" style="--bg:#17120C;--fg:#EDF0E8;--mute:#A0A099;--panel:#241F1A;--line:rgba(255,255,255,.12);--acc:#F28C28;--acc-ink:#111417;--acc-text:#F28C28;--deep:#17120C;--on-deep:#EDEEEA;--acc-on-deep:#F28C28">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Déménagements Altaïr · Déménagement à Lyon</title>
 <meta name="description" content="Particuliers et entreprises : on emballe, on porte, on livre, on remonte. Vous recevez votre devis détaillé sous 24 h.">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#1A130C">
+<meta name="theme-color" content="#17120C">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%23F28C28%22/%3E%3C/svg%3E">
 <link rel="preload" href="/_fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/_lib/site.css">
 <script>document.documentElement.classList.add('js')</script>
-<script type="module" src="/_lib/scene.js"></script>
 <script type="module" src="/_lib/site.js"></script>
 </head>
 <body>
+<canvas class="gl" data-morph data-shapes="carton,camion,phone,maison,bouclier,star,repere,valide" data-theme="dark" data-a="#EEE4D1" data-b="#F28C28" data-bg="#17120C" data-side="3" aria-hidden="true"></canvas>
+<a class="skip" href="#contenu">Aller au contenu</a>
 <div class="preview"><div class="wrap preview__in">
-  <p><b>Site exemple</b> · entreprise fictive</p>
+  <p><b>Site exemple</b> · entreprise fictive, créée pour la démonstration</p>
   <a href="/">Ilian Web Express ↗</a>
 </div></div>
 <header class="hd"><div class="wrap hd__in">
   <a class="logo" href="#"><span class="logo__m">DA</span><span class="logo__t">Altaïr<small>Déménagement · Lyon</small></span></a>
   <nav aria-label="Sections"><a href="#services">Services</a><a href="#pourquoi">Pourquoi nous</a><a href="#contact">Contact</a></nav>
-  <a class="b b--sm b--ghost hd__tel" href="tel:+33465710123"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 6.8 6.8l1.4-2.2 4.3 1.7V19a1.5 1.5 0 0 1-1.6 1.5C10.6 20 4 13.4 3.5 5.1A1.5 1.5 0 0 1 5 3.5z"/></svg>04 65 71 01 23</a>
-  <a class="b b--sm" href="#devis">Devis gratuit</a>
+  <a class="b b--sm b--ghost hd__tel" href="tel:+33465710123"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 6.8 6.8l1.4-2.2 4.3 1.7V19a1.5 1.5 0 0 1-1.6 1.5C10.6 20 4 13.4 3.5 5.1A1.5 1.5 0 0 1 5 3.5z"/></svg><span>04 65 71 01 23</span></a>
+  <a class="b b--sm" href="#devis" data-magnet>Devis gratuit</a>
 </div></header>
-<main>
-<section class="hero" data-scene-host>
-  <canvas data-scene="cartons" data-accent="#F28C28" data-bg="#1A130C" data-ink="#EDEDE8" aria-hidden="true"></canvas>
+<main id="contenu">
+<section class="hero" data-shape="0" data-side="r">
   <div class="wrap hero__in">
-    <p class="hero__k rise"><i></i>Lyon, Rhône et partout en France</p>
-    <h1 class="rise">Votre déménagement,<br>sans y laisser<br><em>votre week-end.</em></h1>
-    <p class="hero__p rise">Particuliers et entreprises : on emballe, on porte, on livre, on remonte. Vous recevez votre devis détaillé sous 24 h.</p>
-    <div class="hero__cta rise"><a class="b" href="#devis">Demander un devis gratuit<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h14M13 6.5l5.5 5.5-5.5 5.5"/></svg></a><a class="b b--ghost" href="tel:+33465710123"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 6.8 6.8l1.4-2.2 4.3 1.7V19a1.5 1.5 0 0 1-1.6 1.5C10.6 20 4 13.4 3.5 5.1A1.5 1.5 0 0 1 5 3.5z"/></svg>Appeler</a></div>
-    <ul class="facts rise"><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>Devis gratuit sous 24 h</li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.3 7.5 9.5 4.3-1.2 7.5-4.9 7.5-9.5V6z"/><path d="M8.8 12l2.3 2.3 4.2-4.6"/></svg>Assurance incluse</li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 6.5a6.5 6.5 0 1 0 0 11"/><path d="M4.5 10.5h9M4.5 13.5h9"/></svg>Prix ferme, sans surprise</li></ul>
+    <p class="kick reveal"><i></i>Lyon, Rhône et partout en France</p>
+    <h1 class="h1 h1--large" data-split>Votre déménagement,<br>sans y laisser<br><em>votre week-end.</em></h1>
+    <p class="hero__p reveal">Particuliers et entreprises : on emballe, on porte, on livre, on remonte. Vous recevez votre devis détaillé sous 24 h.</p>
+    <div class="cta reveal"><a class="b" href="#devis" data-magnet>Demander un devis gratuit<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h14M13 6.5l5.5 5.5-5.5 5.5"/></svg></a><a class="b b--ghost" href="tel:+33465710123"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 6.8 6.8l1.4-2.2 4.3 1.7V19a1.5 1.5 0 0 1-1.6 1.5C10.6 20 4 13.4 3.5 5.1A1.5 1.5 0 0 1 5 3.5z"/></svg>Appeler</a></div>
+    <ul class="facts reveal"><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>Devis gratuit sous 24 h</li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.3 7.5 9.5 4.3-1.2 7.5-4.9 7.5-9.5V6z"/><path d="M8.8 12l2.3 2.3 4.2-4.6"/></svg>Assurance incluse</li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 6.5a6.5 6.5 0 1 0 0 11"/><path d="M4.5 10.5h9M4.5 13.5h9"/></svg>Prix ferme, sans surprise</li></ul>
   </div>
+  <a class="cue" href="#services" aria-label="Voir la suite"><i></i></a>
 </section>
-<section class="sec" id="services"><div class="wrap">
-  <h2 class="h2">Tout ce qu&#x27;on prend en charge</h2>
-  <p class="lead">Choisissez ce que vous faites vous-même. On s&#x27;occupe du reste.</p>
-  <ul class="svc"><li class="rv"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5h11v9h-11zM13.5 9.5h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg><h3>Déménagement complet</h3><p>Emballage, démontage, transport, remontage. Vous arrivez, tout est en place.</p></li><li class="rv"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 7.5 12 3.5l8.5 4v9L12 20.5l-8.5-4z"/><path d="M3.5 7.5 12 11.5l8.5-4M12 11.5v9M7.7 5.5l8.5 4"/></svg><h3>Formule économique</h3><p>Vous préparez vos cartons, on porte et on transporte. Le bon compromis.</p></li><li class="rv"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4.5a4.5 4.5 0 0 0 4.9 6l-8.6 8.6a2 2 0 0 1-2.9-2.9l8.6-8.6a4.5 4.5 0 0 0-2-3.1z"/></svg><h3>Monte-meubles</h3><p>Pour les étages sans ascenseur ou les meubles qui ne passent pas l&#x27;escalier.</p></li><li class="rv"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 19.5c.5-3.5 3-5.5 6-5.5s5.5 2 6 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c2.6.2 4.4 2 4.8 5.3"/></svg><h3>Déménagement de bureaux</h3><p>Le week-end ou la nuit, pour que votre activité ne s&#x27;arrête pas.</p></li><li class="rv"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="14" r="4.5"/><path d="M11.2 10.8 20 2M16.5 5.5l2.5 2.5M14.5 7.5l2 2"/></svg><h3>Garde-meubles</h3><p>Un espace sécurisé quand les dates de sortie et d&#x27;entrée ne collent pas.</p></li><li class="rv"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 7.5 12 3.5l8.5 4v9L12 20.5l-8.5-4z"/><path d="M3.5 7.5 12 11.5l8.5-4M12 11.5v9M7.7 5.5l8.5 4"/></svg><h3>Cartons et matériel</h3><p>Livrés chez vous, avec le papier bulle et l&#x27;adhésif.</p></li></ul></div></section>
-<section class="sec dark" id="pourquoi"><div class="wrap">
-  <h2 class="h2">Ce qu&#x27;on vous garantit</h2>
-  <p class="lead">Un déménagement, c&#x27;est vos affaires et votre temps. On traite les deux avec soin.</p>
-  <ul class="pledges"><li class="rv"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 19.5c.5-3.5 3-5.5 6-5.5s5.5 2 6 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c2.6.2 4.4 2 4.8 5.3"/></svg><span>Un seul interlocuteur du devis au dernier carton</span></li><li class="rv"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 9.5v10h13v-10M10 19.5v-5h4v5"/></svg><span>Une visite technique gratuite pour les gros volumes</span></li><li class="rv"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.3 7.5 9.5 4.3-1.2 7.5-4.9 7.5-9.5V6z"/><path d="M8.8 12l2.3 2.3 4.2-4.6"/></svg><span>Vos meubles protégés par des housses et couvertures</span></li><li class="rv"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 6.5a6.5 6.5 0 1 0 0 11"/><path d="M4.5 10.5h9M4.5 13.5h9"/></svg><span>Un prix ferme, écrit sur le devis</span></li></ul></div></section>
-<section class="sec"><div class="wrap">
-  <h2 class="h2">Comment ça se passe</h2>
-  <ol class="steps"><li class="rv"><h3>Vous décrivez votre déménagement</h3><p>En 30 secondes, avec le formulaire ou par téléphone.</p></li><li class="rv"><h3>Vous recevez votre devis</h3><p>Détaillé et ferme, sous 24 h.</p></li><li class="rv"><h3>Le jour J, on s&#x27;occupe de tout</h3><p>Vous n&#x27;avez qu&#x27;à indiquer où va chaque carton.</p></li></ol></div></section>
-<section class="sec" style="padding-top:0"><div class="wrap quote">
-  <div><h2 class="h2">Votre devis en 30 secondes</h2>
-  <p class="lead">Quelques informations suffisent. On vous rappelle rapidement.</p>
-  <p><a class="big-tel" style="color:var(--ink)" href="tel:+33465710123">04 65 71 01 23</a></p></div>
-  <form class="form rv" id="devis" data-devis="demo" data-to="contact@altair.example" novalidate>
+<div class="marq" aria-hidden="true"><div class="marq__t"><span>Déménagement complet</span><span>Formule économique</span><span>Monte-meubles</span><span>Déménagement de bureaux</span><span>Garde-meubles</span><span>Cartons et matériel</span><span>Déménagement complet</span><span>Formule économique</span><span>Monte-meubles</span><span>Déménagement de bureaux</span><span>Garde-meubles</span><span>Cartons et matériel</span></div></div>
+<section class="sec" id="services" data-shape="1" data-side="l" data-stage><div class="wrap grid2"><div class="gap" aria-hidden="true"></div><div>
+  <p class="kick">Ce que nous faisons</p>
+  <h2 class="h2" data-split>Tout ce qu&#x27;on prend en charge</h2>
+  <p class="lead reveal">Choisissez ce que vous faites vous-même. On s&#x27;occupe du reste.</p>
+  <ol class="svc"><li class="svc__i reveal"><span class="svc__n">01</span><span class="svc__ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5h11v9h-11zM13.5 9.5h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></span><div><h3>Déménagement complet</h3><p>Emballage, démontage, transport, remontage. Vous arrivez, tout est en place.</p></div></li><li class="svc__i reveal"><span class="svc__n">02</span><span class="svc__ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 7.5 12 3.5l8.5 4v9L12 20.5l-8.5-4z"/><path d="M3.5 7.5 12 11.5l8.5-4M12 11.5v9M7.7 5.5l8.5 4"/></svg></span><div><h3>Formule économique</h3><p>Vous préparez vos cartons, on porte et on transporte. Le bon compromis.</p></div></li><li class="svc__i reveal"><span class="svc__n">03</span><span class="svc__ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4.5a4.5 4.5 0 0 0 4.9 6l-8.6 8.6a2 2 0 0 1-2.9-2.9l8.6-8.6a4.5 4.5 0 0 0-2-3.1z"/></svg></span><div><h3>Monte-meubles</h3><p>Pour les étages sans ascenseur ou les meubles qui ne passent pas l&#x27;escalier.</p></div></li><li class="svc__i reveal"><span class="svc__n">04</span><span class="svc__ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 19.5c.5-3.5 3-5.5 6-5.5s5.5 2 6 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c2.6.2 4.4 2 4.8 5.3"/></svg></span><div><h3>Déménagement de bureaux</h3><p>Le week-end ou la nuit, pour que votre activité ne s&#x27;arrête pas.</p></div></li><li class="svc__i reveal"><span class="svc__n">05</span><span class="svc__ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="14" r="4.5"/><path d="M11.2 10.8 20 2M16.5 5.5l2.5 2.5M14.5 7.5l2 2"/></svg></span><div><h3>Garde-meubles</h3><p>Un espace sécurisé quand les dates de sortie et d&#x27;entrée ne collent pas.</p></div></li><li class="svc__i reveal"><span class="svc__n">06</span><span class="svc__ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 7.5 12 3.5l8.5 4v9L12 20.5l-8.5-4z"/><path d="M3.5 7.5 12 11.5l8.5-4M12 11.5v9M7.7 5.5l8.5 4"/></svg></span><div><h3>Cartons et matériel</h3><p>Livrés chez vous, avec le papier bulle et l&#x27;adhésif.</p></div></li></ol>
+</div></div></section>
+<section class="story" data-seq="2,0,3" data-side="r" style="--n:3" aria-label="Comment ça se passe">
+  <div class="story__pin"><div class="wrap story__in">
+    <p class="kick">Comment ça se passe</p>
+    <div class="story__steps"><article class="step"><span class="step__n">01<small>/03</small></span><h3>Vous décrivez votre déménagement</h3><p>En 30 secondes, avec le formulaire ou par téléphone.</p></article><article class="step"><span class="step__n">02<small>/03</small></span><h3>Vous recevez votre devis</h3><p>Détaillé et ferme, sous 24 h.</p></article><article class="step"><span class="step__n">03<small>/03</small></span><h3>Le jour J, on s&#x27;occupe de tout</h3><p>Vous n&#x27;avez qu&#x27;à indiquer où va chaque carton.</p></article></div>
+    <div class="story__bar" aria-hidden="true"><i></i></div>
+    <a class="story__skip" href="#pourquoi">Passer<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h14M13 6.5l5.5 5.5-5.5 5.5"/></svg></a>
+  </div></div>
+</section>
+<section class="sec" id="pourquoi" data-shape="4" data-side="r" data-dim=".7" data-stage><div class="wrap">
+  <div class="col">
+    <p class="kick">Pourquoi nous</p>
+    <h2 class="h2" data-split>Ce qu&#x27;on vous garantit</h2>
+    <p class="lead reveal">Un déménagement, c&#x27;est vos affaires et votre temps. On traite les deux avec soin.</p>
+  </div>
+  
+  <ul class="pledges"><li class="reveal"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 19.5c.5-3.5 3-5.5 6-5.5s5.5 2 6 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c2.6.2 4.4 2 4.8 5.3"/></svg><span>Un seul interlocuteur du devis au dernier carton</span></li><li class="reveal"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 9.5v10h13v-10M10 19.5v-5h4v5"/></svg><span>Une visite technique gratuite pour les gros volumes</span></li><li class="reveal"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.3 7.5 9.5 4.3-1.2 7.5-4.9 7.5-9.5V6z"/><path d="M8.8 12l2.3 2.3 4.2-4.6"/></svg><span>Vos meubles protégés par des housses et couvertures</span></li><li class="reveal"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 6.5a6.5 6.5 0 1 0 0 11"/><path d="M4.5 10.5h9M4.5 13.5h9"/></svg><span>Un prix ferme, écrit sur le devis</span></li></ul>
+</div></section>
+
+<section class="sec" id="zone" data-shape="6" data-side="r" data-stage><div class="wrap"><div class="col">
+  <p class="kick">Où nous trouver</p>
+  <h2 class="h2" data-split>À Lyon et autour.</h2>
+  <p class="lead reveal">Choisissez ce que vous faites vous-même. On s&#x27;occupe du reste.</p>
+  
+  <p class="addr reveal"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg><span>12 rue des Lumières, 69007 Lyon<br><a href="https://www.google.com/maps/search/?api=1&query=D%C3%A9m%C3%A9nagements+Alta%C3%AFr+12+rue+des+Lumi%C3%A8res%2C+69007+Lyon" target="_blank" rel="noopener">Itinéraire ↗</a></span></p>
+</div></div></section>
+<section class="sec quote-sec" id="devis-zone" data-shape="7" data-side="c" data-dim=".35"><div class="wrap quote">
+  <div class="quote__txt">
+    <p class="kick">Devis gratuit</p>
+    <h2 class="h2" data-split>Votre devis en 30 secondes</h2>
+    <p class="lead reveal">Quelques informations suffisent. On vous rappelle rapidement.</p>
+    <p class="reveal">Plus rapide : <a class="big-tel" href="tel:+33465710123">04 65 71 01 23</a></p>
+  </div>
+  <form class="form reveal" id="devis" data-devis="demo" data-to="contact@altair.example" novalidate>
   <div class="row"><label>Votre nom<input name="nom" data-label="Nom" autocomplete="name" required></label>
   <label>Téléphone<input name="tel" data-label="Téléphone" type="tel" inputmode="tel" autocomplete="tel" required></label></div>
   <div class="row"><label>Ville de départ<input type="text" name="depart" data-label="Ville de départ"></label><label>Ville d&#x27;arrivée<input type="text" name="arrivee" data-label="Ville d&#x27;arrivée"></label></div><div class="row"><label>Date souhaitée<input type="date" name="date" data-label="Date souhaitée"></label><label>Logement<select name="volume" data-label="Logement"><option>Studio</option><option>T2</option><option>T3</option><option>T4 ou plus</option><option>Maison</option><option>Bureaux</option></select></label></div>
@@ -60,15 +85,16 @@
   <small>Réponse rapide. Vos informations servent uniquement à vous recontacter.</small>
 </form>
 </div></section>
-<section class="sec dark" id="contact"><div class="wrap">
-  <h2 class="h2">Nous trouver</h2>
-  <div class="contact">
-    <div><h3>Adresse</h3><p>12 rue des Lumières, 69007 Lyon</p><p style="margin-top:10px"><a href="https://www.google.com/maps/search/?api=1&query=D%C3%A9m%C3%A9nagements+Alta%C3%AFr+12+rue+des+Lumi%C3%A8res%2C+69007+Lyon" target="_blank" rel="noopener">Itinéraire ↗</a></p></div>
-    <div><h3>Contact</h3><p><a class="big-tel" href="tel:+33465710123">04 65 71 01 23</a></p><p style="margin-top:8px"><a href="mailto:contact@altair.example">contact@altair.example</a></p></div>
-    <div><h3>Horaires</h3><ul><li><span>Lundi – vendredi</span><span>8 h – 19 h</span></li><li><span>Samedi</span><span>9 h – 17 h</span></li><li><span>Dimanche</span><span>Fermé</span></li></ul></div>
-  </div></div></section>
+<section class="contact" id="contact"><div class="wrap contact__in">
+  <h2 class="h2 h2--deep" data-split>On en parle ?</h2>
+  <div class="contact__grid">
+    <div><h3>Adresse</h3><p>12 rue des Lumières, 69007 Lyon</p><p><a href="https://www.google.com/maps/search/?api=1&query=D%C3%A9m%C3%A9nagements+Alta%C3%AFr+12+rue+des+Lumi%C3%A8res%2C+69007+Lyon" target="_blank" rel="noopener">Itinéraire ↗</a></p></div>
+    <div><h3>Contact</h3><p><a class="big-tel" href="tel:+33465710123">04 65 71 01 23</a></p><p><a href="mailto:contact@altair.example">contact@altair.example</a></p></div>
+    <div><h3>Horaires</h3><ul class="hours"><li><span>Lundi – vendredi</span><span>8 h – 19 h</span></li><li><span>Samedi</span><span>9 h – 17 h</span></li><li><span>Dimanche</span><span>Fermé</span></li></ul></div>
+  </div>
+</div></section>
 </main>
-<footer class="ft"><div class="wrap">
+<footer class="ft"><div class="wrap ft__in">
   <p>© Déménagements Altaïr · 12 rue des Lumières, 69007 Lyon</p>
   <p>Site exemple, entreprise fictive. Réalisé par Ilian Web Express.</p>
 </div></footer>
