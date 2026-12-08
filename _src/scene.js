@@ -20,7 +20,7 @@ function lights(scene, accent, k = 1) {
 // Place un groupe selon le format : à droite sur ordinateur, en haut sur téléphone.
 function frame(group, ctx, desk, mob) {
   const wide = ctx.aspect > 1.05;
-  const p = wide ? desk : mob;
+  const p = ctx.pos || (wide ? desk : mob);
   group.position.set(p[0], p[1], p[2] || 0);
   group.scale.setScalar(p[3] || 1);
 }
@@ -251,7 +251,8 @@ function mount(canvas) {
   const scene = new Scene(); scene.fog = new Fog(bg, 10, 34);
   const camera = new PerspectiveCamera(42, 1, 0.1, 120);
   const small = innerWidth < 700;
-  const ctx = { scene, camera, accent, bg, ink, small, renderer, aspect: 1 };
+  const pos = canvas.dataset.pos ? canvas.dataset.pos.split(',').map(Number) : null;
+  const ctx = { scene, camera, accent, bg, ink, small, renderer, aspect: 1, pos };
   const update = (MOTIFS[canvas.dataset.scene] || MOTIFS.flux)(ctx);
   const ptr = { x: 0, y: 0 }, cur = { x: 0, y: 0 };
   let scroll = 0, visible = true, running = false, last = 0, t = 1.5;
