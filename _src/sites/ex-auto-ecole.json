@@ -1,0 +1,23 @@
+{
+ "slug": "auto-ecole", "mode": "exemple", "nom": "Auto-école Virage", "nom_court": "Auto-école Virage", "baseline": "Marseille 6e",
+ "ville": "Marseille", "titre_page": "Permis B à Marseille", "accent": "#4C8DFF", "motif": "route", "devis": "auto-ecole", "initiales": "V",
+ "hero_etiquette": "Marseille 6e · Permis B et conduite accompagnée",
+ "titre": ["Le permis,", "à votre rythme.", "Et du premier coup."],
+ "accroche": "Code en ligne, leçons en boîte manuelle ou automatique, créneaux le soir et le samedi. Inscription en 5 minutes.",
+ "faits": [{"t": "Inscription en 5 minutes", "icone": "horloge"}, {"t": "Paiement en plusieurs fois", "icone": "euro"}, {"t": "Éligible CPF", "icone": "permis"}],
+ "services_titre": "Nos formations", "services_intro": "Une formule pour chaque situation, et un moniteur qui vous suit du début à la fin.",
+ "services": [
+  {"t": "Permis B", "d": "Code et conduite, avec un plan de leçons adapté à votre niveau de départ.", "icone": "volant"},
+  {"t": "Conduite accompagnée", "d": "Dès 15 ans, pour arriver à l'examen avec de l'expérience.", "icone": "personnes"},
+  {"t": "Boîte automatique", "d": "Moins d'heures en moyenne, idéal en ville.", "icone": "voiture"},
+  {"t": "Code de la route", "d": "En ligne, à votre rythme, avec des séances en salle pour les questions.", "icone": "permis"},
+  {"t": "Remise à niveau", "d": "Vous avez le permis mais plus confiance ? Quelques heures suffisent.", "icone": "graphique"},
+  {"t": "Stage accéléré", "d": "Pour ceux qui ont une date à tenir : un emploi, un déménagement, un départ.", "icone": "calendrier"}
+ ],
+ "engagements_titre": "Pourquoi Virage", "engagements_intro": "Le permis coûte cher et compte beaucoup. On vous le fait passer sans mauvaise surprise.",
+ "engagements": [{"t": "Le même moniteur du début à la fin", "icone": "personnes"}, {"t": "Vos leçons réservables en ligne", "icone": "calendrier"}, {"t": "Un bilan clair toutes les 5 leçons", "icone": "graphique"}, {"t": "Le prix total annoncé dès l'inscription", "icone": "euro"}],
+ "etapes": [{"t": "Vous vous inscrivez", "d": "En ligne ou à l'agence, en 5 minutes."}, {"t": "Évaluation de départ", "d": "Une heure pour savoir combien de leçons il vous faut."}, {"t": "Vous conduisez", "d": "Avec votre moniteur, jusqu'au jour de l'examen."}],
+ "devis_titre": "Votre inscription commence ici", "devis_bouton": "Être rappelé pour m'inscrire", "cta": "Je m'inscris", "cta_court": "S'inscrire",
+ "devis_intro": "Dites-nous ce qui vous intéresse, on vous rappelle pour fixer votre évaluation de départ.",
+ "contact": {"tel": "04 65 71 01 45", "email": "bonjour@virage.example", "adresse": "48 boulevard de l'Exemple, 13006 Marseille", "horaires": [["Lundi – vendredi", "9 h – 19 h 30"], ["Samedi", "9 h – 13 h"], ["Dimanche", "Fermé"]]}
+}

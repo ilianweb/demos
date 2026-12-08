@@ -1,5 +1,5 @@
 .git
 .github
-README.md
 .assetsignore
-_outils
+_src
+.gitignore

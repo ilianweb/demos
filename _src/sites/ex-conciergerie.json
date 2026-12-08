@@ -1,0 +1,23 @@
+{
+ "slug": "conciergerie", "mode": "exemple", "nom": "Conciergerie Loquet", "nom_court": "Loquet", "baseline": "Conciergerie · Bordeaux",
+ "ville": "Bordeaux", "titre_page": "Conciergerie Airbnb à Bordeaux", "accent": "#E9B872", "fond": "#14110D", "motif": "maisons", "devis": "conciergerie",
+ "hero_etiquette": "Bordeaux et Arcachon · Location courte durée",
+ "titre": ["Votre logement", "loué et entretenu.", "Sans vous."],
+ "accroche": "Annonces, voyageurs, ménage, linge, prix : on gère tout. Vous suivez vos revenus depuis votre téléphone.",
+ "faits": [{"t": "Estimation de revenus offerte", "icone": "graphique"}, {"t": "Sans engagement de durée", "icone": "check"}, {"t": "Rapport mensuel", "icone": "calendrier"}],
+ "services_titre": "Ce qu'on fait à votre place", "services_intro": "Vous restez propriétaire de tout. Nous, on fait le travail.",
+ "services": [
+  {"t": "Annonces Airbnb et Booking", "d": "Photos, textes et prix ajustés selon la saison et les événements.", "icone": "maison"},
+  {"t": "Accueil des voyageurs", "d": "Remise des clés ou boîte à code, et réponse aux messages jour et nuit.", "icone": "cle"},
+  {"t": "Ménage et linge", "d": "Draps et serviettes de qualité hôtelière, changés à chaque séjour.", "icone": "lit"},
+  {"t": "Petites réparations", "d": "Une ampoule, une fuite, une serrure : on intervient sans vous déranger.", "icone": "outil"},
+  {"t": "Prix dynamiques", "d": "Vos tarifs suivent la demande pour remplir le calendrier au meilleur prix.", "icone": "euro"},
+  {"t": "Suivi des revenus", "d": "Un rapport clair chaque mois : nuits louées, revenus, avis reçus.", "icone": "graphique"}
+ ],
+ "engagements_titre": "Pourquoi nous confier votre logement", "engagements_intro": "Votre bien, c'est votre patrimoine. On le traite comme tel.",
+ "engagements": [{"t": "Un état des lieux photo à chaque départ", "icone": "brillant"}, {"t": "Des voyageurs vérifiés avant chaque séjour", "icone": "bouclier"}, {"t": "Votre logement bloqué pour vous quand vous le voulez", "icone": "calendrier"}, {"t": "Une commission claire, sans frais cachés", "icone": "euro"}],
+ "etapes": [{"t": "Estimation gratuite", "d": "On évalue ce que votre logement peut rapporter."}, {"t": "Mise en ligne", "d": "Photos, annonce et prix, prêts en une semaine."}, {"t": "Vous encaissez", "d": "On gère, vous suivez vos revenus chaque mois."}],
+ "devis_titre": "Combien peut rapporter votre logement ?", "devis_bouton": "Recevoir mon estimation", "cta": "Estimer mes revenus", "cta_court": "Estimation",
+ "devis_intro": "Trois informations, et on vous rappelle avec une estimation chiffrée.",
+ "contact": {"tel": "05 36 49 01 67", "email": "bonjour@loquet.example", "adresse": "7 cours de l'Exemple, 33000 Bordeaux", "horaires": [["Bureau", "Lun – sam, 9 h – 19 h"], ["Voyageurs", "7 j / 7"]]}
+}
