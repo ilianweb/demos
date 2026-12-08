@@ -107,8 +107,9 @@ html.js .reveal.in{opacity:1;transform:none}
 @media (max-width:959px){
   .hero::before,.sec::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(to bottom,transparent 0%,color-mix(in srgb,var(--bg) 80%,transparent) 18%,color-mix(in srgb,var(--bg) 84%,transparent) 100%)}
   .hero::before{background:linear-gradient(to bottom,transparent 34%,color-mix(in srgb,var(--bg) 84%,transparent) 64%)}
-  .sec[data-stage]{padding-top:calc(46svh + 20px)}
-  .sec[data-stage]::before{background:linear-gradient(to bottom,transparent 0,transparent 40svh,color-mix(in srgb,var(--bg) 84%,transparent) calc(40svh + 150px),color-mix(in srgb,var(--bg) 86%,transparent) 100%)}
+  .sec{padding-block:76px}
+  .sec[data-stage]{padding-top:calc(20svh + 30px)}
+  .sec[data-stage]::before{background:linear-gradient(to bottom,transparent 0,transparent 16svh,color-mix(in srgb,var(--bg) 80%,transparent) calc(16svh + 120px),color-mix(in srgb,var(--bg) 86%,transparent) 100%)}
   .hero>*,.sec>*{position:relative}
 }
 /* Services */
@@ -135,8 +136,8 @@ html.js .reveal.in{opacity:1;transform:none}
 .steps h3{margin:0 0 10px;font-stretch:118%;font-weight:800;font-size:clamp(1.7rem,3.6vw,3rem);line-height:1;letter-spacing:-.035em;max-width:16ch}
 .steps p{margin:0;font-size:clamp(1.02rem,1.4vw,1.2rem);color:var(--mute);max-width:40ch}
 @media (max-width:959px){
-  .steps__i{position:relative;min-height:72svh;align-content:end;padding-top:44svh;padding-bottom:28px}
-  .steps__i::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(to bottom,transparent 38svh,color-mix(in srgb,var(--bg) 84%,transparent) calc(38svh + 120px))}
+  .steps__i{position:relative;min-height:52svh;align-content:end;padding-top:26svh;padding-bottom:28px}
+  .steps__i::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(to bottom,transparent 20svh,color-mix(in srgb,var(--bg) 82%,transparent) calc(20svh + 110px))}
   .steps__i>*{position:relative}
   .steps::before{display:none}
 }

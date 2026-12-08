@@ -113,7 +113,7 @@ export function mount(canvas) {
   let tx = 0, cx = 0, tDim = 1, cDim = 1;
   const read = () => {
     target.fill(0); let sx = 0, sd = 0, tot = 0;
-    const vh = innerHeight, mid = vh * 0.5;
+    const vh = innerHeight, mid = vh * (small ? 0.62 : 0.5);
     for (const s of secs) {
       const r = s.getBoundingClientRect();
       if (r.bottom < -vh * 0.3 || r.top > vh * 1.3) continue;
