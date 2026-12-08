@@ -3,228 +3,107 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ilian Web Express · Des sites qui ramènent des clients</title>
+<title>Ilian Web Express · Votre site doit vous ramener des clients</title>
 <meta name="description" content="Je reprends votre site, je le rends rapide et convaincant sur téléphone, et je réponds à vos avis Google. Avant/après gratuit en 24 h, vous payez seulement une fois en ligne.">
 <meta name="theme-color" content="#0C100D">
-<meta property="og:title" content="Ilian Web Express · Des sites qui ramènent des clients">
+<meta property="og:title" content="Votre site doit vous ramener des clients">
 <meta property="og:description" content="Avant/après gratuit en 24 h. En ligne en 48 h. Payé seulement une fois en ligne.">
 <meta property="og:image" content="/assets/og.jpg">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/_fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/_lib/vitrine.css">
 <script>document.documentElement.classList.add('js')</script>
-<script type="module" src="/_lib/scene.js"></script>
 <script type="module" src="/_lib/vitrine.js"></script>
 </head>
 <body>
-
 <a class="skip" href="#contenu">Aller au contenu</a>
+<canvas class="gl" data-story aria-hidden="true"></canvas>
 
 <header class="top" data-top>
   <div class="wrap top__in">
     <a class="brand" href="#" aria-label="Ilian Web Express, accueil">
-      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="11" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="27" cy="16" r="3.4" fill="var(--lime)"/></svg>
+      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="14.5" cy="16" r="9.5" fill="none" stroke="currentColor" stroke-width="2.6"/><circle cx="24" cy="16" r="3.3" fill="var(--lime)"/></svg>
       <span>Ilian<b> Web Express</b></span>
     </a>
     <nav class="nav" aria-label="Sections">
-      <a href="#offres">Offres</a>
-      <a href="#calcul">Le calcul</a>
-      <a href="#avant-apres">Avant / après</a>
+      <a href="#ce-qui-change">Ce qui change</a>
+      <a href="#exemples">Exemples</a>
+      <a href="#tarifs">Tarifs</a>
       <a href="#avis">Avis Google</a>
-      <a href="#faq">Questions</a>
+      <a href="#questions">Questions</a>
     </nav>
-    <a class="btn btn--sm" href="#demande">Mon avant/après<svg aria-hidden="true" viewBox="0 0 16 16"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+    <a class="btn btn--sm" href="#demande" data-magnet>Mon avant/après<svg aria-hidden="true" viewBox="0 0 16 16"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
   </div>
 </header>
 
 <main id="contenu">
 
-<section class="hero" data-scene-host>
-  <canvas class="hero__gl" data-scene="flux" data-accent="#C8F53A" data-bg="#0C100D" data-ink="#E8EBE1" aria-hidden="true"></canvas>
+<section class="hero" data-shape="0" data-side="r">
   <div class="wrap hero__in">
-    <h1 class="hero__title">
-      <span class="ln"><span>Votre site doit</span></span>
-      <span class="ln"><span>vous ramener</span></span>
-      <span class="ln"><span>des clients.</span></span>
-      <span class="ln ln--soft"><span>Pas juste exister.</span></span>
-    </h1>
-    <p class="hero__lede">Je reprends votre site, je le rends rapide et convaincant sur téléphone, et je réponds à vos avis Google. Vous voyez le résultat <strong>avant</strong> de payer quoi que ce soit.</p>
-    <form class="ask" id="demande" data-ask>
+    <p class="kicker" data-split>Pour les entreprises qui ont déjà des clients, et un site qui ne les aide pas.</p>
+    <h1 class="hero__title" data-split>Votre site doit vous ramener des clients. <em>Pas juste exister.</em></h1>
+    <p class="hero__lede reveal">Je reprends votre site, je le rends rapide et convaincant sur téléphone, et je réponds à vos avis Google. Vous voyez le résultat <strong>avant</strong> de payer quoi que ce soit.</p>
+    <form class="ask reveal" id="demande" data-ask>
       <label class="ask__label" for="ask-hero">Votre site actuel, ou le nom de votre entreprise</label>
       <div class="ask__row">
         <input class="ask__input" id="ask-hero" name="q" type="text" inputmode="url" autocomplete="url" placeholder="ex. www.monentreprise.fr" required>
-        <button class="btn" type="submit">Recevoir mon avant/après<svg aria-hidden="true" viewBox="0 0 16 16"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+        <button class="btn" type="submit" data-magnet>Recevoir mon avant/après<svg aria-hidden="true" viewBox="0 0 16 16"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
       </div>
-      <p class="ask__note">Gratuit, sans engagement. Réponse sur WhatsApp sous 24 h. <a href="mailto:iliansinseau@gmail.com?subject=Mon%20avant%2Fapr%C3%A8s%20gratuit">Plutôt par mail</a></p>
+      <p class="ask__note">Gratuit et sans engagement. Réponse sous 24 h sur WhatsApp. <a href="mailto:iliansinseau@gmail.com?subject=Mon%20avant%2Fapr%C3%A8s%20gratuit">Plutôt par mail</a></p>
     </form>
-    <ul class="hero__facts" aria-label="Les garanties">
-      <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2"/></svg>Avant/après gratuit en 24 h</li>
-      <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2"/></svg>En ligne en 48 h</li>
-      <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2"/></svg>Payé seulement une fois en ligne</li>
+    <ul class="hero__facts reveal" aria-label="Les garanties">
+      <li><b>24 h</b> pour voir votre avant/après</li>
+      <li><b>48 h</b> pour la mise en ligne</li>
+      <li><b>0 €</b> tant que le site n'est pas en ligne</li>
     </ul>
   </div>
+  <p class="scrollhint" aria-hidden="true">Faites défiler</p>
 </section>
 
-<section class="paths" id="offres" aria-labelledby="paths-t">
-  <div class="wrap">
-    <h2 class="h2" id="paths-t">Par où on commence ?</h2>
-    <p class="sub">Choisissez ce qui vous ressemble aujourd'hui. Le reste peut attendre.</p>
-    <div class="paths__grid">
-      <div class="paths__list" role="tablist" aria-label="Votre situation">
-        <button class="path" role="tab" id="tab-refonte" aria-controls="pan-refonte" aria-selected="true">
-          <span class="path__t">Mon site ne me ressemble plus</span>
-          <span class="path__d">Il existe, mais il ne donne pas envie d'appeler.</span>
-        </button>
-        <button class="path" role="tab" id="tab-lancement" aria-controls="pan-lancement" aria-selected="false" tabindex="-1">
-          <span class="path__t">Je lance mon activité</span>
-          <span class="path__d">Je veux être trouvé dès le premier jour.</span>
-        </button>
-        <button class="path" role="tab" id="tab-avis" aria-controls="pan-avis" aria-selected="false" tabindex="-1">
-          <span class="path__t">J'ai des avis sans réponse</span>
-          <span class="path__d">Mes clients parlent, je n'ai pas le temps de répondre.</span>
-        </button>
-      </div>
+<div class="marquee" aria-label="Secteurs accompagnés">
+  <div class="marquee__track" aria-hidden="true">
+    <span>Déménageurs</span><span>Auto-écoles</span><span>Conciergeries</span><span>Artisans</span><span>Agences immobilières</span><span>Coachs</span><span>Instituts</span><span>Restaurants</span><span>Indépendants</span>
+    <span>Déménageurs</span><span>Auto-écoles</span><span>Conciergeries</span><span>Artisans</span><span>Agences immobilières</span><span>Coachs</span><span>Instituts</span><span>Restaurants</span><span>Indépendants</span>
+  </div>
+  <p class="sr">Déménageurs, auto-écoles, conciergeries, artisans, agences immobilières, coachs, instituts, restaurants, indépendants.</p>
+</div>
 
-      <div class="panel" role="tabpanel" id="pan-refonte" aria-labelledby="tab-refonte">
-        <p class="panel__name">Refonte</p>
-        <p class="panel__price"><span>à partir de</span> 490 €</p>
-        <p class="panel__pitch">On garde ce qui marche chez vous : votre nom, vos textes, vos couleurs. On refait tout ce qui fait fuir : la lenteur, le menu illisible sur téléphone, le numéro introuvable.</p>
-        <ul class="ticks">
-          <li>Votre site actuel amélioré, pas remplacé par un modèle</li>
-          <li>Appel, WhatsApp et devis à portée de pouce, sur chaque page</li>
-          <li>Vos avis Google visibles dès l'ouverture</li>
-          <li>Pensé d'abord pour le téléphone, rapide à charger</li>
-          <li>Retouches incluses pendant un mois</li>
-        </ul>
-        <a class="btn" href="#demande">Voir mon site amélioré<svg aria-hidden="true" viewBox="0 0 16 16"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
-      </div>
-
-      <div class="panel" role="tabpanel" id="pan-lancement" aria-labelledby="tab-lancement" hidden>
-        <p class="panel__name">Lancement</p>
-        <p class="panel__price">290 €</p>
-        <p class="panel__pitch">Tout ce qu'il faut pour qu'un client vous trouve, vous fasse confiance et vous contacte, même si vous avez ouvert la semaine dernière.</p>
-        <ul class="ticks">
-          <li>Un site à votre nom, en ligne en 48 h</li>
-          <li>Votre fiche Google créée ou complétée</li>
-          <li>Un QR code pour récolter vos premiers avis</li>
-          <li>Nom de domaine à votre nom (environ 10 € par an)</li>
-          <li>Retouches incluses pendant un mois</li>
-        </ul>
-        <a class="btn" href="#demande">Voir mon futur site<svg aria-hidden="true" viewBox="0 0 16 16"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
-      </div>
-
-      <div class="panel" role="tabpanel" id="pan-avis" aria-labelledby="tab-avis" hidden>
-        <p class="panel__name">Avis Google</p>
-        <p class="panel__price">49 € <span>par mois, sans engagement</span></p>
-        <p class="panel__pitch">Chaque avis reçoit une réponse sous 24 h, personnalisée, dans votre ton. Les clients qui hésitent voient une entreprise qui écoute.</p>
-        <ul class="ticks">
-          <li>Réponse à chaque nouvel avis sous 24 h</li>
-          <li>Les avis négatifs : je vous montre la réponse avant de la publier</li>
-          <li>Un récapitulatif chaque mois</li>
-          <li>Arrêt quand vous voulez, en un message</li>
-        </ul>
-        <a class="btn" href="#avis">Voir comment je réponds<svg aria-hidden="true" viewBox="0 0 16 16"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
-      </div>
+<section class="story" data-shape="1" data-side="c" data-dim="0.75" aria-labelledby="story-t">
+  <div class="story__pin">
+    <div class="wrap">
+      <h2 class="story__label" id="story-t">Ce que vit votre futur client</h2>
+      <ol class="story__steps" data-story-steps>
+        <li class="is-on">Il cherche « déménageur Toulouse » sur son téléphone.</li>
+        <li>Il tombe sur vous. Bons avis. Il ouvre votre site.</li>
+        <li>La page est lente, le texte minuscule, le numéro introuvable.</li>
+        <li>Il revient en arrière et appelle le suivant.</li>
+        <li><em>Et vous ne saurez jamais qu'il est venu.</em></li>
+      </ol>
+      <div class="story__bar" aria-hidden="true"><span></span></div>
     </div>
   </div>
 </section>
 
-<section class="calc" id="calcul" aria-labelledby="calc-t">
-  <div class="wrap calc__in">
-    <div class="calc__intro">
-      <h2 class="h2" id="calc-t">Combien vous coûte votre site actuel&nbsp;?</h2>
-      <p>Mettez vos propres chiffres. Le calcul montre ce que rapporte une petite hausse du nombre de visiteurs qui vous contactent.</p>
-      <p class="calc__warn">C'est une simulation avec vos chiffres, pas une promesse. Elle sert à voir l'ordre de grandeur.</p>
+<section class="sec" id="ce-qui-change" data-shape="2" data-side="r" aria-labelledby="chg-t">
+  <div class="wrap split">
+    <div>
+      <p class="kicker reveal">Ce que je change</p>
+      <h2 class="h2" id="chg-t" data-split>Le même site. Mais qui fait appeler.</h2>
+      <p class="sub reveal">Je pars de votre site : votre nom, vos textes, vos services. Je corrige ce qui fait fuir et j'ajoute ce qui fait agir.</p>
+      <ol class="wins">
+        <li class="reveal"><b>Le numéro à portée de pouce.</b> En haut de l'écran et dans une barre fixe en bas : un appui, ça sonne chez vous.</li>
+        <li class="reveal"><b>Un devis en 30 secondes.</b> Trois ou quatre champs, pas douze. La demande arrive dans votre boîte mail.</li>
+        <li class="reveal"><b>La confiance avant le premier scroll.</b> Vos avis Google, vos années d'expérience, vos garanties, visibles tout de suite.</li>
+        <li class="reveal"><b>Rapide, même en 4G.</b> Des pages légères, pensées pour le téléphone avant l'ordinateur.</li>
+        <li class="reveal"><b>Un effet waouh qui vous ressemble.</b> Animations et 3D aux couleurs de votre métier, ou une version sobre si vous préférez.</li>
+      </ol>
     </div>
-    <form class="calc__form" data-calc aria-label="Simulation">
-      <div class="field">
-        <label for="c-visits">Personnes qui voient votre site chaque mois</label>
-        <output for="c-visits" data-out="visits">400</output>
-        <input type="range" id="c-visits" name="visits" min="50" max="3000" step="50" value="400">
-      </div>
-      <div class="field">
-        <label for="c-now">Sur 100 visiteurs, combien vous contactent aujourd'hui</label>
-        <output for="c-now" data-out="now">1</output>
-        <input type="range" id="c-now" name="now" min="0.5" max="6" step="0.5" value="1">
-      </div>
-      <div class="field">
-        <label for="c-new">Et avec un site plus clair, un numéro et un devis visibles</label>
-        <output for="c-new" data-out="new">2</output>
-        <input type="range" id="c-new" name="new" min="0.5" max="8" step="0.5" value="2">
-      </div>
-      <div class="field">
-        <label for="c-close">Sur 10 demandes, combien deviennent clients</label>
-        <output for="c-close" data-out="close">3</output>
-        <input type="range" id="c-close" name="close" min="1" max="10" step="1" value="3">
-      </div>
-      <div class="field">
-        <label for="c-value">Ce que vous rapporte un client, en moyenne</label>
-        <output for="c-value" data-out="value">500 €</output>
-        <input type="range" id="c-value" name="value" min="50" max="5000" step="50" value="500">
-      </div>
-      <div class="result" aria-live="polite">
-        <p class="result__big"><span data-res="leads">+4</span> demandes par mois</p>
-        <p class="result__line">soit environ <strong data-res="money">+600 €</strong> par mois</p>
-        <p class="result__line" data-res="payback">Une refonte à 490 € serait remboursée en un mois environ.</p>
-      </div>
-    </form>
   </div>
 </section>
 
-<section class="journey" aria-labelledby="journey-t">
-  <div class="wrap">
-    <h2 class="h2" id="journey-t">Ce qui se passe avant qu'un client vous appelle</h2>
-    <p class="sub">Cinq étapes. Votre site et vos avis jouent à chacune d'elles.</p>
-    <ol class="steps">
-      <li class="step reveal">
-        <p class="step__n">73&nbsp;%</p>
-        <p class="step__t">Il vous cherche sur son téléphone.</p>
-        <p class="step__d">Des recherches d'entreprises locales commencent sur mobile. Un site pensé pour l'ordinateur le perd dès la première seconde.</p>
-        <p class="step__s">BrightLocal, Consumer Search Behavior 2026 (États-Unis)</p>
-      </li>
-      <li class="step reveal">
-        <p class="step__n">93&nbsp;%</p>
-        <p class="step__t">Il lit vos avis.</p>
-        <p class="step__d">Des Français consultent les avis avant d'acheter, de réserver ou de choisir un prestataire.</p>
-        <p class="step__s">Ifop pour Guest Suite, janvier 2026</p>
-      </li>
-      <li class="step reveal">
-        <p class="step__n">54&nbsp;%</p>
-        <p class="step__t">Il ouvre votre site.</p>
-        <p class="step__d">Après un bon avis, la visite du site est l'étape suivante la plus fréquente. C'est là qu'il décide d'appeler ou non.</p>
-        <p class="step__s">BrightLocal, Local Consumer Review Survey 2026 (États-Unis)</p>
-      </li>
-      <li class="step reveal">
-        <p class="step__n">53&nbsp;%</p>
-        <p class="step__t">Il attend… ou pas.</p>
-        <p class="step__d">Des visiteurs sur mobile quittent une page qui met plus de 3 secondes à s'afficher.</p>
-        <p class="step__s">Google, étude sur la vitesse mobile, 2016</p>
-      </li>
-      <li class="step reveal">
-        <p class="step__n">58&nbsp;%</p>
-        <p class="step__t">Il choisit celui qui répond.</p>
-        <p class="step__d">Des Français privilégient une entreprise qui échange avec ses clients en ligne. Et 83&nbsp;% ont déjà renoncé à un achat ou un contact à cause d'avis négatifs.</p>
-        <p class="step__s">Ifop pour Guest Suite, janvier 2026</p>
-      </li>
-    </ol>
-  </div>
-</section>
-
-<section class="ba" id="avant-apres" aria-labelledby="ba-t">
-  <div class="wrap ba__in">
-    <div class="ba__copy">
-      <h2 class="h2" id="ba-t">Même entreprise. Pas le même effet.</h2>
-      <p class="sub">Je ne jette pas votre site : je pars de lui. Glissez la barre pour comparer.</p>
-      <ul class="changes">
-        <li><b>Le numéro en haut, partout.</b> Un appui suffit pour appeler.</li>
-        <li><b>Un devis en trois champs.</b> Pas un formulaire de douze lignes.</li>
-        <li><b>Vos avis dès l'ouverture.</b> La confiance avant le premier scroll.</li>
-        <li><b>Le même nom, les mêmes services.</b> En plus clair et plus vivant.</li>
-        <li><b>Léger et rapide.</b> Pensé pour un téléphone en 4G, pas pour un écran de bureau.</li>
-      </ul>
-      <p class="ba__label">Exemple réalisé sur une entreprise fictive, Déménagements Altaïr.</p>
-    </div>
-    <figure class="compare" data-compare style="--pos:50%">
+<section class="sec" id="avant-apres" data-shape="2" data-side="l" aria-labelledby="ba-t">
+  <div class="wrap split split--rev">
+    <figure class="compare reveal" data-compare style="--pos:50%">
       <img class="compare__img" src="/assets/apres.webp" width="780" height="1688" alt="Après : le site refait, avec un fond 3D de cartons, le numéro et le bouton devis en haut." loading="lazy" decoding="async">
       <img class="compare__img compare__img--before" src="/assets/avant.webp" width="780" height="1688" alt="Avant : l'ancien site, texte serré, numéro en bas de page." loading="lazy" decoding="async">
       <span class="compare__tag compare__tag--l" aria-hidden="true">Avant</span>
@@ -232,32 +111,119 @@
       <span class="compare__handle" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6l-5 6 5 6M15 6l5 6-5 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
       <input class="compare__range" type="range" min="0" max="100" value="50" aria-label="Comparer l'avant et l'après">
     </figure>
-  </div>
-  <div class="wrap">
-    <h3 class="h3">Trois exemples, à ouvrir sur votre téléphone</h3>
-    <ul class="examples">
-      <li><a class="ex" href="/exemples/demenagement/"><img src="/assets/ex-demenagement.webp" width="780" height="1000" alt="" loading="lazy" decoding="async"><span class="ex__t">Déménageur</span><span class="ex__d">Cartons en 3D, devis en 30 secondes</span></a></li>
-      <li><a class="ex" href="/exemples/auto-ecole/"><img src="/assets/ex-auto-ecole.webp" width="780" height="1000" alt="" loading="lazy" decoding="async"><span class="ex__t">Auto-école</span><span class="ex__d">La route défile, l'inscription aussi</span></a></li>
-      <li><a class="ex" href="/exemples/conciergerie/"><img src="/assets/ex-conciergerie.webp" width="780" height="1000" alt="" loading="lazy" decoding="async"><span class="ex__t">Conciergerie</span><span class="ex__d">Pour les propriétaires qui veulent déléguer</span></a></li>
-    </ul>
-    <p class="ba__label">Entreprises fictives, créées pour la démonstration.</p>
+    <div>
+      <p class="kicker reveal">Avant / après</p>
+      <h2 class="h2" id="ba-t" data-split>Même entreprise. Pas le même effet.</h2>
+      <p class="sub reveal">Glissez la barre. À gauche, un site comme on en voit des milliers : texte serré, numéro en bas de page, aucun bouton de devis. À droite, la même entreprise, refaite en 48 h.</p>
+      <p class="note reveal">Exemple sur une entreprise fictive, Déménagements Altaïr.</p>
+    </div>
   </div>
 </section>
 
-<section class="reviews" id="avis" aria-labelledby="rev-t">
-  <div class="wrap reviews__in">
-    <div class="reviews__copy">
-      <h2 class="h2" id="rev-t">Chaque avis mérite une réponse. Je m'en charge.</h2>
-      <p class="sub">Un merci personnalisé sur un 5 étoiles. Une réponse calme et utile sur un 1 étoile. Choisissez un avis pour voir.</p>
-      <ol class="how">
-        <li>Vous m'ajoutez comme gestionnaire de votre fiche Google. Vous pouvez me retirer en un clic.</li>
-        <li>Chaque nouvel avis reçoit une réponse sous 24 h, dans votre ton.</li>
-        <li>Pour un avis négatif, je vous envoie la réponse avant de la publier.</li>
-      </ol>
-      <p class="reviews__price"><b>49 € par mois</b>, sans engagement.</p>
-      <a class="btn" href="https://wa.me/33665470993?text=Bonjour%20Ilian%2C%20voici%20le%20lien%20de%20ma%20fiche%20Google%20pour%20les%203%20r%C3%A9ponses%20offertes%20%3A%20" rel="noopener">3 réponses offertes à mes derniers avis<svg aria-hidden="true" viewBox="0 0 16 16"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+<section class="sec calc" id="calcul" data-shape="3" data-side="c" data-dim="0.6" aria-labelledby="calc-t">
+  <div class="wrap split split--rev">
+    <form class="calc__form panel reveal" data-calc aria-label="Simulation">
+      <div class="field"><label for="c-visits">Personnes qui voient votre site chaque mois</label><output for="c-visits" data-out="visits">400</output><input type="range" id="c-visits" name="visits" min="50" max="3000" step="50" value="400"></div>
+      <div class="field"><label for="c-now">Sur 100 visiteurs, combien vous contactent aujourd'hui</label><output for="c-now" data-out="now">1</output><input type="range" id="c-now" name="now" min="0.5" max="6" step="0.5" value="1"></div>
+      <div class="field"><label for="c-new">Et avec un numéro et un devis bien visibles</label><output for="c-new" data-out="new">2</output><input type="range" id="c-new" name="new" min="0.5" max="8" step="0.5" value="2"></div>
+      <div class="field"><label for="c-close">Sur 10 demandes, combien deviennent clients</label><output for="c-close" data-out="close">3</output><input type="range" id="c-close" name="close" min="1" max="10" step="1" value="3"></div>
+      <div class="field"><label for="c-value">Ce que vous rapporte un client, en moyenne</label><output for="c-value" data-out="value">500 €</output><input type="range" id="c-value" name="value" min="50" max="5000" step="50" value="500"></div>
+      <div class="result" aria-live="polite">
+        <p class="result__big"><span data-res="leads">+4</span> demandes par mois</p>
+        <p class="result__line">soit environ <strong data-res="money">+600 €</strong> par mois</p>
+        <p class="result__line" data-res="payback">Une refonte à 490 € serait remboursée en un mois environ.</p>
+      </div>
+    </form>
+    <div>
+      <p class="kicker reveal">Le calcul</p>
+      <h2 class="h2" id="calc-t" data-split>Combien vous coûte votre site actuel ?</h2>
+      <p class="sub reveal">Mettez vos propres chiffres. Une petite hausse du nombre de visiteurs qui vous contactent suffit souvent à rembourser le site en quelques semaines.</p>
+      <p class="note reveal">Simulation avec vos chiffres, pas une promesse.</p>
     </div>
-    <div class="demo" data-reviews>
+  </div>
+</section>
+
+<section class="sec" data-shape="5" data-side="r" data-dim="0.55" aria-labelledby="journey-t">
+  <div class="wrap">
+    <p class="kicker reveal">Les chiffres</p>
+    <h2 class="h2" id="journey-t" data-split>Votre site et vos avis jouent à chaque étape.</h2>
+    <ol class="steps">
+      <li class="step reveal"><p class="step__n" data-count="73">73&nbsp;%</p><p class="step__d">des recherches d'entreprises locales commencent sur téléphone.</p><p class="step__s">BrightLocal, 2026 (États-Unis)</p></li>
+      <li class="step reveal"><p class="step__n" data-count="93">93&nbsp;%</p><p class="step__d">des Français lisent les avis avant d'acheter, de réserver ou de choisir un prestataire.</p><p class="step__s">Ifop pour Guest Suite, janvier 2026</p></li>
+      <li class="step reveal"><p class="step__n" data-count="54">54&nbsp;%</p><p class="step__d">vont sur le site de l'entreprise après avoir lu un bon avis.</p><p class="step__s">BrightLocal, 2026 (États-Unis)</p></li>
+      <li class="step reveal"><p class="step__n" data-count="53">53&nbsp;%</p><p class="step__d">des visiteurs sur mobile partent si la page met plus de 3 secondes à s'afficher.</p><p class="step__s">Google, 2016</p></li>
+      <li class="step reveal"><p class="step__n" data-count="58">58&nbsp;%</p><p class="step__d">des Français privilégient une entreprise qui échange avec ses clients en ligne.</p><p class="step__s">Ifop pour Guest Suite, janvier 2026</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="hscroll" id="exemples" data-shape="0" data-side="c" data-dim="0.35" aria-labelledby="ex-t">
+  <div class="hscroll__pin">
+    <div class="wrap hscroll__head">
+      <p class="kicker">Exemples</p>
+      <h2 class="h2" id="ex-t">Ouvrez-les sur votre téléphone.</h2>
+    </div>
+    <div class="hscroll__track" data-htrack>
+      <a class="card" href="/exemples/demenagement/"><img src="/assets/ex-demenagement.webp" width="780" height="1000" alt="" loading="lazy" decoding="async"><span class="card__t">Déménageur</span><span class="card__d">Des cartons en 3D, un devis en 30 secondes.</span></a>
+      <a class="card" href="/exemples/auto-ecole/"><img src="/assets/ex-auto-ecole.webp" width="780" height="1000" alt="" loading="lazy" decoding="async"><span class="card__t">Auto-école</span><span class="card__d">La route défile, l'inscription aussi.</span></a>
+      <a class="card" href="/exemples/conciergerie/"><img src="/assets/ex-conciergerie.webp" width="780" height="1000" alt="" loading="lazy" decoding="async"><span class="card__t">Conciergerie</span><span class="card__d">Pour les propriétaires qui veulent déléguer.</span></a>
+      <div class="card card--cta"><p>Le prochain, c'est le vôtre.</p><a class="btn" href="#demande">Mon avant/après gratuit</a></div>
+    </div>
+    <p class="wrap note">Entreprises fictives, créées pour la démonstration.</p>
+  </div>
+</section>
+
+<section class="sec" id="methode" data-shape="0" data-side="l" aria-labelledby="proc-t">
+  <div class="wrap split split--rev">
+    <div class="spacer" aria-hidden="true"></div>
+    <div>
+      <p class="kicker reveal">Ce que vous avez à faire</p>
+      <h2 class="h2" id="proc-t" data-split>Votre seul travail : m'envoyer un message.</h2>
+      <ol class="duo">
+        <li class="reveal"><span class="duo__who">Vous · 1 minute</span><b>Vous m'envoyez votre site ou votre nom.</b> Par WhatsApp, par mail ou avec le formulaire.</li>
+        <li class="reveal"><span class="duo__who duo__who--me">Moi · 24 heures</span><b>Je prépare votre avant/après.</b> À partir de vos textes, vos services, vos avis. Gratuitement.</li>
+        <li class="reveal"><span class="duo__who">Vous · 5 minutes</span><b>Vous regardez sur votre téléphone.</b> Vous me dites ce que vous voulez changer.</li>
+        <li class="reveal"><span class="duo__who duo__who--me">Moi · 48 heures</span><b>Je mets en ligne.</b> Votre nom de domaine, vos retouches, le formulaire relié à votre mail.</li>
+        <li class="reveal"><span class="duo__who">Vous · seulement là</span><b>Vous payez.</b> Si le résultat ne vous plaît pas, vous ne payez rien.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="tarifs" data-shape="2" data-side="c" data-dim="0.3" aria-labelledby="tarifs-t">
+  <div class="wrap">
+    <p class="kicker reveal">Tarifs</p>
+    <h2 class="h2" id="tarifs-t" data-split>Un prix clair. Payé une fois en ligne.</h2>
+    <div class="offers">
+      <article class="offer reveal">
+        <p class="offer__for">Vous avez déjà un site</p>
+        <h3 class="offer__name">Refonte</h3>
+        <p class="offer__price"><span>à partir de</span> 490 €</p>
+        <ul class="ticks"><li>Votre site actuel amélioré, pas remplacé par un modèle</li><li>Numéro, WhatsApp et devis sur chaque écran</li><li>Vos avis Google mis en avant</li><li>Animations et 3D à votre image</li><li>Retouches incluses pendant un mois</li></ul>
+        <a class="btn" href="#demande">Voir mon site amélioré</a>
+      </article>
+      <article class="offer reveal">
+        <p class="offer__for">Vous vous lancez</p>
+        <h3 class="offer__name">Lancement</h3>
+        <p class="offer__price">290 €</p>
+        <ul class="ticks"><li>Un site à votre nom en 48 h</li><li>Votre fiche Google créée ou complétée</li><li>Un QR code pour vos premiers avis</li><li>Formulaire relié à votre mail</li><li>Retouches incluses pendant un mois</li></ul>
+        <a class="btn" href="#demande">Voir mon futur site</a>
+      </article>
+      <article class="offer offer--lime reveal">
+        <p class="offer__for">Vous avez des avis sans réponse</p>
+        <h3 class="offer__name">Avis Google</h3>
+        <p class="offer__price">49 € <span>par mois</span></p>
+        <ul class="ticks"><li>Une réponse à chaque avis sous 24 h</li><li>Dans votre ton, signée de votre nom</li><li>Avis négatifs : vous validez avant publication</li><li>Sans engagement, arrêt en un message</li></ul>
+        <a class="btn btn--ink" href="#avis">Voir comment je réponds</a>
+      </article>
+    </div>
+    <p class="note reveal">Pas compris : le nom de domaine, environ 10 € par an, enregistré à votre nom. Pas d'abonnement pour le site.</p>
+  </div>
+</section>
+
+<section class="sec" id="avis" data-shape="4" data-side="l" aria-labelledby="rev-t">
+  <div class="wrap split split--rev">
+    <div class="demo reveal" data-reviews>
       <div class="demo__tabs" role="tablist" aria-label="Choisir un avis d'exemple">
         <button role="tab" aria-selected="true" data-i="0">5 étoiles</button>
         <button role="tab" aria-selected="false" data-i="1" tabindex="-1">3 étoiles</button>
@@ -266,67 +232,67 @@
       <article class="rv" aria-live="polite">
         <header class="rv__head"><span class="rv__av" data-rv="ini">I</span><span><b data-rv="name">Inès</b><span class="rv__stars" data-rv="stars" aria-label="5 étoiles sur 5"></span></span></header>
         <p class="rv__txt" data-rv="txt">Moniteur au top, patient et clair. J'ai eu mon permis du premier coup, merci à toute l'équipe !</p>
-        <div class="rv__reply">
-          <p class="rv__who">Réponse du propriétaire</p>
-          <p class="rv__ans" data-rv="ans"></p>
-        </div>
+        <div class="rv__reply"><p class="rv__who">Réponse du propriétaire</p><p class="rv__ans" data-rv="ans"></p></div>
       </article>
-      <p class="demo__note">Avis d'exemple, pour une auto-école fictive.</p>
+      <p class="note">Avis d'exemple, pour une auto-école fictive.</p>
+    </div>
+    <div>
+      <p class="kicker reveal">Avis Google</p>
+      <h2 class="h2" id="rev-t" data-split>Chaque avis mérite une réponse. Je m'en charge.</h2>
+      <p class="sub reveal">Un client qui hésite lit vos avis, et surtout vos réponses. Un merci personnalisé sur un 5 étoiles, une réponse calme et utile sur un 1 étoile : c'est ce qui le fait choisir.</p>
+      <ol class="how reveal">
+        <li>Vous m'ajoutez comme gestionnaire de votre fiche Google. Vous pouvez me retirer en un clic.</li>
+        <li>Chaque nouvel avis reçoit une réponse sous 24 h, dans votre ton.</li>
+        <li>Pour un avis négatif, je vous envoie la réponse avant de la publier.</li>
+      </ol>
+      <a class="btn reveal" href="https://wa.me/33665470993?text=Bonjour%20Ilian%2C%20voici%20le%20lien%20de%20ma%20fiche%20Google%20pour%20les%203%20r%C3%A9ponses%20offertes%20%3A%20" rel="noopener" data-magnet>3 réponses offertes à mes derniers avis</a>
     </div>
   </div>
 </section>
 
-<section class="process" aria-labelledby="proc-t">
-  <div class="wrap">
-    <h2 class="h2" id="proc-t">Comment ça se passe</h2>
-    <ol class="proc">
-      <li><span class="proc__when">1 minute</span><b>Vous m'envoyez votre site ou votre nom.</b> Par WhatsApp, par mail ou avec le formulaire.</li>
-      <li><span class="proc__when">24 heures</span><b>Je vous envoie votre avant/après.</b> Gratuitement, sur votre téléphone.</li>
-      <li><span class="proc__when">48 heures</span><b>Vous validez, je mets en ligne.</b> Avec vos retouches, à votre nom de domaine.</li>
-      <li><span class="proc__when">Seulement là</span><b>Vous payez.</b> Si le résultat ne vous plaît pas, vous ne payez rien.</li>
-    </ol>
-  </div>
-</section>
-
-<section class="about" aria-labelledby="about-t">
-  <div class="wrap about__in">
-    <h2 class="h2" id="about-t">Qui est derrière</h2>
-    <div class="about__txt">
-      <p>Je m'appelle Ilian. Je viens de lancer Ilian Web Express, depuis le Val-d'Oise, pour des entreprises de toute la France.</p>
-      <p>Je n'ai pas encore cinquante clients à vous montrer. Alors je fais autrement : vous voyez votre site avant de payer, et vous ne payez que s'il vous plaît. Le risque est pour moi, pas pour vous.</p>
-      <p>J'utilise l'IA pour aller vite. Chaque site et chaque réponse d'avis est relu et ajusté à la main, par moi.</p>
+<section class="sec" id="questions" data-shape="5" data-side="r" data-dim="0.4" aria-labelledby="faq-t">
+  <div class="wrap split">
+    <div>
+      <p class="kicker reveal">Les questions qu'on me pose</p>
+      <h2 class="h2" id="faq-t" data-split>Vous vous demandez sûrement…</h2>
+      <div class="faq__list reveal">
+        <details><summary>Je vais perdre ma place sur Google ?</summary><p>Non. Vous gardez votre nom de domaine, et je garde les adresses de vos pages ou je mets des redirections. Google retrouve tout, avec un site plus rapide en prime.</p></details>
+        <details><summary>Je ne suis pas à l'aise avec l'informatique.</summary><p>Vous n'avez rien à toucher. Vous m'envoyez un message, je fais la modification. Même pour changer un prix ou un horaire.</p></details>
+        <details><summary>Quelqu'un m'a déjà fait mon site.</summary><p>Je ne jette rien : je pars de ce qui existe, je garde vos textes et votre nom. Vous voyez l'avant/après gratuitement, puis vous décidez.</p></details>
+        <details><summary>Pourquoi c'est moins cher qu'une agence ?</summary><p>Je travaille seul, sans bureaux ni commerciaux, et j'utilise l'IA pour aller vite. Chaque site et chaque réponse d'avis est relu et ajusté à la main, par moi.</p></details>
+        <details><summary>Et si le résultat ne me plaît pas ?</summary><p>Vous ne payez rien. L'avant/après est gratuit et vous payez seulement une fois le site validé et en ligne.</p></details>
+        <details><summary>Je ne veux pas de 3D, je veux quelque chose de sobre.</summary><p>Aucun problème. Les animations s'adaptent à votre métier, et une version sobre et rapide est toujours possible.</p></details>
+        <details><summary>Comment je paie ?</summary><p>Par virement, une fois le site en ligne. Vous recevez une facture.</p></details>
+        <details><summary>Vous êtes loin de chez moi.</summary><p>Tout se fait à distance : WhatsApp, mail, téléphone. Je travaille avec des entreprises de toute la France.</p></details>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="faq" id="faq" aria-labelledby="faq-t">
-  <div class="wrap faq__in">
-    <h2 class="h2" id="faq-t">Vos questions</h2>
-    <div class="faq__list">
-      <details><summary>Et si le résultat ne me plaît pas ?</summary><p>Vous ne payez rien. L'avant/après est gratuit et vous ne payez qu'une fois le site validé et en ligne.</p></details>
-      <details><summary>Vous gardez mon contenu ou vous changez tout ?</summary><p>Je pars de votre site actuel : votre nom, vos services, vos textes et vos couleurs restent. Je corrige ce qui gêne vos clients et j'ajoute ce qui leur manque pour vous contacter.</p></details>
-      <details><summary>Il y a un abonnement ?</summary><p>Pas pour le site. Le nom de domaine (environ 10 € par an) est à votre nom. Seule l'option avis Google est mensuelle, sans engagement.</p></details>
-      <details><summary>Combien de temps ça prend ?</summary><p>24 h pour l'avant/après, 48 h pour la mise en ligne après votre validation.</p></details>
-      <details><summary>Et si je veux modifier quelque chose plus tard ?</summary><p>Les retouches sont incluses pendant un mois. Ensuite, vous m'écrivez et on en parle, sans surprise sur le prix.</p></details>
-      <details><summary>Vous répondez vraiment à tous les avis ?</summary><p>Oui, à chaque nouvel avis, sous 24 h. Pour un avis négatif, vous voyez la réponse avant qu'elle soit publiée.</p></details>
-      <details><summary>Je suis loin de chez vous, c'est un problème ?</summary><p>Non. Tout se fait à distance : WhatsApp, mail, téléphone. Je travaille avec des entreprises de toute la France.</p></details>
+<section class="sec" data-shape="5" data-side="r" aria-labelledby="about-t">
+  <div class="wrap split">
+    <div>
+      <p class="kicker reveal">Qui est derrière</p>
+      <h2 class="h2" id="about-t" data-split>Moi, Ilian. Et une promesse simple.</h2>
+      <p class="sub reveal">J'ai lancé Ilian Web Express depuis le Val-d'Oise, pour des entreprises de toute la France. Je n'ai pas encore cinquante clients à vous montrer. Alors je fais autrement : vous voyez votre site avant de payer, et vous ne payez que s'il vous plaît. Le risque est pour moi, pas pour vous.</p>
     </div>
   </div>
 </section>
 
-<section class="close" aria-labelledby="close-t">
+<section class="close" data-shape="0" data-side="c" aria-labelledby="close-t">
   <div class="wrap close__in">
-    <h2 class="close__t" id="close-t">Votre avant/après est gratuit. Le seul risque, c'est de ne pas le voir.</h2>
-    <form class="ask ask--light" data-ask>
+    <h2 class="close__t" id="close-t" data-split>Votre avant/après est gratuit. Le seul risque, c'est de ne pas le voir.</h2>
+    <form class="ask reveal" data-ask>
       <label class="ask__label" for="ask-close">Votre site actuel, ou le nom de votre entreprise</label>
       <div class="ask__row">
         <input class="ask__input" id="ask-close" name="q" type="text" inputmode="url" autocomplete="url" placeholder="ex. www.monentreprise.fr" required>
-        <button class="btn btn--ink" type="submit">Recevoir mon avant/après<svg aria-hidden="true" viewBox="0 0 16 16"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+        <button class="btn" type="submit" data-magnet>Recevoir mon avant/après<svg aria-hidden="true" viewBox="0 0 16 16"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
       </div>
     </form>
-    <ul class="close__links">
+    <ul class="close__links reveal">
       <li><a href="https://wa.me/33665470993" rel="noopener">WhatsApp · 06 65 47 09 93</a></li>
       <li><a href="mailto:iliansinseau@gmail.com">iliansinseau@gmail.com</a></li>
+      <li><a href="https://www.instagram.com/ilianwebexpress/" rel="noopener">Instagram · @ilianwebexpress</a></li>
     </ul>
   </div>
 </section>
@@ -336,14 +302,13 @@
 <footer class="foot">
   <div class="wrap foot__in">
     <p class="foot__brand">Ilian Web Express</p>
-    <p>Sites qui ramènent des clients, et réponses aux avis Google. Partout en France.</p>
+    <p>Des sites qui ramènent des clients, et des réponses à vos avis Google. Partout en France.</p>
     <details class="foot__legal"><summary>Mentions légales</summary>
       <p>Éditeur : Ilian Sinseau, entrepreneur individuel (Ilian Web Express). SIRET en cours d'attribution. Contact : iliansinseau@gmail.com, 06 65 47 09 93.</p>
       <p>Hébergement : Cloudflare, Inc., 101 Townsend St, San Francisco, CA 94107, États-Unis.</p>
-      <p>Ce site n'utilise ni cookie, ni outil de mesure d'audience. Les informations envoyées via le formulaire ouvrent simplement WhatsApp et ne sont pas enregistrées par ce site.</p>
+      <p>Ce site n'utilise ni cookie, ni outil de mesure d'audience. Le formulaire ouvre simplement WhatsApp, rien n'est enregistré par ce site.</p>
     </details>
   </div>
 </footer>
-
 </body>
 </html>
