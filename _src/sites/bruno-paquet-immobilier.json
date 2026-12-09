@@ -1,0 +1,139 @@
+{
+ "slug": "bruno-paquet-immobilier",
+ "mode": "apercu",
+ "site_actuel": "https://brunopaquet-immobilier.fr/",
+ "nom": "Bruno Paquet Immobilier",
+ "nom_court": "Bruno Paquet",
+ "baseline": "Agence immobilière · Poitiers",
+ "ville": "Poitiers",
+ "titre_page": "Agence immobilière à Poitiers",
+ "accent": "#C8102E",
+ "devis": "immobilier",
+ "avis": true,
+ "hero_etiquette": "Poitiers · tous les quartiers",
+ "titre": [
+  "Vendre à Poitiers,",
+  "5 étoiles",
+  "sur 241 avis."
+ ],
+ "accroche": "Vente, location, programmes neufs et estimation : de Poitiers centre aux quartiers nord, sud, est et ouest.",
+ "faits": [
+  {
+   "t": "Visite dès le lendemain du mandat",
+   "icone": "calendrier"
+  },
+  {
+   "t": "Estimation offerte",
+   "icone": "graphique"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Estimation",
+   "d": "Le juste prix de votre bien, expliqué.",
+   "icone": "graphique"
+  },
+  {
+   "t": "Vente",
+   "d": "Votre bien présenté, visité, vendu.",
+   "icone": "maison"
+  },
+  {
+   "t": "Location et gestion",
+   "d": "Pour les propriétaires bailleurs.",
+   "icone": "cle"
+  },
+  {
+   "t": "Programmes neufs",
+   "d": "Les nouveautés de Poitiers.",
+   "icone": "check"
+  },
+  {
+   "t": "Alerte e-mail",
+   "d": "Les nouveaux biens dès leur sortie.",
+   "icone": "bulle"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Julien Paquet : des ventes sans accroc",
+   "icone": "etoile"
+  },
+  {
+   "t": "Aurélie Pintor, réactive en gestion",
+   "icone": "horloge"
+  },
+  {
+   "t": "Première visite dès le lendemain du mandat",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Une communication transparente",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous nous contactez",
+   "d": "Pour vendre, acheter, louer ou faire estimer."
+  },
+  {
+   "t": "Estimation et conseil",
+   "d": "Un prix juste, expliqué, sans engagement."
+  },
+  {
+   "t": "On vous accompagne jusqu'au bout",
+   "d": "Visites, offres, signature."
+  }
+ ],
+ "contact": {
+  "tel": "05 49 46 93 99",
+  "email": "contact@brunopaquet-immobilier.fr",
+  "adresse": "42 rue de la Marne, 86000 Poitiers",
+  "horaires": [
+   [
+    "Lundi – jeudi",
+    "9 h – 12 h · 14 h – 18 h 30"
+   ],
+   [
+    "Vendredi",
+    "9 h – 12 h · 14 h – 18 h"
+   ],
+   [
+    "Samedi",
+    "9 h 30 – 12 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Vos 241 avis à 5,0 affichés sur le site",
+  "Le lien « Maisons et appartements à Poitiers » réparé",
+  "Des fiches de biens finalisées (« 2 chambres »)",
+  "Une estimation en ligne en trois champs",
+  "Vos horaires et vos honoraires clairs"
+ ],
+ "theme": "light",
+ "cta": "Faire estimer mon bien",
+ "cta_court": "Estimation",
+ "devis_titre": "Estimation gratuite",
+ "note": "5,0/5",
+ "note_detail": "241 avis Google",
+ "avis_intro": "5,0 sur 241 avis : Julien, Aurélie, et des ventes sans accroc.",
+ "chiffres": [
+  {
+   "n": "241",
+   "t": "avis Google, 5,0 de moyenne"
+  }
+ ],
+ "villes": [
+  "Poitiers centre",
+  "Poitiers nord",
+  "Poitiers sud",
+  "Poitiers est",
+  "Poitiers ouest"
+ ]
+}

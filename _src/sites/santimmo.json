@@ -1,0 +1,129 @@
+{
+ "slug": "santimmo",
+ "mode": "apercu",
+ "site_actuel": "https://santimmo.fr/",
+ "nom": "Sant'immo – Le Cabinet",
+ "nom_court": "Sant'immo",
+ "baseline": "Cabinet immobilier · Limoges",
+ "ville": "Limoges",
+ "titre_page": "Cabinet immobilier à Limoges",
+ "accent": "#E0B000",
+ "devis": "immobilier",
+ "avis": true,
+ "hero_etiquette": "Limoges · Nouvelle-Aquitaine",
+ "titre": [
+  "Votre bien",
+  "à Limoges,",
+  "suivi de A à Z."
+ ],
+ "accroche": "Transaction, gestion locative, fin de dispositif fiscal, bureau d'étude et estimation : un cabinet disponible, même pour les propriétaires à distance.",
+ "faits": [
+  {
+   "t": "Propriétaires à distance bienvenus",
+   "icone": "repere"
+  },
+  {
+   "t": "Estimation offerte",
+   "icone": "graphique"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Transaction",
+   "d": "Vendre ou acheter, accompagné de A à Z.",
+   "icone": "maison"
+  },
+  {
+   "t": "Gestion locative",
+   "d": "Votre bien loué et suivi.",
+   "icone": "cle"
+  },
+  {
+   "t": "Fin de dispositif fiscal",
+   "d": "Que faire de votre bien après la défiscalisation.",
+   "icone": "graphique"
+  },
+  {
+   "t": "Bureau d'étude",
+   "d": "Un regard technique sur votre projet.",
+   "icone": "check"
+  },
+  {
+   "t": "Estimation",
+   "d": "Le juste prix, expliqué clairement.",
+   "icone": "personnes"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "M. Santos, disponible même un jour férié",
+   "icone": "etoile"
+  },
+  {
+   "t": "Quentin et Mickael, réactifs",
+   "icone": "horloge"
+  },
+  {
+   "t": "Une vente gérée à distance de A à Z",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Des explications claires",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous nous contactez",
+   "d": "Pour vendre, acheter, louer ou faire estimer."
+  },
+  {
+   "t": "Estimation et conseil",
+   "d": "Un prix juste, expliqué, sans engagement."
+  },
+  {
+   "t": "On vous accompagne jusqu'au bout",
+   "d": "Visites, offres, signature."
+  }
+ ],
+ "contact": {
+  "tel": "05 55 30 06 36",
+  "email": "contact@santimmo.fr",
+  "adresse": "7 boulevard Gambetta, 87000 Limoges",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "9 h – 12 h · 14 h – 18 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Le « situé à Empty » du moteur de recherche corrigé",
+  "Votre numéro qui lance l'appel (il ouvre aujourd'hui une recherche Google)",
+  "Vos 99 avis à 5,0 affichés",
+  "Un espace propriétaire qui fonctionne",
+  "Une estimation en trois champs"
+ ],
+ "theme": "light",
+ "cta": "Faire estimer mon bien",
+ "cta_court": "Estimation",
+ "devis_titre": "Estimation gratuite",
+ "note": "5,0/5",
+ "note_detail": "99 avis Google",
+ "avis_intro": "5,0 sur 99 avis : M. Santos, Quentin et Mickael.",
+ "chiffres": [
+  {
+   "n": "99",
+   "t": "avis Google, 5,0 de moyenne"
+  }
+ ],
+ "villes": [
+  "Limoges",
+  "Haute-Vienne",
+  "Nouvelle-Aquitaine"
+ ]
+}

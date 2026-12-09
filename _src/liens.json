@@ -110,6 +110,77 @@
    ]
   },
   {
+   "titre": "Lot 2 · paquet 3",
+   "etat": "a_envoyer",
+   "date": "Préparé le 09/12",
+   "prospects": [
+    {
+     "nom": "Sejourneur",
+     "slug": "sejourneur"
+    },
+    {
+     "nom": "Haussmann Conciergerie",
+     "slug": "haussmann-conciergerie"
+    },
+    {
+     "nom": "La Petite Clé",
+     "slug": "la-petite-cle"
+    },
+    {
+     "nom": "Les Frères de la Loc'",
+     "slug": "les-freres-de-la-loc"
+    },
+    {
+     "nom": "Eximia Conciergerie Premium",
+     "slug": "eximia-conciergerie"
+    },
+    {
+     "nom": "ZeRochelle",
+     "slug": "zerochelle"
+    },
+    {
+     "nom": "Cabinet Jousse-Péan",
+     "slug": "jousse-pean"
+    },
+    {
+     "nom": "Bruno Paquet Immobilier",
+     "slug": "bruno-paquet-immobilier"
+    },
+    {
+     "nom": "MBS Immobilier",
+     "slug": "mbs-immobilier"
+    },
+    {
+     "nom": "Sant'immo – Le Cabinet",
+     "slug": "santimmo"
+    },
+    {
+     "nom": "AGP Immobilier",
+     "slug": "agp-immobilier"
+    },
+    {
+     "nom": "La Fonderie",
+     "slug": "la-fonderie-clermont"
+    },
+    {
+     "nom": "CrossFit Caen",
+     "slug": "crossfit-caen"
+    },
+    {
+     "nom": "CrossFit Angers",
+     "slug": "crossfit-angers"
+    },
+    {
+     "nom": "Arvernis CrossFit",
+     "slug": "arvernis-crossfit"
+    },
+    {
+     "nom": "CrossFit des Sacres",
+     "slug": "crossfit-des-sacres"
+    }
+   ]
+  },
+  {
    "titre": "Lot 1",
    "etat": "envoye",
    "date": "Envoyé le 09/12, relance le 12/12",

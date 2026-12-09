@@ -1,0 +1,132 @@
+{
+ "slug": "agp-immobilier",
+ "mode": "apercu",
+ "site_actuel": "https://www.agpimmobilier.fr/",
+ "nom": "AGP Immobilier",
+ "nom_court": "AGP",
+ "baseline": "Agence immobilière · Orléans",
+ "ville": "Orléans",
+ "titre_page": "Agence immobilière à Orléans",
+ "accent": "#1F5FA6",
+ "devis": "immobilier",
+ "avis": true,
+ "hero_etiquette": "Orléans · Olivet · Saran · Loiret",
+ "titre": [
+  "L'immobilier",
+  "à Orléans,",
+  "en trois jours."
+ ],
+ "accroche": "Achat, vente, estimation, location et gestion locative, à Orléans et dans tout le Loiret.",
+ "faits": [
+  {
+   "t": "Estimation offerte",
+   "icone": "graphique"
+  },
+  {
+   "t": "Gestion locative",
+   "icone": "cle"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Estimation",
+   "d": "Le juste prix de votre bien.",
+   "icone": "graphique"
+  },
+  {
+   "t": "Vente",
+   "d": "Votre bien présenté et vendu.",
+   "icone": "maison"
+  },
+  {
+   "t": "Achat",
+   "d": "Les biens de l'agence dans le Loiret.",
+   "icone": "check"
+  },
+  {
+   "t": "Location",
+   "d": "Pour bailleurs et locataires.",
+   "icone": "cle"
+  },
+  {
+   "t": "Gestion locative",
+   "d": "Votre investissement suivi.",
+   "icone": "personnes"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Un appartement trouvé en trois jours",
+   "icone": "etoile"
+  },
+  {
+   "t": "Corinne, Thomas, Mme Martin, Mathieu Philipon cités",
+   "icone": "horloge"
+  },
+  {
+   "t": "Des investisseurs accompagnés de A à Z",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Des artisans réactifs",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous nous contactez",
+   "d": "Pour vendre, acheter, louer ou faire estimer."
+  },
+  {
+   "t": "Estimation et conseil",
+   "d": "Un prix juste, expliqué, sans engagement."
+  },
+  {
+   "t": "On vous accompagne jusqu'au bout",
+   "d": "Visites, offres, signature."
+  }
+ ],
+ "contact": {
+  "tel": "02 34 52 45 45",
+  "email": "contact@agpimmobilier.fr",
+  "adresse": "1 rue des Minimes, 45000 Orléans",
+  "horaires": [
+   [
+    "Lundi – samedi",
+    "9 h 30 – 18 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Votre vraie page Facebook liée (le lien actuel mène à une autre agence)",
+  "Vos 147 avis affichés sur le site",
+  "Une description Google qui donne envie de cliquer",
+  "Accents corrigés (« Gérer », « Orléans »)",
+  "Une estimation en trois champs"
+ ],
+ "theme": "light",
+ "cta": "Faire estimer mon bien",
+ "cta_court": "Estimation",
+ "devis_titre": "Estimation gratuite",
+ "note": "4,7/5",
+ "note_detail": "147 avis Google",
+ "avis_intro": "147 avis à 4,7 : un appartement trouvé en trois jours.",
+ "chiffres": [
+  {
+   "n": "147",
+   "t": "avis Google, 4,7 de moyenne"
+  }
+ ],
+ "villes": [
+  "Orléans",
+  "Olivet",
+  "Saran",
+  "Jargeau",
+  "Beaugency",
+  "Loiret"
+ ]
+}

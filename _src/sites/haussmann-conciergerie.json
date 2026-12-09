@@ -1,0 +1,129 @@
+{
+ "slug": "haussmann-conciergerie",
+ "mode": "apercu",
+ "site_actuel": "https://haussmannconciergerie.fr/",
+ "nom": "Haussmann Conciergerie",
+ "nom_court": "Haussmann",
+ "baseline": "Conciergerie · Montpellier",
+ "ville": "Montpellier",
+ "titre_page": "Conciergerie à Montpellier",
+ "accent": "#C2A15B",
+ "devis": "conciergerie",
+ "avis": true,
+ "hero_etiquette": "Montpellier · l'Écusson",
+ "titre": [
+  "Votre logement",
+  "à Montpellier,",
+  "loué sans vous."
+ ],
+ "accroche": "Annonces multiples, photos pro, prix optimisés, voyageurs vérifiés, linge hôtelier, ménage pro : on gère, même si vous ne louez que 15 jours par an.",
+ "faits": [
+  {
+   "t": "Dès 15 jours par an",
+   "icone": "calendrier"
+  },
+  {
+   "t": "Communication 24/7",
+   "icone": "bulle"
+  }
+ ],
+ "services_titre": "Pour les propriétaires",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Gestion de l'annonce",
+   "d": "Plusieurs annonces par bien, photos pro, prix optimisés.",
+   "icone": "graphique"
+  },
+  {
+   "t": "Gestion des voyageurs",
+   "d": "Vérification, communication 24/7, linge hôtelier.",
+   "icone": "personnes"
+  },
+  {
+   "t": "Maintenance",
+   "d": "Ménage pro, cautions systématiques, contrôle trimestriel.",
+   "icone": "brillant"
+  },
+  {
+   "t": "Option flexibilité",
+   "d": "Louez seulement quand vous n'y êtes pas.",
+   "icone": "calendrier"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Chihab, réactif même à des heures improbables",
+   "icone": "etoile"
+  },
+  {
+   "t": "Bagages montés jusqu'à l'appartement",
+   "icone": "horloge"
+  },
+  {
+   "t": "Le centre historique",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Check-in et check-out simples",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous nous parlez du logement",
+   "d": "Ville, type, situation actuelle."
+  },
+  {
+   "t": "Estimation de revenus",
+   "d": "On vous dit ce qu'il peut rapporter et ce qu'on prend."
+  },
+  {
+   "t": "On gère, vous suivez",
+   "d": "Annonces, voyageurs, ménage, linge."
+  }
+ ],
+ "contact": {
+  "tel": "06 63 47 26 83",
+  "email": "contact@haussmannconciergerie.fr",
+  "adresse": "Place de la Comédie, 34000 Montpellier",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "9 h – 19 h"
+   ],
+   [
+    "Dimanche",
+    "9 h – 19 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Le texte de modèle « Daily anti-aging cream » retiré sous vos logements",
+  "Une vraie estimation en ligne derrière le bouton (il mène aujourd'hui vers « # »)",
+  "Votre numéro visible sur le site",
+  "Votre 5,0/5 mis en avant",
+  "Copyright à jour, faute corrigée"
+ ],
+ "theme": "dark",
+ "cta": "Estimer mes revenus",
+ "cta_court": "Estimation",
+ "devis_titre": "Estimation gratuite de vos revenus",
+ "fond": "#121212",
+ "note": "5,0/5",
+ "note_detail": "136 avis Google",
+ "avis_intro": "5,0 sur 136 avis, et Chihab dans presque tous.",
+ "chiffres": [
+  {
+   "n": "136",
+   "t": "avis Google, 5,0 de moyenne"
+  }
+ ],
+ "villes": [
+  "Montpellier",
+  "L'Écusson",
+  "Périphérie de Montpellier"
+ ]
+}

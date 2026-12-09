@@ -1,0 +1,144 @@
+{
+ "slug": "sejourneur",
+ "mode": "apercu",
+ "site_actuel": "https://www.sejourneur.com",
+ "nom": "Sejourneur",
+ "nom_court": "Sejourneur",
+ "baseline": "Conciergerie et location saisonnière · Bordeaux",
+ "ville": "Bordeaux",
+ "titre_page": "Conciergerie et location saisonnière à Bordeaux",
+ "accent": "#B08D57",
+ "devis": "conciergerie",
+ "avis": true,
+ "hero_etiquette": "Bordeaux · Arcachon · Pays basque · La Rochelle",
+ "titre": [
+  "Votre bien,",
+  "loué comme",
+  "il le mérite."
+ ],
+ "accroche": "Location saisonnière de biens d'exception, conciergerie, home staging et vente, de Bordeaux au Pays basque : 250 propriétés et 147 propriétaires nous font confiance.",
+ "faits": [
+  {
+   "t": "250 propriétés gérées",
+   "icone": "maison"
+  },
+  {
+   "t": "147 propriétaires",
+   "icone": "personnes"
+  }
+ ],
+ "services_titre": "Pour les propriétaires",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Location saisonnière",
+   "d": "Villas et appartements d'exception, loués et suivis.",
+   "icone": "cle"
+  },
+  {
+   "t": "Conciergerie",
+   "d": "Accueil, ménage, linge, voyageurs : on s'occupe de tout.",
+   "icone": "lit"
+  },
+  {
+   "t": "Home staging",
+   "d": "Votre bien mis en valeur avant la location ou la vente.",
+   "icone": "brillant"
+  },
+  {
+   "t": "Vente immobilière",
+   "d": "Un accompagnement pour vendre ou acheter.",
+   "icone": "maison"
+  },
+  {
+   "t": "Séminaires et pros",
+   "d": "Des logements pour les déplacements professionnels.",
+   "icone": "personnes"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Lucie, Laetitia : un accueil cité par les voyageurs",
+   "icone": "etoile"
+  },
+  {
+   "t": "Une communication efficace avant l'arrivée",
+   "icone": "horloge"
+  },
+  {
+   "t": "Des appartements centraux, une déco soignée",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Des bâtiments de caractère",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous nous parlez du logement",
+   "d": "Ville, type, situation actuelle."
+  },
+  {
+   "t": "Estimation de revenus",
+   "d": "On vous dit ce qu'il peut rapporter et ce qu'on prend."
+  },
+  {
+   "t": "On gère, vous suivez",
+   "d": "Annonces, voyageurs, ménage, linge."
+  }
+ ],
+ "contact": {
+  "tel": "05 56 23 38 60",
+  "email": "virginie@sejourneur.com",
+  "adresse": "14 rue Lafaurie de Monbadon, 33000 Bordeaux",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "9 h – 18 h"
+   ],
+   [
+    "Samedi",
+    "11 h – 16 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Votre téléphone et votre e-mail sur l'accueil",
+  "Une page propriétaires : ce que vous prenez, ce que ça comprend, une estimation",
+  "« Confiez-la » bien écrit",
+  "Le lien de la langue française réparé",
+  "Vos 265 avis Google mis en avant"
+ ],
+ "theme": "dark",
+ "cta": "Estimer mes revenus",
+ "cta_court": "Estimation",
+ "devis_titre": "Estimation gratuite de vos revenus",
+ "fond": "#14120F",
+ "note": "4,8/5",
+ "note_detail": "265 avis Google",
+ "avis_intro": "265 avis à 4,8 : Lucie et Laetitia, des logements de caractère.",
+ "chiffres": [
+  {
+   "n": "265",
+   "t": "avis Google, 4,8 de moyenne"
+  },
+  {
+   "n": "250",
+   "t": "propriétés gérées"
+  },
+  {
+   "n": "147",
+   "t": "propriétaires"
+  }
+ ],
+ "villes": [
+  "Bordeaux",
+  "Bassin d'Arcachon",
+  "Pays basque",
+  "La Rochelle",
+  "Les Sables-d'Olonne"
+ ]
+}

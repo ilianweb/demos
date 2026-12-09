@@ -1,0 +1,133 @@
+{
+ "slug": "la-fonderie-clermont",
+ "mode": "apercu",
+ "site_actuel": "http://www.lafonderie.club",
+ "nom": "La Fonderie",
+ "nom_court": "La Fonderie",
+ "baseline": "Club de sport · Clermont-Ferrand",
+ "ville": "Clermont-Ferrand",
+ "titre_page": "Club de sport à Clermont-Ferrand",
+ "accent": "#E0662B",
+ "devis": "sport",
+ "avis": true,
+ "hero_etiquette": "Clermont-Ferrand · Brézet",
+ "titre": [
+  "Reprendre le sport,",
+  "même après",
+  "une longue pause."
+ ],
+ "accroche": "WOD, cycling, HIIT et sessions coachées, avec des abonnements de 44 à 84 € par mois, au Brézet.",
+ "faits": [
+  {
+   "t": "Dès 44 € par mois",
+   "icone": "euro"
+  },
+  {
+   "t": "Trois zones d'entraînement",
+   "icone": "repere"
+  }
+ ],
+ "services_titre": "Nos cours",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "WOD",
+   "d": "L'entraînement du jour, coaché.",
+   "icone": "haltere"
+  },
+  {
+   "t": "Cycling",
+   "d": "Du cardio en musique.",
+   "icone": "graphique"
+  },
+  {
+   "t": "HIIT",
+   "d": "Court et intense.",
+   "icone": "horloge"
+  },
+  {
+   "t": "Sessions coachées",
+   "d": "Cartes de 1 à 30 sessions.",
+   "icone": "personnes"
+  },
+  {
+   "t": "Abonnements",
+   "d": "44, 64 ou 84 € par mois.",
+   "icone": "check"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Idéal pour reprendre après une longue pause",
+   "icone": "etoile"
+  },
+  {
+   "t": "Des coachs attentifs et motivants",
+   "icone": "horloge"
+  },
+  {
+   "t": "Une ambiance bienveillante",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Un gérant très sympathique",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous réservez une séance d'essai",
+   "d": "En ligne, en deux minutes."
+  },
+  {
+   "t": "On fait le point sur votre objectif",
+   "d": "Niveau, envies, disponibilités."
+  },
+  {
+   "t": "Vous progressez, suivi à l'appui",
+   "d": "Des séances adaptées, un coach qui suit vos progrès."
+  }
+ ],
+ "contact": {
+  "tel": "04 73 23 20 32",
+  "email": "clermont@clublafonderie.com",
+  "adresse": "14 rue Élisée Reclus, 63000 Clermont-Ferrand",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "9 h 30 – 13 h 30 · 17 h – 20 h"
+   ],
+   [
+    "Samedi",
+    "9 h 30 – 12 h 30"
+   ]
+  ]
+ },
+ "changements": [
+  "Une vraie page d'accueil avec un titre et un texte (aujourd'hui seulement des photos nommées « Accueil1.jpg »)",
+  "Le lien « Administration » retiré du pied de page",
+  "Une séance d'essai réservable en deux minutes",
+  "Fautes de la page tarifs corrigées",
+  "Vos 133 avis mis en avant"
+ ],
+ "theme": "dark",
+ "cta": "Réserver ma séance d'essai",
+ "cta_court": "Séance d'essai",
+ "devis_titre": "Votre séance d'essai",
+ "fond": "#121212",
+ "note": "4,9/5",
+ "note_detail": "133 avis Google",
+ "avis_intro": "133 avis à 4,9 : des coachs qui donnent envie de revenir.",
+ "chiffres": [
+  {
+   "n": "133",
+   "t": "avis Google, 4,9 de moyenne"
+  }
+ ],
+ "villes": [
+  "Clermont-Ferrand",
+  "Brézet"
+ ]
+}

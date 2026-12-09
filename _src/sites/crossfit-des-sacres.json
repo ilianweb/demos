@@ -1,0 +1,132 @@
+{
+ "slug": "crossfit-des-sacres",
+ "mode": "apercu",
+ "site_actuel": "http://www.crossfit-des-sacres.com/",
+ "nom": "CrossFit des Sacres",
+ "nom_court": "CrossFit des Sacres",
+ "baseline": "Box CrossFit · Reims",
+ "ville": "Reims",
+ "titre_page": "Box CrossFit à Reims",
+ "accent": "#8C1C13",
+ "devis": "sport",
+ "avis": true,
+ "hero_etiquette": "Reims · Cormontreuil",
+ "titre": [
+  "CrossFit à Reims,",
+  "essai",
+  "offert."
+ ],
+ "accroche": "Un espace WOD, un espace d'entraînement libre et des coachs agréés CrossFit, à Cormontreuil.",
+ "faits": [
+  {
+   "t": "Séance d'essai offerte",
+   "icone": "check"
+  },
+  {
+   "t": "Encadrement agréé",
+   "icone": "bouclier"
+  }
+ ],
+ "services_titre": "Nos espaces",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Espace WOD",
+   "d": "Des séances variées, tous niveaux.",
+   "icone": "haltere"
+  },
+  {
+   "t": "Entraînement libre",
+   "d": "Votre programme, notre matériel.",
+   "icone": "cle"
+  },
+  {
+   "t": "Encadrement agréé CrossFit",
+   "d": "Des coachs certifiés.",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Planning",
+   "d": "Des créneaux tous les jours.",
+   "icone": "calendrier"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Ismaël et Marco, un vrai accueil",
+   "icone": "etoile"
+  },
+  {
+   "t": "Les visiteurs traités comme des membres",
+   "icone": "horloge"
+  },
+  {
+   "t": "Des WOD variés pour tous",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Des locaux propres, du matériel au top",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous réservez une séance d'essai",
+   "d": "En ligne, en deux minutes."
+  },
+  {
+   "t": "On fait le point sur votre objectif",
+   "d": "Niveau, envies, disponibilités."
+  },
+  {
+   "t": "Vous progressez, suivi à l'appui",
+   "d": "Des séances adaptées, un coach qui suit vos progrès."
+  }
+ ],
+ "contact": {
+  "tel": "07 59 59 93 77",
+  "email": "contact@crossfit-des-sacres.com",
+  "adresse": "27 rue du Commerce, 51350 Cormontreuil",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "de 8 h à 21 h"
+   ],
+   [
+    "Samedi",
+    "9 h 45 – 12 h 15"
+   ],
+   [
+    "Dimanche",
+    "10 h 15 – 11 h 45"
+   ]
+  ]
+ },
+ "changements": [
+  "La rubrique « Nos avis clients » enfin remplie avec vos 137 avis",
+  "Téléphone et e-mail sur l'accueil",
+  "Vos tarifs affichés",
+  "Le lien Facebook réparé, pied de page sans doublons",
+  "Un seul nom, bien écrit"
+ ],
+ "theme": "dark",
+ "cta": "Réserver ma séance d'essai",
+ "cta_court": "Séance d'essai",
+ "devis_titre": "Votre séance d'essai",
+ "fond": "#111111",
+ "note": "4,9/5",
+ "note_detail": "137 avis Google",
+ "avis_intro": "137 avis à 4,9 : Ismaël, Marco, et un accueil qui marque.",
+ "chiffres": [
+  {
+   "n": "137",
+   "t": "avis Google, 4,9 de moyenne"
+  }
+ ],
+ "villes": [
+  "Reims",
+  "Cormontreuil"
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "slug": "crossfit-angers",
+ "mode": "apercu",
+ "site_actuel": "https://crossfitangers.com/",
+ "nom": "CrossFit Angers",
+ "nom_court": "CrossFit Angers",
+ "baseline": "Box CrossFit · Angers",
+ "ville": "Angers",
+ "titre_page": "Box CrossFit à Angers",
+ "accent": "#E4572E",
+ "devis": "sport",
+ "avis": true,
+ "hero_etiquette": "Angers · 60 créneaux par semaine",
+ "titre": [
+  "CrossFit",
+  "à Angers,",
+  "pour tous les niveaux."
+ ],
+ "accroche": "CrossFit, HYROX, haltérophilie, gymnastique et functional training : 60 créneaux par semaine et un matériel très complet.",
+ "faits": [
+  {
+   "t": "60 créneaux par semaine",
+   "icone": "calendrier"
+  },
+  {
+   "t": "Séance d'essai",
+   "icone": "check"
+  }
+ ],
+ "services_titre": "Nos cours",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "CrossFit",
+   "d": "Des WOD pour tous les niveaux.",
+   "icone": "haltere"
+  },
+  {
+   "t": "HYROX",
+   "d": "Préparation dédiée.",
+   "icone": "graphique"
+  },
+  {
+   "t": "Haltérophilie",
+   "d": "La technique, avec un coach.",
+   "icone": "personnes"
+  },
+  {
+   "t": "Carte prépayée",
+   "d": "Payez à la séance, depuis votre téléphone.",
+   "icone": "phone"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Jean et Théo, énergie et encouragements",
+   "icone": "etoile"
+  },
+  {
+   "t": "Des cours pour tous les niveaux",
+   "icone": "horloge"
+  },
+  {
+   "t": "Une vraie ambiance entre membres",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Un matériel très complet",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous réservez une séance d'essai",
+   "d": "En ligne, en deux minutes."
+  },
+  {
+   "t": "On fait le point sur votre objectif",
+   "d": "Niveau, envies, disponibilités."
+  },
+  {
+   "t": "Vous progressez, suivi à l'appui",
+   "d": "Des séances adaptées, un coach qui suit vos progrès."
+  }
+ ],
+ "contact": {
+  "tel": "09 62 61 95 54",
+  "email": "crossfitangers@gmail.com",
+  "adresse": "23 rue du Maine, 49100 Angers",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "11 h 30 – 13 h 30 · 17 h – 20 h 30"
+   ],
+   [
+    "Samedi",
+    "9 h – 13 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Une seule offre d'essai (5 € ou offerte ?)",
+  "Fautes corrigées (« afillée », « n'attend plus »)",
+  "Votre planning des 60 créneaux visible",
+  "Vos tarifs affichés",
+  "Vos 175 avis mis en avant"
+ ],
+ "theme": "dark",
+ "cta": "Réserver ma séance d'essai",
+ "cta_court": "Séance d'essai",
+ "devis_titre": "Votre séance d'essai",
+ "fond": "#111111",
+ "note": "4,9/5",
+ "note_detail": "175 avis Google",
+ "avis_intro": "175 avis à 4,9 : Jean, Théo, et une vraie ambiance.",
+ "chiffres": [
+  {
+   "n": "175",
+   "t": "avis Google, 4,9 de moyenne"
+  }
+ ],
+ "villes": [
+  "Angers"
+ ]
+}

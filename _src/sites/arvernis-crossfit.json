@@ -1,0 +1,129 @@
+{
+ "slug": "arvernis-crossfit",
+ "mode": "apercu",
+ "site_actuel": "https://arvernis-crossfit.fr/",
+ "nom": "Arvernis CrossFit",
+ "nom_court": "Arvernis",
+ "baseline": "Box CrossFit · Clermont-Ferrand",
+ "ville": "Clermont-Ferrand",
+ "titre_page": "Box CrossFit à Clermont-Ferrand",
+ "accent": "#2E86AB",
+ "devis": "sport",
+ "avis": true,
+ "hero_etiquette": "Cébazat · nord de Clermont",
+ "titre": [
+  "Venu pour un essai,",
+  "jamais",
+  "reparti."
+ ],
+ "accroche": "WOD jusqu'à 14 personnes, Gymnastics, Weightlifting, Conditioning, accès libre et coaching privé, dans une box à taille humaine.",
+ "faits": [
+  {
+   "t": "Groupes de 14 maximum",
+   "icone": "personnes"
+  },
+  {
+   "t": "Séance test",
+   "icone": "check"
+  }
+ ],
+ "services_titre": "Nos cours",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "WOD",
+   "d": "Jusqu'à 14 personnes, coaché.",
+   "icone": "haltere"
+  },
+  {
+   "t": "Gymnastics, Weightlifting, Conditioning",
+   "d": "Des cours thématiques.",
+   "icone": "graphique"
+  },
+  {
+   "t": "Free Access",
+   "d": "Entraînez-vous librement.",
+   "icone": "cle"
+  },
+  {
+   "t": "Coaching privé",
+   "d": "40 € la séance.",
+   "icone": "personnes"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Venu pour un essai, jamais reparti",
+   "icone": "etoile"
+  },
+  {
+   "t": "Une box à taille humaine, familiale",
+   "icone": "horloge"
+  },
+  {
+   "t": "Tous niveaux bienvenus",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Exercices adaptés après une blessure",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous réservez une séance d'essai",
+   "d": "En ligne, en deux minutes."
+  },
+  {
+   "t": "On fait le point sur votre objectif",
+   "d": "Niveau, envies, disponibilités."
+  },
+  {
+   "t": "Vous progressez, suivi à l'appui",
+   "d": "Des séances adaptées, un coach qui suit vos progrès."
+  }
+ ],
+ "contact": {
+  "tel": "04 73 15 88 39",
+  "email": "contact@arvernis-crossfit.fr",
+  "adresse": "2 rue René Panhard, 63118 Cébazat",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "dès 9 h 15, jusqu'à 21 h"
+   ],
+   [
+    "Samedi",
+    "9 h 15 – 13 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Votre planning en texte, lisible sur téléphone (il est aujourd'hui en images)",
+  "Les mêmes horaires partout",
+  "Téléphone et e-mail sur l'accueil",
+  "Vos 57 avis à 5,0 mis en avant",
+  "Fautes corrigées (« L'accés »)"
+ ],
+ "theme": "dark",
+ "cta": "Réserver ma séance d'essai",
+ "cta_court": "Séance d'essai",
+ "devis_titre": "Votre séance d'essai",
+ "fond": "#101214",
+ "note": "5,0/5",
+ "note_detail": "57 avis Google",
+ "avis_intro": "5,0 sur 57 avis : une ambiance familiale.",
+ "chiffres": [
+  {
+   "n": "57",
+   "t": "avis Google, 5,0 de moyenne"
+  }
+ ],
+ "villes": [
+  "Cébazat",
+  "Clermont-Ferrand",
+  "Riom"
+ ]
+}

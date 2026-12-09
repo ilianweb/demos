@@ -1,0 +1,129 @@
+{
+ "slug": "mbs-immobilier",
+ "mode": "apercu",
+ "site_actuel": "https://www.mbs-immobilier.fr/",
+ "nom": "MBS Immobilier",
+ "nom_court": "MBS",
+ "baseline": "Agence immobilière · Perpignan",
+ "ville": "Perpignan",
+ "titre_page": "Agence immobilière à Perpignan",
+ "accent": "#1D4E89",
+ "devis": "immobilier",
+ "avis": true,
+ "hero_etiquette": "Perpignan · Canet-en-Roussillon",
+ "titre": [
+  "L'immobilier",
+  "à Perpignan,",
+  "l'humain d'abord."
+ ],
+ "accroche": "Vente, location, conciergerie, fonds de commerce et murs commerciaux, et une estimation par un professionnel sous 24 h.",
+ "faits": [
+  {
+   "t": "Estimation sous 24 h",
+   "icone": "graphique"
+  },
+  {
+   "t": "Équipe familiale",
+   "icone": "personnes"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Vente",
+   "d": "Un suivi jusqu'à la signature, et après.",
+   "icone": "maison"
+  },
+  {
+   "t": "Location",
+   "d": "Pour bailleurs et locataires.",
+   "icone": "cle"
+  },
+  {
+   "t": "Conciergerie",
+   "d": "Votre bien loué et entretenu.",
+   "icone": "brillant"
+  },
+  {
+   "t": "Fonds de commerce et murs",
+   "d": "Pour les professionnels.",
+   "icone": "graphique"
+  },
+  {
+   "t": "Estimation sous 24 h",
+   "d": "Par un professionnel.",
+   "icone": "check"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Naïma et Mouss : l'humain au cœur",
+   "icone": "etoile"
+  },
+  {
+   "t": "Des ventes rapides, suivies jusqu'au bout",
+   "icone": "horloge"
+  },
+  {
+   "t": "M. Oms et Denis, disponibles",
+   "icone": "bouclier"
+  },
+  {
+   "t": "De bons conseils",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous nous contactez",
+   "d": "Pour vendre, acheter, louer ou faire estimer."
+  },
+  {
+   "t": "Estimation et conseil",
+   "d": "Un prix juste, expliqué, sans engagement."
+  },
+  {
+   "t": "On vous accompagne jusqu'au bout",
+   "d": "Visites, offres, signature."
+  }
+ ],
+ "contact": {
+  "tel": "04 30 44 70 09",
+  "email": "contact@mbs-immobilier.fr",
+  "adresse": "1325 avenue de la Salanque, 66000 Perpignan",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "9 h 30 – 12 h · 14 h – 17 h 30"
+   ]
+  ]
+ },
+ "changements": [
+  "Votre e-mail corrigé dans le texte (il apparaît aujourd'hui « contact@MBS Immobilier-immobilier.fr »)",
+  "Fautes corrigées (« Meilleures Biens », « un estimation »)",
+  "Vos 107 avis à 5,0 affichés",
+  "Le bouton « Lire plus » qui mène quelque part",
+  "Vos horaires affichés"
+ ],
+ "theme": "light",
+ "cta": "Faire estimer mon bien",
+ "cta_court": "Estimation",
+ "devis_titre": "Estimation gratuite",
+ "note": "5,0/5",
+ "note_detail": "107 avis Google",
+ "avis_intro": "5,0 sur 107 avis : Naïma, Mouss, et l'humain au cœur.",
+ "chiffres": [
+  {
+   "n": "107",
+   "t": "avis Google, 5,0 de moyenne"
+  }
+ ],
+ "villes": [
+  "Perpignan",
+  "Canet-en-Roussillon",
+  "Pyrénées-Orientales"
+ ]
+}

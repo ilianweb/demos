@@ -1,0 +1,131 @@
+{
+ "slug": "eximia-conciergerie",
+ "mode": "apercu",
+ "site_actuel": "http://www.eximiaconciergerie.fr/",
+ "nom": "Eximia Conciergerie Premium",
+ "nom_court": "Eximia",
+ "baseline": "Conciergerie premium · Montpellier",
+ "ville": "Montpellier",
+ "titre_page": "Conciergerie premium à Montpellier",
+ "accent": "#8E6C3A",
+ "devis": "conciergerie",
+ "avis": true,
+ "hero_etiquette": "Montpellier · Palavas · Béziers",
+ "titre": [
+  "Votre bien,",
+  "géré comme",
+  "un hôtel."
+ ],
+ "accroche": "Gestion complète, prix dynamiques, livret d'accueil numérique, contrôle après chaque séjour et suivi de vos revenus, de Montpellier à Palavas.",
+ "faits": [
+  {
+   "t": "Estimation gratuite sous 24 h",
+   "icone": "graphique"
+  },
+  {
+   "t": "Check-in à distance",
+   "icone": "cle"
+  }
+ ],
+ "services_titre": "Pour les propriétaires",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Gestion complète",
+   "d": "Annonce, accueil, ménage, linge.",
+   "icone": "cle"
+  },
+  {
+   "t": "Tarification dynamique",
+   "d": "Le bon prix chaque nuit.",
+   "icone": "graphique"
+  },
+  {
+   "t": "Livret d'accueil numérique",
+   "d": "Vos voyageurs trouvent tout seuls.",
+   "icone": "bulle"
+  },
+  {
+   "t": "Suivi des performances",
+   "d": "Vos revenus, clairement, chaque mois.",
+   "icone": "graphique"
+  },
+  {
+   "t": "Contrôle après chaque séjour",
+   "d": "Rien ne vous échappe.",
+   "icone": "check"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Mickaël, réactif du début à la fin",
+   "icone": "etoile"
+  },
+  {
+   "t": "Le check-in à distance, très pratique",
+   "icone": "horloge"
+  },
+  {
+   "t": "Des appartements calmes et centraux",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Près de la Comédie et de la gare",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous nous parlez du logement",
+   "d": "Ville, type, situation actuelle."
+  },
+  {
+   "t": "Estimation de revenus",
+   "d": "On vous dit ce qu'il peut rapporter et ce qu'on prend."
+  },
+  {
+   "t": "On gère, vous suivez",
+   "d": "Annonces, voyageurs, ménage, linge."
+  }
+ ],
+ "contact": {
+  "tel": "07 56 81 35 91",
+  "email": "contact@eximiaconciergerie.fr",
+  "adresse": "6 rue du Saint-Sépulcre, 34000 Montpellier",
+  "horaires": [
+   [
+    "Tous les jours",
+    "24 h/24"
+   ]
+  ]
+ },
+ "changements": [
+  "Une page pensée pour le propriétaire : ce que vous prenez, ce que ça comprend",
+  "L'estimation gratuite sous 24 h en vrai formulaire",
+  "Votre numéro écrit en clair",
+  "Page contact corrigée",
+  "Vos avis mis en avant"
+ ],
+ "theme": "dark",
+ "cta": "Estimer mes revenus",
+ "cta_court": "Estimation",
+ "devis_titre": "Estimation gratuite de vos revenus",
+ "fond": "#121110",
+ "note": "4,9/5",
+ "note_detail": "104 avis Google",
+ "avis_intro": "4,9 sur 104 avis : Mickaël et un check-in sans attente.",
+ "chiffres": [
+  {
+   "n": "104",
+   "t": "avis Google, 4,9 de moyenne"
+  }
+ ],
+ "villes": [
+  "Montpellier",
+  "Palavas-les-Flots",
+  "Béziers",
+  "Hérault"
+ ]
+}

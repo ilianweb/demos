@@ -1,0 +1,129 @@
+{
+ "slug": "les-freres-de-la-loc",
+ "mode": "apercu",
+ "site_actuel": "https://conciergerie-marseille.fr/",
+ "nom": "Les Frères de la Loc'",
+ "nom_court": "Les Frères de la Loc'",
+ "baseline": "Conciergerie · Marseille",
+ "ville": "Marseille",
+ "titre_page": "Conciergerie à Marseille",
+ "accent": "#1B6CA8",
+ "devis": "conciergerie",
+ "avis": true,
+ "hero_etiquette": "Marseille · Vieux-Port",
+ "titre": [
+  "Votre appart",
+  "à Marseille,",
+  "loué par des frères."
+ ],
+ "accroche": "Location courte et longue durée, transaction, aménagement : trois formules, Premium, Standard et Online, pour louer votre bien à Marseille.",
+ "faits": [
+  {
+   "t": "Trois formules",
+   "icone": "check"
+  },
+  {
+   "t": "Depuis 2022",
+   "icone": "horloge"
+  }
+ ],
+ "services_titre": "Pour les propriétaires",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Location courte durée",
+   "d": "Formules Premium, Standard ou Online.",
+   "icone": "cle"
+  },
+  {
+   "t": "Location longue durée",
+   "d": "Un locataire stable, suivi par nous.",
+   "icone": "maison"
+  },
+  {
+   "t": "Transaction immobilière",
+   "d": "Pour vendre ou acheter à Marseille.",
+   "icone": "graphique"
+  },
+  {
+   "t": "Aménagement intérieur",
+   "d": "Un logement qui donne envie de réserver.",
+   "icone": "brillant"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Louis et Joseph, réactifs pendant le séjour",
+   "icone": "etoile"
+  },
+  {
+   "t": "Des instructions d'accès claires",
+   "icone": "horloge"
+  },
+  {
+   "t": "Vieux-Port et vieille ville",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Un bon rapport qualité-prix",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous nous parlez du logement",
+   "d": "Ville, type, situation actuelle."
+  },
+  {
+   "t": "Estimation de revenus",
+   "d": "On vous dit ce qu'il peut rapporter et ce qu'on prend."
+  },
+  {
+   "t": "On gère, vous suivez",
+   "d": "Annonces, voyageurs, ménage, linge."
+  }
+ ],
+ "contact": {
+  "tel": "06 62 67 35 09",
+  "email": "contact@conciergerie-marseille.fr",
+  "adresse": "12 boulevard André Aune, 13006 Marseille",
+  "horaires": [
+   [
+    "Lundi – samedi",
+    "9 h – 18 h 30"
+   ]
+  ]
+ },
+ "changements": [
+  "Une seule adresse e-mail (le site en affiche une et en envoie une autre)",
+  "Le contenu de chaque formule et ce qu'elle coûte, clairement",
+  "Une estimation de revenus en trois champs",
+  "La page contact complétée",
+  "Vos 133 avis mis en avant"
+ ],
+ "theme": "light",
+ "cta": "Estimer mes revenus",
+ "cta_court": "Estimation",
+ "devis_titre": "Estimation gratuite de vos revenus",
+ "note": "4,9/5",
+ "note_detail": "133 avis Google",
+ "avis_intro": "4,9 sur 133 avis : Louis et Joseph cités par leur prénom.",
+ "chiffres": [
+  {
+   "n": "2022",
+   "t": "année de création"
+  },
+  {
+   "n": "133",
+   "t": "avis Google, 4,9 de moyenne"
+  }
+ ],
+ "villes": [
+  "Marseille",
+  "Vieux-Port",
+  "Paris",
+  "Corse"
+ ]
+}

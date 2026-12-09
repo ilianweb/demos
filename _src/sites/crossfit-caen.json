@@ -1,0 +1,137 @@
+{
+ "slug": "crossfit-caen",
+ "mode": "apercu",
+ "site_actuel": "http://www.crossfitcaen.fr",
+ "nom": "CrossFit Caen",
+ "nom_court": "CrossFit Caen",
+ "baseline": "Box CrossFit et Hyrox · Caen",
+ "ville": "Caen",
+ "titre_page": "Box CrossFit et Hyrox à Caen",
+ "accent": "#D7263D",
+ "devis": "sport",
+ "avis": true,
+ "hero_etiquette": "Caen · Mondeville · depuis 2015",
+ "titre": [
+  "CrossFit et Hyrox",
+  "à Caen,",
+  "première séance offerte."
+ ],
+ "accroche": "CrossFit, Hyrox, Running Club et programmation en ligne, avec des coachs investis et une box qui accueille aussi les visiteurs de passage.",
+ "faits": [
+  {
+   "t": "Séance d'essai offerte",
+   "icone": "check"
+  },
+  {
+   "t": "Depuis 2015",
+   "icone": "horloge"
+  }
+ ],
+ "services_titre": "Nos cours",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "CrossFit",
+   "d": "Des WOD adaptés à tous les niveaux.",
+   "icone": "haltere"
+  },
+  {
+   "t": "Hyrox",
+   "d": "Préparation et cours dédiés.",
+   "icone": "graphique"
+  },
+  {
+   "t": "Programmation en ligne",
+   "d": "UNLMTD PRGM, où que vous soyez.",
+   "icone": "phone"
+  },
+  {
+   "t": "Parrainage",
+   "d": "Un mois offert.",
+   "icone": "personnes"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Un entraînement adapté, même pendant une grossesse",
+   "icone": "etoile"
+  },
+  {
+   "t": "Running Club et Hyrox en plus",
+   "icone": "horloge"
+  },
+  {
+   "t": "Les visiteurs accueillis chaleureusement",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Des coachs et propriétaires investis",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous réservez une séance d'essai",
+   "d": "En ligne, en deux minutes."
+  },
+  {
+   "t": "On fait le point sur votre objectif",
+   "d": "Niveau, envies, disponibilités."
+  },
+  {
+   "t": "Vous progressez, suivi à l'appui",
+   "d": "Des séances adaptées, un coach qui suit vos progrès."
+  }
+ ],
+ "contact": {
+  "tel": "02 31 34 45 82",
+  "email": "crossfitcaen@gmail.com",
+  "adresse": "19 chemin de Courcelle, 14120 Mondeville",
+  "horaires": [
+   [
+    "Lundi, vendredi",
+    "7 h – 21 h 30"
+   ],
+   [
+    "Mardi – jeudi",
+    "10 h – 21 h 30"
+   ],
+   [
+    "Samedi",
+    "9 h – 13 h 15"
+   ]
+  ]
+ },
+ "changements": [
+  "Une seule offre d'essai, la même partout (une séance ou deux ?)",
+  "Le bouton « Nous contacter » qui mène au contact",
+  "Les pages brouillon retirées",
+  "Vos tarifs visibles",
+  "Vos 112 avis mis en avant"
+ ],
+ "theme": "dark",
+ "cta": "Réserver ma séance d'essai",
+ "cta_court": "Séance d'essai",
+ "devis_titre": "Votre séance d'essai",
+ "fond": "#111111",
+ "note": "4,8/5",
+ "note_detail": "112 avis Google",
+ "avis_intro": "112 avis à 4,8 : des coachs qui adaptent tout.",
+ "chiffres": [
+  {
+   "n": "2015",
+   "t": "année de création"
+  },
+  {
+   "n": "112",
+   "t": "avis Google, 4,8 de moyenne"
+  }
+ ],
+ "villes": [
+  "Caen",
+  "Mondeville",
+  "Bretteville-sur-Odon"
+ ]
+}

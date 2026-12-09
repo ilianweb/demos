@@ -1,0 +1,143 @@
+{
+ "slug": "jousse-pean",
+ "mode": "apercu",
+ "site_actuel": "https://www.jousse-pean.fr/",
+ "nom": "Cabinet Jousse-Péan",
+ "nom_court": "Jousse-Péan",
+ "baseline": "Agence immobilière · Le Mans",
+ "ville": "Le Mans",
+ "titre_page": "Agence immobilière à Le Mans",
+ "accent": "#1F3A5F",
+ "devis": "immobilier",
+ "avis": true,
+ "hero_etiquette": "Le Mans · agence familiale depuis 1972",
+ "titre": [
+  "Vendre au Mans,",
+  "avec une agence",
+  "de famille."
+ ],
+ "accroche": "Achat, vente, estimation, location et gérance depuis 2009 : une agence familiale du Mans depuis 1972.",
+ "faits": [
+  {
+   "t": "Depuis 1972",
+   "icone": "horloge"
+  },
+  {
+   "t": "Estimation offerte",
+   "icone": "graphique"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Faire estimer un bien",
+   "d": "Une estimation rapide et claire.",
+   "icone": "graphique"
+  },
+  {
+   "t": "Acheter",
+   "d": "Les biens de l'agence au Mans et autour.",
+   "icone": "maison"
+  },
+  {
+   "t": "Louer",
+   "d": "Pour les propriétaires comme les locataires.",
+   "icone": "cle"
+  },
+  {
+   "t": "Faire gérer",
+   "d": "Gérance locative depuis 2009.",
+   "icone": "personnes"
+  },
+  {
+   "t": "Entreprise et rural",
+   "d": "Immobilier d'entreprise et affaires rurales.",
+   "icone": "check"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Bruno Goethal : estimation rapide, respect du bien",
+   "icone": "etoile"
+  },
+  {
+   "t": "Maisons vendues très vite",
+   "icone": "horloge"
+  },
+  {
+   "t": "Une agence familiale sérieuse",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Flavie Fouchard, un vrai suivi en location",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous nous contactez",
+   "d": "Pour vendre, acheter, louer ou faire estimer."
+  },
+  {
+   "t": "Estimation et conseil",
+   "d": "Un prix juste, expliqué, sans engagement."
+  },
+  {
+   "t": "On vous accompagne jusqu'au bout",
+   "d": "Visites, offres, signature."
+  }
+ ],
+ "contact": {
+  "tel": "02 43 77 15 15",
+  "email": "immobilier@joussepean.fr",
+  "adresse": "4 rue Gambetta, 72000 Le Mans",
+  "horaires": [
+   [
+    "Lundi – jeudi",
+    "9 h – 12 h 30 · 14 h – 18 h 30"
+   ],
+   [
+    "Vendredi",
+    "9 h – 12 h 30 · 14 h – 19 h"
+   ],
+   [
+    "Samedi",
+    "10 h – 12 h 30"
+   ]
+  ]
+ },
+ "changements": [
+  "Le « #NOM? » du formulaire de recherche corrigé",
+  "Vos 183 avis Google sur le site (le widget actuel est vide)",
+  "Vos réseaux sociaux liés",
+  "Vos horaires affichés",
+  "Une estimation en trois champs dès l'accueil"
+ ],
+ "theme": "light",
+ "cta": "Faire estimer mon bien",
+ "cta_court": "Estimation",
+ "devis_titre": "Estimation gratuite",
+ "note": "4,8/5",
+ "note_detail": "183 avis Google",
+ "avis_intro": "183 avis à 4,8, et Bruno Goethal dans presque tous.",
+ "chiffres": [
+  {
+   "n": "1972",
+   "t": "année de création"
+  },
+  {
+   "n": "183",
+   "t": "avis Google, 4,8 de moyenne"
+  }
+ ],
+ "villes": [
+  "Le Mans",
+  "Coulaines",
+  "Yvré-l'Évêque",
+  "Guécélard",
+  "Étival-lès-le-Mans"
+ ]
+}

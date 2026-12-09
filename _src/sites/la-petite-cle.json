@@ -1,0 +1,123 @@
+{
+ "slug": "la-petite-cle",
+ "mode": "apercu",
+ "site_actuel": "https://lapetitecle.fr/",
+ "nom": "La Petite Clé",
+ "nom_court": "La Petite Clé",
+ "baseline": "Conciergerie · La Rochelle",
+ "ville": "La Rochelle",
+ "titre_page": "Conciergerie à La Rochelle",
+ "accent": "#2E8C9A",
+ "devis": "conciergerie",
+ "avis": true,
+ "hero_etiquette": "La Rochelle · location courte durée",
+ "titre": [
+  "Votre logement",
+  "à La Rochelle,",
+  "entre de bonnes mains."
+ ],
+ "accroche": "Gestion locative, ménage et blanchisserie : on s'occupe de votre location courte durée à La Rochelle, de la première saison aux suivantes.",
+ "faits": [
+  {
+   "t": "Formule sur mesure",
+   "icone": "check"
+  },
+  {
+   "t": "Ménage et linge inclus",
+   "icone": "brillant"
+  }
+ ],
+ "services_titre": "Pour les propriétaires",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Gestion locative",
+   "d": "Annonces, voyageurs, calendrier : on gère tout.",
+   "icone": "cle"
+  },
+  {
+   "t": "Ménage",
+   "d": "Un logement impeccable à chaque arrivée.",
+   "icone": "brillant"
+  },
+  {
+   "t": "Blanchisserie",
+   "d": "Linge propre, lits faits.",
+   "icone": "lit"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Une première saison réussie, racontent des propriétaires",
+   "icone": "etoile"
+  },
+  {
+   "t": "Un logement toujours impeccable",
+   "icone": "horloge"
+  },
+  {
+   "t": "Une gestion complète",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Une équipe qui communique",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous nous parlez du logement",
+   "d": "Ville, type, situation actuelle."
+  },
+  {
+   "t": "Estimation de revenus",
+   "d": "On vous dit ce qu'il peut rapporter et ce qu'on prend."
+  },
+  {
+   "t": "On gère, vous suivez",
+   "d": "Annonces, voyageurs, ménage, linge."
+  }
+ ],
+ "contact": {
+  "tel": "05 46 55 91 05",
+  "email": "contact@lapetitecle.fr",
+  "adresse": "45 rue Gambetta, 17000 La Rochelle",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "9 h – 12 h 30 · 13 h 30 – 20 h"
+   ],
+   [
+    "Samedi",
+    "9 h – 20 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Fautes corrigées (« régles », « systéme »)",
+  "Ce que coûte la gestion, expliqué clairement, avec une estimation",
+  "Un bouton par service",
+  "Vos avis propriétaires mis en avant",
+  "Une estimation de revenus en trois champs"
+ ],
+ "theme": "light",
+ "cta": "Estimer mes revenus",
+ "cta_court": "Estimation",
+ "devis_titre": "Estimation gratuite de vos revenus",
+ "note": "4,6/5",
+ "note_detail": "107 avis Google",
+ "avis_intro": "Des propriétaires racontent leur première saison réussie.",
+ "chiffres": [
+  {
+   "n": "107",
+   "t": "avis Google, 4,6 de moyenne"
+  }
+ ],
+ "villes": [
+  "La Rochelle",
+  "Lagord",
+  "Agglomération rochelaise"
+ ]
+}
