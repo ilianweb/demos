@@ -1,0 +1,143 @@
+{
+ "slug": "chris-conduite",
+ "mode": "apercu",
+ "site_actuel": "https://chrisconduite.fr",
+ "nom": "Chris Conduite",
+ "nom_court": "Chris Conduite",
+ "baseline": "Auto-école · Toulon",
+ "ville": "Toulon",
+ "titre_page": "Auto-école à Toulon",
+ "accent": "#E0533D",
+ "devis": "auto-ecole",
+ "avis": true,
+ "hero_etiquette": "Toulon, La Crau, Hyères, La Garde",
+ "titre": [
+  "Le permis",
+  "dans le Var,",
+  "en confiance."
+ ],
+ "accroche": "Permis B, boîte automatique, conduite accompagnée, formule accélérée et permis moto, de Toulon à Hyères.",
+ "faits": [
+  {
+   "t": "Formule accélérée",
+   "icone": "calendrier"
+  },
+  {
+   "t": "Auto et moto",
+   "icone": "permis"
+  }
+ ],
+ "services_titre": "Nos formations",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Permis B",
+   "d": "La formation classique.",
+   "icone": "volant"
+  },
+  {
+   "t": "Permis boîte automatique",
+   "d": "Souvent plus rapide.",
+   "icone": "voiture"
+  },
+  {
+   "t": "Conduite accompagnée",
+   "d": "Pour gagner en expérience.",
+   "icone": "check"
+  },
+  {
+   "t": "Formule accélérée",
+   "d": "Pour ceux qui sont pressés.",
+   "icone": "calendrier"
+  },
+  {
+   "t": "Permis moto A, A1, A2",
+   "d": "Toutes les cylindrées.",
+   "icone": "permis"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Christophe, Laurent et Brigitte cités",
+   "icone": "etoile"
+  },
+  {
+   "t": "Brigitte redonne confiance aux anxieux",
+   "icone": "horloge"
+  },
+  {
+   "t": "Une vraie progression, adaptée à chacun",
+   "icone": "bouclier"
+  },
+  {
+   "t": "4,8 sur 229 avis",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous vous pré-inscrivez",
+   "d": "Trois champs, on vous rappelle."
+  },
+  {
+   "t": "On choisit la formule ensemble",
+   "d": "Selon votre niveau, votre budget et vos disponibilités."
+  },
+  {
+   "t": "Code, conduite, permis",
+   "d": "Avec un moniteur qui vous suit jusqu'à l'examen."
+  }
+ ],
+ "contact": {
+  "tel": "06 41 98 44 61",
+  "email": "contact@chrisconduite.fr",
+  "adresse": "Place du Docteur Horace Cristol, 83000 Toulon",
+  "horaires": [
+   [
+    "Lundi, mardi",
+    "7 h – 18 h"
+   ],
+   [
+    "Jeudi",
+    "7 h – 13 h"
+   ],
+   [
+    "Vendredi",
+    "7 h – 17 h"
+   ],
+   [
+    "Samedi",
+    "7 h – 12 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Fautes corrigées (« FORMULE ACCELLEREE », « proccédure »)",
+  "Un seul prix pour le permis B",
+  "Le lien « Permis moto » qui mène à la formation",
+  "Des zones qui sont les vôtres (sans Lyon ni Paris)",
+  "Vos 229 avis mis en avant"
+ ],
+ "theme": "light",
+ "cta": "Me pré-inscrire",
+ "cta_court": "Pré-inscription",
+ "devis_titre": "Votre pré-inscription",
+ "note": "4,8/5",
+ "note_detail": "229 avis Google",
+ "avis_intro": "Christophe, Laurent, Brigitte : vos élèves les remercient par leur prénom.",
+ "chiffres": [
+  {
+   "n": "229",
+   "t": "avis Google, 4,8 de moyenne"
+  }
+ ],
+ "villes": [
+  "Toulon",
+  "La Crau",
+  "La Valette-du-Var",
+  "Hyères",
+  "La Garde"
+ ]
+}

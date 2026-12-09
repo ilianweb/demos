@@ -1,0 +1,140 @@
+{
+ "slug": "demeclair",
+ "mode": "apercu",
+ "site_actuel": "https://www.demenagement-demeclair.com",
+ "nom": "Déméclair",
+ "nom_court": "Déméclair",
+ "baseline": "Déménagement et self-stockage · Perpignan",
+ "ville": "Perpignan",
+ "titre_page": "Déménagement et self-stockage à Perpignan",
+ "accent": "#E0A800",
+ "devis": "demenagement",
+ "avis": true,
+ "hero_etiquette": "Perpignan et Pyrénées-Orientales · depuis 1991",
+ "titre": [
+  "Déménager",
+  "en toute",
+  "sérénité."
+ ],
+ "accroche": "Déménagements urbains, nationaux et internationaux, garde-meuble et self-stockage au Mas Guérido, aux portes de Perpignan.",
+ "faits": [
+  {
+   "t": "Depuis 1991",
+   "icone": "horloge"
+  },
+  {
+   "t": "Box accessibles 7 j/7",
+   "icone": "cle"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Déménagement",
+   "d": "Urbain, national ou international.",
+   "icone": "camion"
+  },
+  {
+   "t": "Garde-meuble",
+   "d": "Vos affaires à l'abri entre deux logements.",
+   "icone": "cle"
+  },
+  {
+   "t": "Location de box",
+   "d": "Self-stockage, accessible 7 j/7.",
+   "icone": "maison"
+  },
+  {
+   "t": "Location de conteneur",
+   "d": "Pour stocker ou transporter.",
+   "icone": "carton"
+  },
+  {
+   "t": "Fournitures",
+   "d": "Cartons et protections.",
+   "icone": "outil"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Dylan et son équipe : protection, démontage, remontage",
+   "icone": "etoile"
+  },
+  {
+   "t": "Chêne massif et 40 marches, zéro casse",
+   "icone": "horloge"
+  },
+  {
+   "t": "Un accueil humain, pas un robot",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Une entreprise familiale",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone, en deux minutes."
+  },
+  {
+   "t": "On fixe le volume et la date",
+   "d": "Visite ou estimation à distance, prix clair avant le jour J."
+  },
+  {
+   "t": "On déménage, vous vous installez",
+   "d": "Protection, transport, remontage si besoin."
+  }
+ ],
+ "contact": {
+  "tel": "04 68 67 11 17",
+  "email": "contact@demeclair.com",
+  "adresse": "Mas Guérido, 8 rue Albert Einstein, 66330 Cabestany",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "9 h – 12 h · 14 h – 18 h"
+   ],
+   [
+    "Self-stockage",
+    "Accès 7 j/7"
+   ]
+  ]
+ },
+ "changements": [
+  "Fautes corrigées sur l'accueil (« zvec demeclair », « professionalisme »…)",
+  "Vraies photos à la place des images « dummy »",
+  "Le bouton « Location de box » qui mène à la bonne page",
+  "Vos 363 avis mis en avant",
+  "Un devis directement sur l'accueil"
+ ],
+ "theme": "light",
+ "cta": "Demander un devis gratuit",
+ "cta_court": "Devis gratuit",
+ "devis_titre": "Votre devis gratuit",
+ "note": "4,8/5",
+ "note_detail": "363 avis Google",
+ "avis_intro": "363 avis à 4,8 : Dylan, M. Rémy, et des meubles en chêne massif arrivés intacts.",
+ "chiffres": [
+  {
+   "n": "1991",
+   "t": "année de création"
+  },
+  {
+   "n": "363",
+   "t": "avis Google, 4,8 de moyenne"
+  }
+ ],
+ "villes": [
+  "Perpignan",
+  "Cabestany",
+  "Rivesaltes",
+  "Pyrénées-Orientales",
+  "France",
+  "International"
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "slug": "auto-ecole-patton",
+ "mode": "apercu",
+ "site_actuel": "https://www.autoecole-patton.fr/",
+ "nom": "Auto-École Patton",
+ "nom_court": "Patton",
+ "baseline": "Auto-moto-école · Nancy",
+ "ville": "Nancy",
+ "titre_page": "Auto-moto-école à Nancy",
+ "accent": "#D14D2A",
+ "devis": "auto-ecole",
+ "avis": true,
+ "hero_etiquette": "Nancy gare · piste moto à Maxéville",
+ "titre": [
+  "Auto, moto :",
+  "votre permis",
+  "à Nancy."
+ ],
+ "accroche": "Permis B manuel ou automatique, moto A2 et passerelle A, conduite accompagnée ou supervisée, passerelle B78 et stage post-permis.",
+ "faits": [
+  {
+   "t": "Piste moto à Maxéville",
+   "icone": "repere"
+  },
+  {
+   "t": "Permis à 1 € par jour",
+   "icone": "euro"
+  }
+ ],
+ "services_titre": "Nos formations",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Permis B manuel ou auto",
+   "d": "Avec des moniteurs qui mettent en confiance.",
+   "icone": "volant"
+  },
+  {
+   "t": "Permis moto A2 et passerelle A",
+   "d": "Sur notre piste de Maxéville.",
+   "icone": "permis"
+  },
+  {
+   "t": "Conduite accompagnée et supervisée",
+   "d": "Pour gagner en expérience.",
+   "icone": "voiture"
+  },
+  {
+   "t": "Passerelle B78 → B",
+   "d": "De l'automatique à la manuelle.",
+   "icone": "check"
+  },
+  {
+   "t": "Stage post-permis",
+   "d": "Consolider vos acquis.",
+   "icone": "calendrier"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Aurélie, Camille, Maxime, Nathalie cités",
+   "icone": "etoile"
+  },
+  {
+   "t": "Des moniteurs patients",
+   "icone": "horloge"
+  },
+  {
+   "t": "Des créneaux souples",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Passage rapide en boîte manuelle",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous vous pré-inscrivez",
+   "d": "Trois champs, on vous rappelle."
+  },
+  {
+   "t": "On choisit la formule ensemble",
+   "d": "Selon votre niveau, votre budget et vos disponibilités."
+  },
+  {
+   "t": "Code, conduite, permis",
+   "d": "Avec un moniteur qui vous suit jusqu'à l'examen."
+  }
+ ],
+ "contact": {
+  "tel": "03 83 40 13 70",
+  "email": "contact@autoecole-patton.fr",
+  "adresse": "Rue de l'Armée Patton, 54000 Nancy",
+  "horaires": [
+   [
+    "Lun, mar, mer, ven",
+    "10 h – 12 h · 13 h – 18 h"
+   ],
+   [
+    "Samedi",
+    "10 h – 12 h 30"
+   ]
+  ]
+ },
+ "changements": [
+  "Fautes corrigées (« Cïtroen », « Envoyer moi », « accés »)",
+  "Les liens « Pièces à fournir » et l'e-mail réparés",
+  "Vos vrais chiffres de satisfaction : vos 314 avis",
+  "Vos tarifs affichés",
+  "Une pré-inscription en trois champs"
+ ],
+ "theme": "light",
+ "cta": "Me pré-inscrire",
+ "cta_court": "Pré-inscription",
+ "devis_titre": "Votre pré-inscription",
+ "note": "4,8/5",
+ "note_detail": "314 avis Google",
+ "avis_intro": "314 avis à 4,8 : gentillesse et patience de toute l'équipe.",
+ "chiffres": [
+  {
+   "n": "314",
+   "t": "avis Google, 4,8 de moyenne"
+  }
+ ],
+ "villes": [
+  "Nancy",
+  "Maxéville",
+  "Agglomération nancéienne"
+ ]
+}

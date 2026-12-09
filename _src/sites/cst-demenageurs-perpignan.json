@@ -1,0 +1,131 @@
+{
+ "slug": "cst-demenageurs-perpignan",
+ "mode": "apercu",
+ "site_actuel": "https://www.cst-perpignan.fr",
+ "nom": "C.S.T. Les Déménageurs de père en fils",
+ "nom_court": "C.S.T.",
+ "baseline": "Déménagement · Perpignan",
+ "ville": "Perpignan",
+ "titre_page": "Déménagement à Perpignan",
+ "accent": "#C0392B",
+ "devis": "demenagement",
+ "avis": true,
+ "hero_etiquette": "Perpignan · de père en fils",
+ "titre": [
+  "Déménager",
+  "de père en fils,",
+  "à Perpignan."
+ ],
+ "accroche": "Une entreprise familiale qui déménage Perpignan, Narbonne et Montpellier, toute la France et l'international, avec monte-meubles et plateau élévateur.",
+ "faits": [
+  {
+   "t": "Entreprise familiale",
+   "icone": "personnes"
+  },
+  {
+   "t": "Devis gratuit",
+   "icone": "euro"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Déménagement",
+   "d": "Particuliers et pros, en France et à l'international.",
+   "icone": "camion"
+  },
+  {
+   "t": "Location de monte-meubles",
+   "d": "Pour les étages et les accès difficiles.",
+   "icone": "outil"
+  },
+  {
+   "t": "Monte-charge et plateau élévateur",
+   "d": "Le bon matériel pour les objets lourds.",
+   "icone": "carton"
+  },
+  {
+   "t": "Matériel de déménagement",
+   "d": "Cartons et protections en vente.",
+   "icone": "cle"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Roland, gentil et disponible",
+   "icone": "etoile"
+  },
+  {
+   "t": "Un déménagement urgent organisé en une semaine",
+   "icone": "horloge"
+  },
+  {
+   "t": "Des meubles démontés et manipulés avec soin",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Même par forte chaleur",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone, en deux minutes."
+  },
+  {
+   "t": "On fixe le volume et la date",
+   "d": "Visite ou estimation à distance, prix clair avant le jour J."
+  },
+  {
+   "t": "On déménage, vous vous installez",
+   "d": "Protection, transport, remontage si besoin."
+  }
+ ],
+ "contact": {
+  "tel": "04 68 28 14 07",
+  "email": "sas.cst66@gmail.com",
+  "adresse": "302 avenue Maréchal Joffre, 66000 Perpignan",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "8 h 30 – 12 h 30 · 13 h 30 – 19 h"
+   ],
+   [
+    "Samedi",
+    "8 h 30 – 12 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Vos avis et vos horaires affichés sur le site",
+  "Votre e-mail cliquable (le lien actuel ne fonctionne pas)",
+  "Fautes corrigées (« transferer »)",
+  "Une présentation sans le « depuis plus de X années » resté sur votre fiche PagesJaunes",
+  "Un devis directement sur l'accueil"
+ ],
+ "theme": "light",
+ "cta": "Demander un devis gratuit",
+ "cta_court": "Devis gratuit",
+ "devis_titre": "Votre devis gratuit",
+ "note": "4,9/5",
+ "note_detail": "130 avis Google",
+ "avis_intro": "Roland cité pour sa disponibilité, des urgences réglées en une semaine.",
+ "chiffres": [
+  {
+   "n": "130",
+   "t": "avis Google, 4,9 de moyenne"
+  }
+ ],
+ "villes": [
+  "Perpignan",
+  "Pyrénées-Orientales",
+  "Narbonne",
+  "Montpellier",
+  "Toute la France",
+  "International"
+ ]
+}

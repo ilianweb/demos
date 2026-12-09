@@ -1,0 +1,136 @@
+{
+ "slug": "auto-ecole-pilote-chambery",
+ "mode": "apercu",
+ "site_actuel": "https://www.autoecole-chambery.fr/",
+ "nom": "Auto-École Pilote",
+ "nom_court": "Pilote",
+ "baseline": "Auto-école · Chambéry",
+ "ville": "Chambéry",
+ "titre_page": "Auto-école à Chambéry",
+ "accent": "#2F7D4F",
+ "devis": "auto-ecole",
+ "avis": true,
+ "hero_etiquette": "Chambéry centre · depuis 1997",
+ "titre": [
+  "Le permis",
+  "à Chambéry,",
+  "avec Thierry."
+ ],
+ "accroche": "Code, permis B, conduite accompagnée dès 15 ans, heures à l'unité et accompagnement à l'examen, en plein centre de Chambéry.",
+ "faits": [
+  {
+   "t": "Depuis 1997",
+   "icone": "horloge"
+  },
+  {
+   "t": "À 200 m du lycée Vaugelas",
+   "icone": "repere"
+  }
+ ],
+ "services_titre": "Nos formules",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Code de la route",
+   "d": "Une préparation encadrée.",
+   "icone": "permis"
+  },
+  {
+   "t": "Formule permis B",
+   "d": "La formation complète jusqu'à l'examen.",
+   "icone": "volant"
+  },
+  {
+   "t": "Conduite accompagnée dès 15 ans",
+   "d": "Pour gagner en expérience.",
+   "icone": "voiture"
+  },
+  {
+   "t": "Heure de conduite à l'unité",
+   "d": "Pour compléter à votre rythme.",
+   "icone": "calendrier"
+  },
+  {
+   "t": "Accompagnement à l'examen",
+   "d": "On y va ensemble.",
+   "icone": "check"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Thierry, patient et pédagogue",
+   "icone": "etoile"
+  },
+  {
+   "t": "Des élèves reçus du premier coup",
+   "icone": "horloge"
+  },
+  {
+   "t": "Un sans-faute après un changement d'auto-école",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Des familles qui reviennent",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous vous pré-inscrivez",
+   "d": "Trois champs, on vous rappelle."
+  },
+  {
+   "t": "On choisit la formule ensemble",
+   "d": "Selon votre niveau, votre budget et vos disponibilités."
+  },
+  {
+   "t": "Code, conduite, permis",
+   "d": "Avec un moniteur qui vous suit jusqu'à l'examen."
+  }
+ ],
+ "contact": {
+  "tel": "06 65 14 55 53",
+  "email": "thierrybouillet@me.com",
+  "adresse": "7 rue Sainte-Barbe, 73000 Chambéry",
+  "horaires": [
+   [
+    "Mardi, mercredi",
+    "17 h 30 – 18 h 30"
+   ],
+   [
+    "Vendredi",
+    "13 h 30 – 14 h 30"
+   ]
+  ]
+ },
+ "changements": [
+  "Des tarifs à jour (ceux affichés étaient valables jusqu'au 31/12/2025)",
+  "Fautes et lien du médiateur corrigés",
+  "Le texte anglais du formulaire retiré",
+  "Votre numéro en haut de chaque écran, vos avis en avant",
+  "Une pré-inscription en trois champs"
+ ],
+ "theme": "light",
+ "cta": "Me pré-inscrire",
+ "cta_court": "Pré-inscription",
+ "devis_titre": "Votre pré-inscription",
+ "note": "4,9/5",
+ "note_detail": "75 avis Google",
+ "avis_intro": "4,9 sur 75 avis : Thierry, et des familles qui reviennent.",
+ "chiffres": [
+  {
+   "n": "1997",
+   "t": "année de création"
+  },
+  {
+   "n": "75",
+   "t": "avis Google, 4,9 de moyenne"
+  }
+ ],
+ "villes": [
+  "Chambéry",
+  "Savoie"
+ ]
+}

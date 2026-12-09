@@ -1,0 +1,136 @@
+{
+ "slug": "ecole-de-conduite-stanislas",
+ "mode": "apercu",
+ "site_actuel": "https://www.ecstanislas.fr/",
+ "nom": "École de Conduite Stanislas",
+ "nom_court": "Stanislas",
+ "baseline": "Auto-école · Nancy",
+ "ville": "Nancy",
+ "titre_page": "Auto-école à Nancy",
+ "accent": "#2B4C9B",
+ "devis": "auto-ecole",
+ "avis": true,
+ "hero_etiquette": "Nancy · rue Stanislas",
+ "titre": [
+  "Le permis",
+  "à Nancy,",
+  "5 étoiles."
+ ],
+ "accroche": "Boîte manuelle ou automatique, conduite accompagnée, passerelles et post-permis, avec des leçons jusqu'à 21 h en semaine.",
+ "faits": [
+  {
+   "t": "Leçons jusqu'à 21 h",
+   "icone": "horloge"
+  },
+  {
+   "t": "Contact WhatsApp",
+   "icone": "bulle"
+  }
+ ],
+ "services_titre": "Nos formations",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Permis B boîte manuelle",
+   "d": "La formation classique, suivie de près.",
+   "icone": "volant"
+  },
+  {
+   "t": "Permis B boîte automatique",
+   "d": "Souvent plus rapide, idéal en ville.",
+   "icone": "voiture"
+  },
+  {
+   "t": "Conduite accompagnée",
+   "d": "Pour gagner en expérience avant l'examen.",
+   "icone": "check"
+  },
+  {
+   "t": "Passerelles",
+   "d": "De l'automatique à la manuelle.",
+   "icone": "permis"
+  },
+  {
+   "t": "Post-permis",
+   "d": "Consolider vos acquis.",
+   "icone": "calendrier"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Mehdi, patient et de bon conseil",
+   "icone": "etoile"
+  },
+  {
+   "t": "Beaucoup de réussites du premier coup",
+   "icone": "horloge"
+  },
+  {
+   "t": "Des leçons régulières, sans longue attente",
+   "icone": "bouclier"
+  },
+  {
+   "t": "5,0 sur 376 avis",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous vous pré-inscrivez",
+   "d": "Trois champs, on vous rappelle."
+  },
+  {
+   "t": "On choisit la formule ensemble",
+   "d": "Selon votre niveau, votre budget et vos disponibilités."
+  },
+  {
+   "t": "Code, conduite, permis",
+   "d": "Avec un moniteur qui vous suit jusqu'à l'examen."
+  }
+ ],
+ "contact": {
+  "tel": "03 83 36 95 95",
+  "email": "ecstanislas@gmail.com",
+  "adresse": "74 rue Stanislas, 54000 Nancy",
+  "horaires": [
+   [
+    "Bureau lundi – vendredi",
+    "11 h – 13 h · 14 h – 19 h"
+   ],
+   [
+    "Bureau samedi",
+    "10 h – 13 h"
+   ],
+   [
+    "Conduite",
+    "Jusqu'à 21 h en semaine"
+   ]
+  ]
+ },
+ "changements": [
+  "Un seul tarif par formule (1 560 € ou 1 699 € ?)",
+  "Fautes corrigées (« Resulat Permis », « depart »)",
+  "Votre numéro en haut de chaque écran",
+  "Vos 376 avis sur le site, pas seulement un lien",
+  "Une pré-inscription en trois champs"
+ ],
+ "theme": "light",
+ "cta": "Me pré-inscrire",
+ "cta_court": "Pré-inscription",
+ "devis_titre": "Votre pré-inscription",
+ "note": "5,0/5",
+ "note_detail": "376 avis Google",
+ "avis_intro": "5,0 sur 376 avis, et Mehdi cité encore et encore.",
+ "chiffres": [
+  {
+   "n": "376",
+   "t": "avis Google, 5,0 de moyenne"
+  }
+ ],
+ "villes": [
+  "Nancy",
+  "Agglomération nancéienne"
+ ]
+}

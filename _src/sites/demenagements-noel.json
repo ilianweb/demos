@@ -1,0 +1,132 @@
+{
+ "slug": "demenagements-noel",
+ "mode": "apercu",
+ "site_actuel": "https://demenagementsnoel.fr",
+ "nom": "Déménagements Noël",
+ "nom_court": "Noël",
+ "baseline": "Déménagement · Reims",
+ "ville": "Reims",
+ "titre_page": "Déménagement à Reims",
+ "accent": "#B22234",
+ "devis": "demenagement",
+ "avis": true,
+ "hero_etiquette": "Reims, Épernay et la Marne",
+ "titre": [
+  "Déménager",
+  "depuis Reims,",
+  "même un piano."
+ ],
+ "accroche": "Déménagements résidentiels, longues distances, petits volumes, pianos, garde-meubles et monte-meubles, de la Marne à la Corse, l'Espagne et le Portugal.",
+ "faits": [
+  {
+   "t": "Spécialiste piano",
+   "icone": "etoile"
+  },
+  {
+   "t": "Devis gratuit",
+   "icone": "euro"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Déménagement résidentiel",
+   "d": "Votre logement, déménagé de A à Z.",
+   "icone": "camion"
+  },
+  {
+   "t": "Longues distances",
+   "d": "France, Corse, Espagne, Portugal.",
+   "icone": "repere"
+  },
+  {
+   "t": "Petit déménagement",
+   "d": "Quelques meubles ou un studio.",
+   "icone": "carton"
+  },
+  {
+   "t": "Spécialiste piano",
+   "d": "Droit ou à queue, déplacé par des pros.",
+   "icone": "etoile"
+  },
+  {
+   "t": "Garde-meubles et monte-meubles",
+   "d": "Stockage et accès difficiles.",
+   "icone": "cle"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Un piano droit déménagé vite et bien",
+   "icone": "etoile"
+  },
+  {
+   "t": "Une équipe remerciée, bureau comme terrain",
+   "icone": "horloge"
+  },
+  {
+   "t": "Deux ans au garde-meubles, rendus intacts",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Bien organisé",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone, en deux minutes."
+  },
+  {
+   "t": "On fixe le volume et la date",
+   "d": "Visite ou estimation à distance, prix clair avant le jour J."
+  },
+  {
+   "t": "On déménage, vous vous installez",
+   "d": "Protection, transport, remontage si besoin."
+  }
+ ],
+ "contact": {
+  "tel": "03 26 82 56 75",
+  "email": "info@demenagementsnoel.fr",
+  "adresse": "30 rue des Blancs Monts, 51350 Cormontreuil",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "9 h – 12 h · 14 h – 17 h 30"
+   ]
+  ]
+ },
+ "changements": [
+  "Une seule ancienneté, la même partout (le site dit 35, 36 ou 45 ans)",
+  "Des chiffres cohérents (véhicules, équipe)",
+  "Fautes corrigées (« rapprochement familiale »…)",
+  "Le bloc Facebook vide et le lien cassé retirés",
+  "Un devis directement sur l'accueil"
+ ],
+ "theme": "light",
+ "cta": "Demander un devis gratuit",
+ "cta_court": "Devis gratuit",
+ "devis_titre": "Votre devis gratuit",
+ "note": "4,6/5",
+ "note_detail": "128 avis Google",
+ "avis_intro": "Pianos, garde-meubles, longues distances : 128 avis le racontent.",
+ "chiffres": [
+  {
+   "n": "128",
+   "t": "avis Google, 4,6 de moyenne"
+  }
+ ],
+ "villes": [
+  "Reims",
+  "Cormontreuil",
+  "Épernay",
+  "Marne",
+  "France",
+  "Corse, Espagne, Portugal"
+ ]
+}

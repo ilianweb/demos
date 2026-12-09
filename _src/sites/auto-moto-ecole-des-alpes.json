@@ -1,0 +1,137 @@
+{
+ "slug": "auto-moto-ecole-des-alpes",
+ "mode": "apercu",
+ "site_actuel": "https://www.automotoecoledesalpes.fr",
+ "nom": "Auto Moto École des Alpes",
+ "nom_court": "École des Alpes",
+ "baseline": "Auto-moto-école · Chambéry",
+ "ville": "Chambéry",
+ "titre_page": "Auto-moto-école à Chambéry",
+ "accent": "#1F6FB2",
+ "devis": "auto-ecole",
+ "avis": true,
+ "hero_etiquette": "Chambéry et Saint-Alban-Leysse",
+ "titre": [
+  "Auto, moto,",
+  "remorque :",
+  "en Savoie."
+ ],
+ "accroche": "Permis B manuel ou automatique, conduite accompagnée, moto A2 et permis BE, dans deux agences à Chambéry et Saint-Alban-Leysse.",
+ "faits": [
+  {
+   "t": "Deux agences",
+   "icone": "repere"
+  },
+  {
+   "t": "Paiement en plusieurs fois",
+   "icone": "euro"
+  }
+ ],
+ "services_titre": "Nos formations",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Permis B",
+   "d": "Boîte manuelle, leçons adaptées à votre niveau.",
+   "icone": "volant"
+  },
+  {
+   "t": "Permis B boîte automatique",
+   "d": "Souvent plus rapide.",
+   "icone": "voiture"
+  },
+  {
+   "t": "Conduite accompagnée",
+   "d": "Pour gagner en expérience.",
+   "icone": "check"
+  },
+  {
+   "t": "Permis A2",
+   "d": "La moto, dès 18 ans.",
+   "icone": "permis"
+  },
+  {
+   "t": "Permis BE",
+   "d": "Pour tracter une remorque lourde.",
+   "icone": "calendrier"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Laure, Béatrice, Nicolas, Sébastien, Nadège cités",
+   "icone": "etoile"
+  },
+  {
+   "t": "Des leçons adaptées à chaque élève",
+   "icone": "horloge"
+  },
+  {
+   "t": "Inscription à l'examen rapide",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Une communication réactive",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous vous pré-inscrivez",
+   "d": "Trois champs, on vous rappelle."
+  },
+  {
+   "t": "On choisit la formule ensemble",
+   "d": "Selon votre niveau, votre budget et vos disponibilités."
+  },
+  {
+   "t": "Code, conduite, permis",
+   "d": "Avec un moniteur qui vous suit jusqu'à l'examen."
+  }
+ ],
+ "contact": {
+  "tel": "04 79 62 08 73",
+  "email": "autoecoledesalpes@gmail.com",
+  "adresse": "248 rue Nicolas Parent, 73000 Chambéry",
+  "horaires": [
+   [
+    "Lundi, mardi",
+    "10 h – 12 h · 14 h – 18 h"
+   ],
+   [
+    "Mercredi, vendredi",
+    "10 h – 12 h · 14 h – 19 h"
+   ],
+   [
+    "Jeudi, samedi",
+    "10 h – 12 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Le menu réparé : « Moto », « Auto », « Financements » mènent enfin quelque part",
+  "Le numéro de Saint-Alban-Leysse cliquable",
+  "Vos tarifs affichés",
+  "Fautes corrigées (« Réglement », « Boite »)",
+  "Une pré-inscription en trois champs"
+ ],
+ "theme": "light",
+ "cta": "Me pré-inscrire",
+ "cta_court": "Pré-inscription",
+ "devis_titre": "Votre pré-inscription",
+ "note": "4,8/5",
+ "note_detail": "273 avis Google",
+ "avis_intro": "273 avis à 4,8 : toute l'équipe citée par son prénom.",
+ "chiffres": [
+  {
+   "n": "273",
+   "t": "avis Google, 4,8 de moyenne"
+  }
+ ],
+ "villes": [
+  "Chambéry",
+  "Saint-Alban-Leysse",
+  "Savoie"
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "slug": "perrois-demenagements",
+ "mode": "apercu",
+ "site_actuel": "https://www.demenagements-perrois.com",
+ "nom": "Perrois Père et Fils",
+ "nom_court": "Perrois",
+ "baseline": "Déménagement · Rennes",
+ "ville": "Rennes",
+ "titre_page": "Déménagement à Rennes",
+ "accent": "#1E5AA8",
+ "devis": "demenagement",
+ "avis": true,
+ "hero_etiquette": "Rennes et Ille-et-Vilaine · depuis 1968",
+ "titre": [
+  "De père en fils,",
+  "à Rennes,",
+  "depuis 1968."
+ ],
+ "accroche": "Une entreprise artisanale et indépendante : déménagement, garde-meubles, location de monte-meubles et produits d'emballage.",
+ "faits": [
+  {
+   "t": "Depuis 1968",
+   "icone": "horloge"
+  },
+  {
+   "t": "Devis gratuit",
+   "icone": "euro"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Déménagements",
+   "d": "Particuliers, entreprises, mutations, longues distances.",
+   "icone": "camion"
+  },
+  {
+   "t": "Garde-meubles",
+   "d": "Containers individuels dans un local sécurisé.",
+   "icone": "cle"
+  },
+  {
+   "t": "Location de monte-meubles",
+   "d": "Avec opérateur qualifié, à la demi-journée ou la journée.",
+   "icone": "outil"
+  },
+  {
+   "t": "Produits d'emballage",
+   "d": "Cartons et protections à retirer sur place.",
+   "icone": "carton"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Samy, Ronan, Chris, Quentin, Bryan cités",
+   "icone": "etoile"
+  },
+  {
+   "t": "Bruxelles–Rennes bien géré",
+   "icone": "horloge"
+  },
+  {
+   "t": "De bons conseils sur le garde-meubles",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Ponctuels",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone, en deux minutes."
+  },
+  {
+   "t": "On fixe le volume et la date",
+   "d": "Visite ou estimation à distance, prix clair avant le jour J."
+  },
+  {
+   "t": "On déménage, vous vous installez",
+   "d": "Protection, transport, remontage si besoin."
+  }
+ ],
+ "contact": {
+  "tel": "02 99 65 19 17",
+  "email": "contact@demenagements-perrois.com",
+  "adresse": "40 rue Ange Blaize, 35000 Rennes",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "8 h – 12 h · 14 h – 18 h"
+   ],
+   [
+    "Samedi",
+    "9 h – 12 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Fautes corrigées sur la page formules (« Formule stantad », « Tous nos formules »)",
+  "Le titre d'accueil complété (« une entreprise artisanale à votre service »)",
+  "Copyright à votre nom et à jour",
+  "Vos avis, votre adresse et vos horaires sur l'accueil",
+  "Un devis directement sur l'accueil"
+ ],
+ "theme": "light",
+ "cta": "Demander un devis gratuit",
+ "cta_court": "Devis gratuit",
+ "devis_titre": "Votre devis gratuit",
+ "note": "5,0/5",
+ "note_detail": "56 avis Google",
+ "avis_intro": "5,0 sur 56 avis : une équipe citée prénom par prénom.",
+ "chiffres": [
+  {
+   "n": "1968",
+   "t": "année de création"
+  },
+  {
+   "n": "56",
+   "t": "avis Google, 5,0 de moyenne"
+  }
+ ],
+ "villes": [
+  "Rennes",
+  "Ille-et-Vilaine",
+  "Toute la France",
+  "International"
+ ]
+}

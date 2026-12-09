@@ -55,6 +55,61 @@
    ]
   },
   {
+   "titre": "Lot 2 · paquet 2",
+   "etat": "a_envoyer",
+   "date": "Préparé le 09/12",
+   "prospects": [
+    {
+     "nom": "C.S.T. Les Déménageurs de père en fils",
+     "slug": "cst-demenageurs-perpignan"
+    },
+    {
+     "nom": "Déméclair",
+     "slug": "demeclair"
+    },
+    {
+     "nom": "Déménag'heure",
+     "slug": "demenag-heure"
+    },
+    {
+     "nom": "Baptiste Déménageur Pau",
+     "slug": "baptiste-demenageur-pau"
+    },
+    {
+     "nom": "Perrois Père et Fils",
+     "slug": "perrois-demenagements"
+    },
+    {
+     "nom": "Herrero Déménagements",
+     "slug": "herrero-demenagements"
+    },
+    {
+     "nom": "Déménagements Noël",
+     "slug": "demenagements-noel"
+    },
+    {
+     "nom": "École de Conduite Stanislas",
+     "slug": "ecole-de-conduite-stanislas"
+    },
+    {
+     "nom": "Auto-École Patton",
+     "slug": "auto-ecole-patton"
+    },
+    {
+     "nom": "Auto-École Pilote",
+     "slug": "auto-ecole-pilote-chambery"
+    },
+    {
+     "nom": "Chris Conduite",
+     "slug": "chris-conduite"
+    },
+    {
+     "nom": "Auto Moto École des Alpes",
+     "slug": "auto-moto-ecole-des-alpes"
+    }
+   ]
+  },
+  {
    "titre": "Lot 1",
    "etat": "envoye",
    "date": "Envoyé le 09/12, relance le 12/12",

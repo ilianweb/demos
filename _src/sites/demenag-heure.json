@@ -1,0 +1,134 @@
+{
+ "slug": "demenag-heure",
+ "mode": "apercu",
+ "site_actuel": "https://www.demenag-heure.fr",
+ "nom": "Déménag'heure",
+ "nom_court": "Déménag'heure",
+ "baseline": "Déménagement · Pau",
+ "ville": "Pau",
+ "titre_page": "Déménagement à Pau",
+ "accent": "#2D6CDF",
+ "devis": "demenagement",
+ "avis": true,
+ "hero_etiquette": "Pau et le Sud-Ouest · depuis 2017",
+ "titre": [
+  "Déménagez",
+  "à Pau,",
+  "à l'heure."
+ ],
+ "accroche": "Aide au déménagement, camion avec chauffeur, stockage, cartons : à Pau, dans le Sud-Ouest et jusqu'à l'international.",
+ "faits": [
+  {
+   "t": "Depuis 2017",
+   "icone": "horloge"
+  },
+  {
+   "t": "Devis gratuit",
+   "icone": "euro"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Aide au déménagement",
+   "d": "Une équipe qui porte, protège et charge.",
+   "icone": "camion"
+  },
+  {
+   "t": "Camion avec chauffeur",
+   "d": "Le véhicule et le chauffeur, vous gardez la main.",
+   "icone": "cle"
+  },
+  {
+   "t": "Stockage sécurisé",
+   "d": "Vos affaires à l'abri entre deux logements.",
+   "icone": "maison"
+  },
+  {
+   "t": "Cartons et protections",
+   "d": "Tout pour préparer vos affaires.",
+   "icone": "carton"
+  },
+  {
+   "t": "Déménagement international",
+   "d": "Au-delà des frontières.",
+   "icone": "repere"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Raphaël et son équipe cités par leur prénom",
+   "icone": "etoile"
+  },
+  {
+   "t": "À l'heure, fini en moins de 3 heures",
+   "icone": "horloge"
+  },
+  {
+   "t": "Escaliers sans ascenseur en plein été",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Calme, méthode et bonne humeur",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone, en deux minutes."
+  },
+  {
+   "t": "On fixe le volume et la date",
+   "d": "Visite ou estimation à distance, prix clair avant le jour J."
+  },
+  {
+   "t": "On déménage, vous vous installez",
+   "d": "Protection, transport, remontage si besoin."
+  }
+ ],
+ "contact": {
+  "tel": "06 68 67 71 34",
+  "email": "manutention64@gmail.com",
+  "adresse": "9 rue Marca, 64000 Pau",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "10 h – 13 h · 14 h – 18 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Fautes corrigées (« grand sur ouest », « ecaces »…)",
+  "Les boutons « en savoir plus » qui mènent enfin quelque part",
+  "Vos vraies pages Facebook et Instagram liées",
+  "Votre e-mail et vos mentions légales affichés",
+  "Votre 5,0/5 visible dès l'ouverture"
+ ],
+ "theme": "light",
+ "cta": "Demander un devis gratuit",
+ "cta_court": "Devis gratuit",
+ "devis_titre": "Votre devis gratuit",
+ "note": "5,0/5",
+ "note_detail": "119 avis Google",
+ "avis_intro": "5,0 sur 119 avis : Raphaël, une équipe à l'heure, et le sourire.",
+ "chiffres": [
+  {
+   "n": "2017",
+   "t": "année de création"
+  },
+  {
+   "n": "119",
+   "t": "avis Google, 5,0 de moyenne"
+  }
+ ],
+ "villes": [
+  "Pau",
+  "Béarn",
+  "Pyrénées-Atlantiques",
+  "Grand Sud-Ouest"
+ ]
+}

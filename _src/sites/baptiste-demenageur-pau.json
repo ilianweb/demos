@@ -1,0 +1,129 @@
+{
+ "slug": "baptiste-demenageur-pau",
+ "mode": "apercu",
+ "site_actuel": "https://demenageurpau.fr",
+ "nom": "Baptiste Déménageur Pau",
+ "nom_court": "Baptiste",
+ "baseline": "Aide au déménagement · Pau",
+ "ville": "Pau",
+ "titre_page": "Aide au déménagement à Pau",
+ "accent": "#16808C",
+ "devis": "demenagement",
+ "avis": true,
+ "hero_etiquette": "Pau et Pyrénées-Atlantiques",
+ "titre": [
+  "Un déménageur",
+  "à Pau,",
+  "qui vous conseille."
+ ],
+ "accroche": "Protection, démontage, chargement, portage dans les escaliers et installation : Baptiste vous aide de A à Z, à Pau et autour.",
+ "faits": [
+  {
+   "t": "Conseils avant le jour J",
+   "icone": "bulle"
+  },
+  {
+   "t": "Devis gratuit",
+   "icone": "euro"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Protection du mobilier",
+   "d": "Objets fragiles et meubles protégés.",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Démontage et remontage",
+   "d": "Vos meubles démontés, remontés à leur place.",
+   "icone": "outil"
+  },
+  {
+   "t": "Chargement optimisé",
+   "d": "Chaque mètre cube du camion bien utilisé.",
+   "icone": "camion"
+  },
+  {
+   "t": "Installation",
+   "d": "Déchargé et posé dans votre nouveau logement.",
+   "icone": "maison"
+  },
+  {
+   "t": "Portage difficile",
+   "d": "Escaliers et accès compliqués.",
+   "icone": "carton"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Sérieux, soigneux, plein d'humour",
+   "icone": "etoile"
+  },
+  {
+   "t": "Des conseils avant le déménagement",
+   "icone": "horloge"
+  },
+  {
+   "t": "Aucun souci le jour J ni après",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Aussi pour la manutention",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone, en deux minutes."
+  },
+  {
+   "t": "On fixe le volume et la date",
+   "d": "Visite ou estimation à distance, prix clair avant le jour J."
+  },
+  {
+   "t": "On déménage, vous vous installez",
+   "d": "Protection, transport, remontage si besoin."
+  }
+ ],
+ "contact": {
+  "tel": "06 87 52 47 55",
+  "email": "contact@demenageurpau.fr",
+  "adresse": "27 rue Amédée Roussille, 64000 Pau",
+  "horaires": [
+   [
+    "Tous les jours",
+    "Selon disponibilités"
+   ]
+  ]
+ },
+ "changements": [
+  "Votre nombre d'avis à jour automatiquement (le site affiche encore 55)",
+  "Vos avis affichés, pas seulement la note",
+  "Adresse, horaires et mentions légales ajoutés",
+  "« Page d'accueil » bien écrit dans la description Google",
+  "Un devis directement sur la page"
+ ],
+ "theme": "light",
+ "cta": "Demander un devis gratuit",
+ "cta_court": "Devis gratuit",
+ "devis_titre": "Votre devis gratuit",
+ "note": "5,0/5",
+ "note_detail": "58 avis Google",
+ "avis_intro": "5,0 sur 58 avis : sérieux, soin et humour.",
+ "chiffres": [
+  {
+   "n": "58",
+   "t": "avis Google, 5,0 de moyenne"
+  }
+ ],
+ "villes": [
+  "Pau",
+  "Agglomération paloise",
+  "Pyrénées-Atlantiques"
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "slug": "herrero-demenagements",
+ "mode": "apercu",
+ "site_actuel": "https://www.herrero-demenagements.com",
+ "nom": "Herrero Déménagements",
+ "nom_court": "Herrero",
+ "baseline": "Déménagement · Perpignan",
+ "ville": "Perpignan",
+ "titre_page": "Déménagement à Perpignan",
+ "accent": "#1C5D99",
+ "devis": "demenagement",
+ "avis": true,
+ "hero_etiquette": "Perpignan · France, Espagne, Europe",
+ "titre": [
+  "De Perpignan",
+  "à l'Espagne,",
+  "en confiance."
+ ],
+ "accroche": "Artisan déménageur à Pia : déménagements en France, entre la France et l'Espagne et dans toute l'Europe, camion avec chauffeur et garde-meubles.",
+ "faits": [
+  {
+   "t": "Artisan déménageur",
+   "icone": "personnes"
+  },
+  {
+   "t": "Devis gratuit",
+   "icone": "euro"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Déménagement",
+   "d": "Particuliers et pros, partout en France.",
+   "icone": "camion"
+  },
+  {
+   "t": "France – Espagne",
+   "d": "Une liaison que vous connaissez par cœur.",
+   "icone": "repere"
+  },
+  {
+   "t": "Europe",
+   "d": "Des déménagements dans toute l'Europe.",
+   "icone": "carton"
+  },
+  {
+   "t": "Camion avec chauffeur",
+   "d": "Le véhicule et le chauffeur.",
+   "icone": "cle"
+  },
+  {
+   "t": "Garde-meubles",
+   "d": "Vos affaires à l'abri.",
+   "icone": "maison"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "M. Herrero et son équipe, gentils et compréhensifs",
+   "icone": "etoile"
+  },
+  {
+   "t": "Bordeaux–Perpignan dans les délais",
+   "icone": "horloge"
+  },
+  {
+   "t": "Ponctuels et patients",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Soigneux avec les affaires",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone, en deux minutes."
+  },
+  {
+   "t": "On fixe le volume et la date",
+   "d": "Visite ou estimation à distance, prix clair avant le jour J."
+  },
+  {
+   "t": "On déménage, vous vous installez",
+   "d": "Protection, transport, remontage si besoin."
+  }
+ ],
+ "contact": {
+  "tel": "04 68 67 94 11",
+  "email": "herrero-demenagements@orange.fr",
+  "adresse": "12 rue du Mas Provedo, 66380 Pia",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "7 h – 19 h"
+   ],
+   [
+    "Samedi",
+    "7 h – 13 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Le bouton « Demander un devis » qui mène à votre site (il pointe vers un site de test)",
+  "Une seule date de création, la vraie",
+  "Adresse du pied de page corrigée",
+  "Vos avis Google mis en avant",
+  "Un devis directement sur l'accueil"
+ ],
+ "theme": "light",
+ "cta": "Demander un devis gratuit",
+ "cta_court": "Devis gratuit",
+ "devis_titre": "Votre devis gratuit",
+ "note": "4,5/5",
+ "note_detail": "49 avis Google",
+ "avis_intro": "Gentillesse, ponctualité, délais tenus : vos clients le racontent.",
+ "chiffres": [
+  {
+   "n": "1989",
+   "t": "année de création"
+  },
+  {
+   "n": "49",
+   "t": "avis Google, 4,5 de moyenne"
+  }
+ ],
+ "villes": [
+  "Perpignan",
+  "Pia",
+  "Pyrénées-Orientales",
+  "France",
+  "Espagne",
+  "Europe"
+ ]
+}
