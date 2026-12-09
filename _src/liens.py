@@ -19,11 +19,15 @@ out.mkdir(exist_ok=True)
 COPY = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>'
 
 
+SIGNATURE = ("\n\nIlian Sinseau, Ilian Web Express\n06 65 47 09 93 · "
+             + cfg["mon_site"] + " · Instagram @ilianwebexpress")
+
+
 def carte(p, lot):
     url = cfg["base"] + p["slug"] + "/"
     return f'''<li class="card" data-id="{e(p["slug"])}">
   <div class="top"><span class="nom">{e(p["nom"])}</span><a class="voir" href="{e(url)}" target="_blank" rel="noopener">Voir</a></div>
-  <button class="btn copy" type="button" data-url="{e(url)}">{COPY}<span>Copier le lien</span></button>
+  <button class="btn copy" type="button" data-url="{e(url + SIGNATURE)}">{COPY}<span>Copier lien + signature</span></button>
   <button class="reset" type="button">Remettre à envoyer</button>
 </li>'''
 
