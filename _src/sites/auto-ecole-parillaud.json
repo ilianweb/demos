@@ -1,0 +1,140 @@
+{
+ "slug": "auto-ecole-parillaud",
+ "mode": "apercu",
+ "site_actuel": "https://www.autoecole-parillaud.com/",
+ "nom": "Auto-école Parillaud",
+ "nom_court": "Parillaud",
+ "baseline": "Auto-école · Angers",
+ "ville": "Angers",
+ "titre_page": "Auto-école à Angers",
+ "accent": "#B23A48",
+ "devis": "auto-ecole",
+ "avis": true,
+ "hero_etiquette": "Angers et Avrillé · depuis 1964",
+ "titre": [
+  "Le permis",
+  "à Angers,",
+  "en famille."
+ ],
+ "accroche": "Créée en 1964 par André Parillaud : code, boîte manuelle ou automatique, conduite accompagnée ou supervisée, à Angers et Avrillé.",
+ "faits": [
+  {
+   "t": "Depuis 1964",
+   "icone": "horloge"
+  },
+  {
+   "t": "Deux agences",
+   "icone": "repere"
+  }
+ ],
+ "services_titre": "Nos formations",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Code",
+   "d": "Une préparation encadrée jusqu'à l'examen.",
+   "icone": "permis"
+  },
+  {
+   "t": "Boîte manuelle",
+   "d": "La formation classique, avec un moniteur qui vous suit.",
+   "icone": "volant"
+  },
+  {
+   "t": "Boîte automatique",
+   "d": "Souvent moins d'heures, idéal en ville.",
+   "icone": "voiture"
+  },
+  {
+   "t": "Conduite accompagnée ou supervisée",
+   "d": "Pour gagner en expérience avant l'examen.",
+   "icone": "check"
+  },
+  {
+   "t": "Passerelle 7 h",
+   "d": "De la boîte automatique à la manuelle.",
+   "icone": "calendrier"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Angélique, toujours là pour caser leçons et examen",
+   "icone": "etoile"
+  },
+  {
+   "t": "Permis manuel obtenu en 20 heures",
+   "icone": "horloge"
+  },
+  {
+   "t": "Des dates d'examen trouvées vite",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Une ambiance douce, sans pression",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous vous pré-inscrivez",
+   "d": "Trois champs, on vous rappelle."
+  },
+  {
+   "t": "On choisit la formule ensemble",
+   "d": "Selon votre niveau, votre budget et vos disponibilités."
+  },
+  {
+   "t": "Code, conduite, permis",
+   "d": "Avec un moniteur qui vous suit jusqu'à l'examen."
+  }
+ ],
+ "contact": {
+  "tel": "02 41 88 11 72",
+  "email": "aeparillaud@hotmail.fr",
+  "adresse": "9 place Pierre Sémard, 49100 Angers",
+  "horaires": [
+   [
+    "Lundi, jeudi",
+    "14 h – 19 h"
+   ],
+   [
+    "Mardi, mercredi",
+    "10 h – 12 h · 14 h – 19 h"
+   ],
+   [
+    "Vendredi",
+    "10 h – 12 h · 14 h – 18 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Le nom du gérant écrit correctement",
+  "Une seule histoire : créée en 1964, dite clairement",
+  "Le lien « Évaluation de départ » qui mène à la bonne page",
+  "Vos 123 avis Google mis en avant",
+  "Vos tarifs et une pré-inscription en trois champs"
+ ],
+ "theme": "light",
+ "cta": "Me pré-inscrire",
+ "cta_court": "Pré-inscription",
+ "devis_titre": "Votre pré-inscription",
+ "note": "4,7/5",
+ "note_detail": "123 avis Google",
+ "avis_intro": "Angélique, Philippe, Bruno, Jean-Philippe, Jonathan, Thomas : vos élèves les citent par leur prénom.",
+ "chiffres": [
+  {
+   "n": "1964",
+   "t": "année de création"
+  },
+  {
+   "n": "123",
+   "t": "avis Google, 4,7 de moyenne"
+  }
+ ],
+ "villes": [
+  "Angers",
+  "Avrillé"
+ ]
+}

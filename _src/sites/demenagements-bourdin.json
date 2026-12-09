@@ -1,0 +1,140 @@
+{
+ "slug": "demenagements-bourdin",
+ "mode": "apercu",
+ "site_actuel": "https://demenagementsbourdin.fr/",
+ "nom": "Déménagements Bourdin",
+ "nom_court": "Bourdin",
+ "baseline": "Déménagement · Tours",
+ "ville": "Tours",
+ "titre_page": "Déménagement à Tours",
+ "accent": "#2F7D4F",
+ "devis": "demenagement",
+ "avis": true,
+ "hero_etiquette": "Tours et Indre-et-Loire · entreprise familiale",
+ "titre": [
+  "Votre déménagement",
+  "à la carte,",
+  "en famille."
+ ],
+ "accroche": "Entreprise familiale de Touraine : déménagement de particuliers et de pros, garde-meubles, débarras et monte-meubles, de Tours à Poitiers.",
+ "faits": [
+  {
+   "t": "Entreprise familiale",
+   "icone": "personnes"
+  },
+  {
+   "t": "Devis gratuit",
+   "icone": "euro"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Particuliers",
+   "d": "Votre déménagement à la carte, selon ce que vous voulez faire vous-même.",
+   "icone": "camion"
+  },
+  {
+   "t": "Professionnels",
+   "d": "Bureaux et locaux, déménagés sans arrêter votre activité.",
+   "icone": "personnes"
+  },
+  {
+   "t": "Garde-meubles",
+   "d": "Dépôt temporaire et longue durée.",
+   "icone": "cle"
+  },
+  {
+   "t": "Vide-maison et débarras",
+   "d": "On libère le logement, vous gardez l'essentiel.",
+   "icone": "carton"
+  },
+  {
+   "t": "Monte-meubles",
+   "d": "Pour les étages et les accès difficiles.",
+   "icone": "outil"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Délais tenus, parfois plus vite que prévu",
+   "icone": "etoile"
+  },
+  {
+   "t": "Objets fragiles emballés avec soin",
+   "icone": "horloge"
+  },
+  {
+   "t": "Meubles démontés et remontés",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Chaque carton posé à sa place",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone, en deux minutes."
+  },
+  {
+   "t": "On fixe le volume et la date",
+   "d": "Visite ou estimation à distance, prix clair avant le jour J."
+  },
+  {
+   "t": "On déménage, vous vous installez",
+   "d": "Protection, transport, remontage si besoin."
+  }
+ ],
+ "contact": {
+  "tel": "09 53 82 35 63",
+  "email": "demenagementsbourdin@gmail.com",
+  "adresse": "91 rue de Chantepie, 37300 Joué-lès-Tours",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "7 h 45 – 12 h · 14 h – 18 h"
+   ],
+   [
+    "Samedi",
+    "9 h – 12 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Fautes corrigées (« objects lourds », « accés »…)",
+  "Les liens de villes qui mènent à la bonne ville",
+  "Un seul numéro, en haut de chaque écran",
+  "Les mentions légales et CGV remplies, la clause californienne retirée",
+  "Votre 5,0/5 sur 132 avis visible dès l'ouverture"
+ ],
+ "theme": "light",
+ "cta": "Demander un devis gratuit",
+ "cta_court": "Devis gratuit",
+ "devis_titre": "Votre devis gratuit",
+ "note": "5,0/5",
+ "note_detail": "132 avis Google",
+ "avis_intro": "5,0 sur 132 avis : M. Bourdin et son équipe, des délais tenus, des meubles remontés à leur place.",
+ "chiffres": [
+  {
+   "n": "2020",
+   "t": "année de création"
+  },
+  {
+   "n": "132",
+   "t": "avis Google, 5,0 de moyenne"
+  }
+ ],
+ "villes": [
+  "Tours",
+  "Joué-lès-Tours",
+  "Indre-et-Loire",
+  "Loir-et-Cher",
+  "Indre",
+  "Vienne et Poitiers"
+ ]
+}

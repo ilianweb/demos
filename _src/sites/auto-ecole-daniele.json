@@ -1,0 +1,141 @@
+{
+ "slug": "auto-ecole-daniele",
+ "mode": "apercu",
+ "site_actuel": "https://www.autoecoledaniele.com/",
+ "nom": "Auto-école Danièle",
+ "nom_court": "Danièle",
+ "baseline": "Auto-école · Rouen",
+ "ville": "Rouen",
+ "titre_page": "Auto-école à Rouen",
+ "accent": "#D6336C",
+ "devis": "auto-ecole",
+ "avis": true,
+ "hero_etiquette": "Rouen · à 300 m de la gare",
+ "titre": [
+  "Votre permis",
+  "à Rouen,",
+  "sans attendre."
+ ],
+ "accroche": "Code en ligne ou suivi, stage accéléré, boîte manuelle ou automatique, conduite accompagnée : l'auto-école à deux pas de la gare de Rouen.",
+ "faits": [
+  {
+   "t": "Depuis 1980",
+   "icone": "horloge"
+  },
+  {
+   "t": "Stage accéléré",
+   "icone": "calendrier"
+  }
+ ],
+ "services_titre": "Nos formations",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Code en ligne ou avec suivi",
+   "d": "Révisez à votre rythme, avec un suivi personnalisé si besoin.",
+   "icone": "permis"
+  },
+  {
+   "t": "Stage accéléré",
+   "d": "Une formule courte et organisée, date d'examen rapide.",
+   "icone": "calendrier"
+  },
+  {
+   "t": "Boîte manuelle ou automatique",
+   "d": "Choisissez la boîte qui vous convient.",
+   "icone": "volant"
+  },
+  {
+   "t": "Conduite accompagnée",
+   "d": "Dès 15 ans, avec un accompagnateur.",
+   "icone": "voiture"
+  },
+  {
+   "t": "Formation post-permis",
+   "d": "Une journée pour consolider vos acquis.",
+   "icone": "check"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Des moniteurs cités par leur prénom, Benjamin en tête",
+   "icone": "etoile"
+  },
+  {
+   "t": "Une date d'examen obtenue très vite",
+   "icone": "horloge"
+  },
+  {
+   "t": "Des leçons faciles à réserver",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Des prix jugés abordables",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous vous pré-inscrivez",
+   "d": "Trois champs, on vous rappelle."
+  },
+  {
+   "t": "On choisit la formule ensemble",
+   "d": "Selon votre niveau, votre budget et vos disponibilités."
+  },
+  {
+   "t": "Code, conduite, permis",
+   "d": "Avec un moniteur qui vous suit jusqu'à l'examen."
+  }
+ ],
+ "contact": {
+  "tel": "09 86 09 68 68",
+  "email": "contact@autoecoledaniele.fr",
+  "adresse": "31 boulevard de la Marne, 76000 Rouen",
+  "horaires": [
+   [
+    "Mardi – jeudi",
+    "9 h 30 – 12 h 30 · 14 h – 18 h 30"
+   ],
+   [
+    "Vendredi",
+    "10 h 30 – 13 h 30 · 14 h – 18 h 30"
+   ],
+   [
+    "Samedi",
+    "10 h 30 – 16 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Vos horaires affichés en entier (aujourd'hui : « [à compléter] »)",
+  "Votre numéro et votre e-mail visibles sur chaque page",
+  "La mention de boutique en ligne retirée du pied de page",
+  "Vos 235 avis Google mis en avant dès l'ouverture",
+  "Une pré-inscription en trois champs"
+ ],
+ "theme": "light",
+ "cta": "Me pré-inscrire",
+ "cta_court": "Pré-inscription",
+ "devis_titre": "Votre pré-inscription",
+ "note": "4,8/5",
+ "note_detail": "235 avis Google",
+ "avis_intro": "Benjamin, Alexandre, Noémie, Isabelle, Sébastien : vos élèves les citent par leur prénom.",
+ "chiffres": [
+  {
+   "n": "1980",
+   "t": "année de création"
+  },
+  {
+   "n": "235",
+   "t": "avis Google, 4,8 de moyenne"
+  }
+ ],
+ "villes": [
+  "Rouen",
+  "Rive droite et rive gauche",
+  "À 300 m de la gare SNCF"
+ ]
+}

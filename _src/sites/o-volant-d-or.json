@@ -1,0 +1,133 @@
+{
+ "slug": "o-volant-d-or",
+ "mode": "apercu",
+ "site_actuel": "https://www.ovolantdor.fr/",
+ "nom": "Auto-école Ô Volant d'Or",
+ "nom_court": "Ô Volant d'Or",
+ "baseline": "Auto-école · Caen",
+ "ville": "Caen",
+ "titre_page": "Auto-école à Caen",
+ "accent": "#C99A2E",
+ "devis": "auto-ecole",
+ "avis": true,
+ "hero_etiquette": "Caen · manuel, automatique, accéléré",
+ "titre": [
+  "Le permis",
+  "à Caen,",
+  "en accéléré."
+ ],
+ "accroche": "Code en salle, boîte manuelle ou automatique, passerelle BVA vers manuelle, conduite accompagnée et permis accéléré.",
+ "faits": [
+  {
+   "t": "Permis accéléré",
+   "icone": "calendrier"
+  },
+  {
+   "t": "Éligible CPF",
+   "icone": "euro"
+  }
+ ],
+ "services_titre": "Nos formules",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Code + 20 h boîte manuelle",
+   "d": "La formule complète en boîte manuelle.",
+   "icone": "volant"
+  },
+  {
+   "t": "Code + 13 h boîte auto",
+   "d": "Souvent plus rapide, idéal en ville.",
+   "icone": "voiture"
+  },
+  {
+   "t": "Code en salle",
+   "d": "Avec un enseignant, pour mieux comprendre.",
+   "icone": "permis"
+  },
+  {
+   "t": "Passerelle auto → manuelle",
+   "d": "Pour conduire aussi une boîte manuelle.",
+   "icone": "check"
+  },
+  {
+   "t": "Permis accéléré",
+   "d": "Pour ceux qui ont besoin du permis vite.",
+   "icone": "calendrier"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Koffi, patient, calme, parle anglais",
+   "icone": "etoile"
+  },
+  {
+   "t": "Permis obtenu très vite en accéléré",
+   "icone": "horloge"
+  },
+  {
+   "t": "Des élèves déçus d'une auto-école en ligne, ravis ici",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Mustapha, Samir, Mourad cités",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous vous pré-inscrivez",
+   "d": "Trois champs, on vous rappelle."
+  },
+  {
+   "t": "On choisit la formule ensemble",
+   "d": "Selon votre niveau, votre budget et vos disponibilités."
+  },
+  {
+   "t": "Code, conduite, permis",
+   "d": "Avec un moniteur qui vous suit jusqu'à l'examen."
+  }
+ ],
+ "contact": {
+  "tel": "02 31 39 67 10",
+  "email": "ae.fd.nord@gmail.com",
+  "adresse": "4 avenue de Bruxelles, 14000 Caen",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "10 h – 19 h"
+   ],
+   [
+    "Samedi",
+    "10 h – 12 h"
+   ]
+  ]
+ },
+ "changements": [
+  "« Compte Personnel de Formation » écrit correctement",
+  "Fautes corrigées (« posibilité », « corola »)",
+  "Vos tarifs affichés",
+  "Vos 237 avis Google mis en avant",
+  "Le lien « # » du pied de page réparé"
+ ],
+ "theme": "dark",
+ "cta": "Me pré-inscrire",
+ "cta_court": "Pré-inscription",
+ "devis_titre": "Votre pré-inscription",
+ "fond": "#111214",
+ "note": "4,8/5",
+ "note_detail": "237 avis Google",
+ "avis_intro": "Koffi, Mustapha, Samir, Mourad : vos élèves les remercient par leur prénom.",
+ "chiffres": [
+  {
+   "n": "237",
+   "t": "avis Google, 4,8 de moyenne"
+  }
+ ],
+ "villes": [
+  "Caen",
+  "Agglomération caennaise"
+ ]
+}

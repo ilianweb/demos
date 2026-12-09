@@ -257,6 +257,26 @@ export function bouclier(n, out) {
   turn(out, out.length - n * 3, 0.12, -0.4);
 }
 
-export const LIB = { ring, scatter, phone, bars, star, globe, carton, camion, maison, repere, volant, route, voiture, permis, cle, immeuble, valide, bouclier };
+export function haltere(n, out) {
+  for (let i = 0; i < n; i++) {
+    const r = R();
+    if (r < 0.16) { const p = seg([-1.45, 0, 0], [1.45, 0, 0]); const t = R() * Math.PI * 2; push(out, [p[0], p[1] + Math.cos(t) * 0.13, p[2] + Math.sin(t) * 0.13]); }
+    else { const side = R() < 0.5 ? -1 : 1, k = R(), x = side * (k < 0.55 ? 1.55 : k < 0.85 ? 1.95 : 2.3), rad = k < 0.55 ? 1.15 : k < 0.85 ? 0.95 : 0.6;
+      push(out, R() < 0.55 ? torus([x, 0, 0], rad - 0.12, 0.12, 'yz') : disc([x, 0, 0], rad, 'yz'), 0.02); }
+  }
+  turn(out, out.length - n * 3, 0.35, -0.55, 0.25);
+}
+export function chrono(n, out) {
+  for (let i = 0; i < n; i++) {
+    const r = R();
+    if (r < 0.5) push(out, torus([0, -0.2, 0], 1.85, 0.16));
+    else if (r < 0.62) push(out, box([0, 2.0, 0], 0.55, 0.45, 0.4, 0.5));
+    else if (r < 0.7) push(out, torus([0, 2.45, 0], 0.32, 0.07));
+    else if (r < 0.84) { const k = Math.floor(R() * 12), a = k * Math.PI / 6; push(out, seg([Math.cos(a) * 1.35, -0.2 + Math.sin(a) * 1.35, 0], [Math.cos(a) * 1.6, -0.2 + Math.sin(a) * 1.6, 0]), 0.03); }
+    else push(out, R() < 0.6 ? seg([0, -0.2, 0], [0.75, 0.75, 0], 0.04) : seg([0, -0.2, 0], [-0.55, -0.55, 0], 0.04));
+  }
+  turn(out, out.length - n * 3, -0.3, 0.42);
+}
+export const LIB = { ring, scatter, phone, bars, star, globe, carton, camion, maison, repere, volant, route, voiture, permis, cle, immeuble, valide, bouclier, haltere, chrono };
 // part de couleur d'accent par forme
-export const TINT = { ring: 0.85, scatter: 0.08, phone: 0.95, bars: 1, star: 1, globe: 0.65, carton: 0.7, camion: 0.6, maison: 0.6, repere: 0.9, volant: 0.7, route: 0.45, voiture: 0.6, permis: 0.7, cle: 0.75, immeuble: 0.5, valide: 1, bouclier: 0.8 };
+export const TINT = { ring: 0.85, scatter: 0.08, phone: 0.95, bars: 1, star: 1, globe: 0.65, carton: 0.7, camion: 0.6, maison: 0.6, repere: 0.9, volant: 0.7, route: 0.45, voiture: 0.6, permis: 0.7, cle: 0.75, immeuble: 0.5, valide: 1, bouclier: 0.8, haltere: 0.7, chrono: 0.85 };

@@ -1,0 +1,141 @@
+{
+ "slug": "ecole-de-conduite-masse",
+ "mode": "apercu",
+ "site_actuel": "https://www.auto-ecole-masse.com/",
+ "nom": "École de Conduite Massé",
+ "nom_court": "Massé",
+ "baseline": "Auto-école · Quimper",
+ "ville": "Quimper",
+ "titre_page": "Auto-école à Quimper",
+ "accent": "#0F7C8C",
+ "devis": "auto-ecole",
+ "avis": true,
+ "hero_etiquette": "Quimper · voiture, moto, bateau",
+ "titre": [
+  "Voiture, moto,",
+  "bateau :",
+  "à Quimper."
+ ],
+ "accroche": "Permis B manuel ou automatique, conduite accompagnée, moto A1/A2 avec plateau à Ergué-Gabéric, 125 cm³ et permis bateau.",
+ "faits": [
+  {
+   "t": "Plateau moto à Ergué-Gabéric",
+   "icone": "repere"
+  },
+  {
+   "t": "Permis à 1 € par jour",
+   "icone": "euro"
+  }
+ ],
+ "services_titre": "Nos formations",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Permis B",
+   "d": "Boîte manuelle, avec un programme adapté à chacun.",
+   "icone": "volant"
+  },
+  {
+   "t": "Permis B automatique",
+   "d": "Le B 78, souvent plus rapide.",
+   "icone": "voiture"
+  },
+  {
+   "t": "Conduite accompagnée",
+   "d": "Dès 15 ans, avec un accompagnateur.",
+   "icone": "check"
+  },
+  {
+   "t": "Permis moto A1 / A2",
+   "d": "Sur notre plateau d'Ergué-Gabéric.",
+   "icone": "permis"
+  },
+  {
+   "t": "Formation 125 cm³ et permis bateau",
+   "d": "Les autres permis, au même endroit.",
+   "icone": "calendrier"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Régis adapte le programme à chaque élève",
+   "icone": "etoile"
+  },
+  {
+   "t": "Avel, moniteur moto, très impliqué",
+   "icone": "horloge"
+  },
+  {
+   "t": "Piste et motos en parfait état",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Des créneaux souples",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous vous pré-inscrivez",
+   "d": "Trois champs, on vous rappelle."
+  },
+  {
+   "t": "On choisit la formule ensemble",
+   "d": "Selon votre niveau, votre budget et vos disponibilités."
+  },
+  {
+   "t": "Code, conduite, permis",
+   "d": "Avec un moniteur qui vous suit jusqu'à l'examen."
+  }
+ ],
+ "contact": {
+  "tel": "02 98 53 11 10",
+  "email": "contact@edcmasse.fr",
+  "adresse": "48 avenue Léon Blum, 29000 Quimper",
+  "horaires": [
+   [
+    "Mardi, jeudi",
+    "16 h – 19 h"
+   ],
+   [
+    "Mercredi",
+    "10 h 15 – 12 h 15 · 14 h – 19 h"
+   ],
+   [
+    "Vendredi",
+    "10 h 15 – 12 h 15 · 14 h 30 – 18 h 30"
+   ],
+   [
+    "Samedi",
+    "9 h 15 – 12 h 15 · 14 h 30 – 15 h 30"
+   ]
+  ]
+ },
+ "changements": [
+  "Vos tarifs affichés, au-delà du « 1 € par jour »",
+  "Vos 191 avis Google sur la page, pas seulement dans un livre d'or",
+  "Vraies photos à la place des vignettes « Image n° 1 »",
+  "Un seul nom, écrit avec son accent",
+  "Une pré-inscription en trois champs"
+ ],
+ "theme": "light",
+ "cta": "Me pré-inscrire",
+ "cta_court": "Pré-inscription",
+ "devis_titre": "Votre pré-inscription",
+ "note": "4,8/5",
+ "note_detail": "191 avis Google",
+ "avis_intro": "Régis et Avel cités par leur prénom, un permis moto en trois mois.",
+ "chiffres": [
+  {
+   "n": "191",
+   "t": "avis Google, 4,8 de moyenne"
+  }
+ ],
+ "villes": [
+  "Quimper",
+  "Ergué-Gabéric",
+  "Pays de Cornouaille"
+ ]
+}

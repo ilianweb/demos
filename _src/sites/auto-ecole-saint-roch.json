@@ -1,0 +1,142 @@
+{
+ "slug": "auto-ecole-saint-roch",
+ "mode": "apercu",
+ "site_actuel": "https://www.auto-ecole-stroch.fr/",
+ "nom": "Auto-école Saint-Roch",
+ "nom_court": "Saint-Roch",
+ "baseline": "Auto-école · Le Havre",
+ "ville": "Le Havre",
+ "titre_page": "Auto-école à Le Havre",
+ "accent": "#1F5FBF",
+ "devis": "auto-ecole",
+ "avis": true,
+ "hero_etiquette": "Le Havre · depuis 1962",
+ "titre": [
+  "Le permis",
+  "au Havre,",
+  "depuis 1962."
+ ],
+ "accroche": "Code, permis B manuel ou automatique, conduite accompagnée, formules accélérées, post-permis et stages de points.",
+ "faits": [
+  {
+   "t": "Depuis 1962",
+   "icone": "horloge"
+  },
+  {
+   "t": "Formules accélérées",
+   "icone": "calendrier"
+  }
+ ],
+ "services_titre": "Nos formations",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Code de la route",
+   "d": "Une préparation encadrée jusqu'à l'examen.",
+   "icone": "permis"
+  },
+  {
+   "t": "Permis B manuel ou automatique",
+   "d": "Aussi en formule accélérée.",
+   "icone": "volant"
+  },
+  {
+   "t": "Conduite accompagnée",
+   "d": "AAC, aussi en accéléré.",
+   "icone": "voiture"
+  },
+  {
+   "t": "Post-permis",
+   "d": "Consolider vos acquis après l'examen.",
+   "icone": "check"
+  },
+  {
+   "t": "Stages de récupération de points",
+   "d": "Pour retrouver vos points rapidement.",
+   "icone": "calendrier"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Leçons et examen obtenus très vite",
+   "icone": "etoile"
+  },
+  {
+   "t": "Des moniteurs drôles et pédagogues",
+   "icone": "horloge"
+  },
+  {
+   "t": "Permis réussi du premier coup",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Un accueil chaleureux au bureau",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous vous pré-inscrivez",
+   "d": "Trois champs, on vous rappelle."
+  },
+  {
+   "t": "On choisit la formule ensemble",
+   "d": "Selon votre niveau, votre budget et vos disponibilités."
+  },
+  {
+   "t": "Code, conduite, permis",
+   "d": "Avec un moniteur qui vous suit jusqu'à l'examen."
+  }
+ ],
+ "contact": {
+  "tel": "02 35 42 38 14",
+  "email": "contact@auto-ecole-stroch.fr",
+  "adresse": "6 rue Raoul Dufy, 76600 Le Havre",
+  "horaires": [
+   [
+    "Mardi, jeudi, vendredi",
+    "14 h – 19 h"
+   ],
+   [
+    "Mercredi",
+    "9 h 30 – 12 h · 14 h – 19 h"
+   ],
+   [
+    "Samedi",
+    "9 h 30 – 12 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Vos tarifs et vos horaires affichés",
+  "Vos 458 avis Google mis en avant, au lieu d'un simple lien",
+  "Un seul numéro, le même que sur Google",
+  "Fautes corrigées dans les actualités (« Réusltats », « félicitions »)",
+  "Une pré-inscription en trois champs"
+ ],
+ "theme": "light",
+ "cta": "Me pré-inscrire",
+ "cta_court": "Pré-inscription",
+ "devis_titre": "Votre pré-inscription",
+ "note": "4,8/5",
+ "note_detail": "458 avis Google",
+ "avis_intro": "458 avis à 4,8 : rapidité, pédagogie et accueil reviennent partout.",
+ "chiffres": [
+  {
+   "n": "1962",
+   "t": "année de création"
+  },
+  {
+   "n": "458",
+   "t": "avis Google, 4,8 de moyenne"
+  }
+ ],
+ "villes": [
+  "Le Havre",
+  "Sainte-Adresse",
+  "Octeville-sur-Mer",
+  "Fontaine-la-Mallet"
+ ]
+}

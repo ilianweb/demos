@@ -1,0 +1,135 @@
+{
+ "slug": "alain-gesbert-demenagements",
+ "mode": "apercu",
+ "site_actuel": "https://www.alaingesbertdemenagements.com/",
+ "nom": "Alain Gesbert Déménagements",
+ "nom_court": "Alain Gesbert",
+ "baseline": "Déménagement · Angers",
+ "ville": "Angers",
+ "titre_page": "Déménagement à Angers",
+ "accent": "#1E4E8C",
+ "devis": "demenagement",
+ "avis": true,
+ "hero_etiquette": "Angers et Maine-et-Loire · depuis 1966",
+ "titre": [
+  "Déménager",
+  "depuis Angers,",
+  "depuis 1966."
+ ],
+ "accroche": "Une maison angevine qui déménage particuliers et entreprises, en Maine-et-Loire, partout en France et dans les pays frontaliers.",
+ "faits": [
+  {
+   "t": "Depuis 1966",
+   "icone": "horloge"
+  },
+  {
+   "t": "Devis gratuit",
+   "icone": "euro"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Déménagement de particuliers",
+   "d": "Des formules sur mesure, selon votre volume et votre budget.",
+   "icone": "camion"
+  },
+  {
+   "t": "Entreprises et archives",
+   "d": "Transfert de bureaux et d'archives, organisé avec vous.",
+   "icone": "personnes"
+  },
+  {
+   "t": "Location de monte-meubles",
+   "d": "Pour les étages et les accès difficiles.",
+   "icone": "outil"
+  },
+  {
+   "t": "Garde-meubles en box sécurisé",
+   "d": "À Chemillé-en-Anjou, pour quelques semaines ou plus.",
+   "icone": "cle"
+  },
+  {
+   "t": "Fournitures de déménagement",
+   "d": "Cartons et protections pour préparer vos affaires.",
+   "icone": "carton"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Date changée après signature, sans difficulté",
+   "icone": "etoile"
+  },
+  {
+   "t": "Meubles protégés, tout arrivé en parfait état",
+   "icone": "horloge"
+  },
+  {
+   "t": "Recommandés par des agences immobilières",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Une équipe ponctuelle et rassurante",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone, en deux minutes."
+  },
+  {
+   "t": "On fixe le volume et la date",
+   "d": "Visite ou estimation à distance, prix clair avant le jour J."
+  },
+  {
+   "t": "On déménage, vous vous installez",
+   "d": "Protection, transport, remontage si besoin."
+  }
+ ],
+ "contact": {
+  "tel": "02 41 43 93 20",
+  "email": "alaingesbertdemenagements@gmail.com",
+  "adresse": "246 avenue Pasteur, 49100 Angers",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "8 h 30 – 12 h 30 · 14 h – 17 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Votre numéro écrit en clair en haut de chaque écran, plus seulement derrière un bouton",
+  "Un formulaire de devis directement sur l'accueil",
+  "Votre note Google (4,9/5 sur 86 avis) visible dès l'ouverture",
+  "Les blocs du modèle d'origine retirés (« SHOP NOW », liens vers « # »)",
+  "Une animation 3D à vos couleurs, légère sur téléphone"
+ ],
+ "theme": "light",
+ "cta": "Demander un devis gratuit",
+ "cta_court": "Devis gratuit",
+ "devis_titre": "Votre devis gratuit",
+ "note": "4,9/5",
+ "note_detail": "86 avis Google",
+ "avis_intro": "Meubles protégés, équipe ponctuelle, date modifiable sans souci : vos clients le racontent sur Google.",
+ "chiffres": [
+  {
+   "n": "1966",
+   "t": "année de création"
+  },
+  {
+   "n": "86",
+   "t": "avis Google, 4,9 de moyenne"
+  }
+ ],
+ "villes": [
+  "Angers",
+  "Maine-et-Loire",
+  "Liaisons Île-de-France et Sud",
+  "Toute la France",
+  "Pays frontaliers"
+ ]
+}

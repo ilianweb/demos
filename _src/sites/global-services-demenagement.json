@@ -1,0 +1,135 @@
+{
+ "slug": "global-services-demenagement",
+ "mode": "apercu",
+ "site_actuel": "https://gsd-france.fr/",
+ "nom": "Global Services Déménagement",
+ "nom_court": "GSD",
+ "baseline": "Déménagement · Limoges",
+ "ville": "Limoges",
+ "titre_page": "Déménagement à Limoges",
+ "accent": "#1C6E8C",
+ "devis": "demenagement",
+ "avis": true,
+ "hero_etiquette": "Limoges · France et Europe",
+ "titre": [
+  "Déménagez",
+  "depuis Limoges,",
+  "jusqu'en Europe."
+ ],
+ "accroche": "Déménagement complet ou location accompagnée, débarras, nettoyage : à Limoges, dans tout le Centre-Ouest, en France et en Europe.",
+ "faits": [
+  {
+   "t": "Tarif spécial étudiants",
+   "icone": "euro"
+  },
+  {
+   "t": "Devis gratuit",
+   "icone": "check"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Déménagement complet",
+   "d": "On s'occupe de tout, de l'emballage à la livraison.",
+   "icone": "camion"
+  },
+  {
+   "t": "Location accompagnée",
+   "d": "Le camion avec l'aide de nos déménageurs.",
+   "icone": "cle"
+  },
+  {
+   "t": "Débarras",
+   "d": "On vide, on trie, on évacue.",
+   "icone": "carton"
+  },
+  {
+   "t": "Nettoyage et remise en état",
+   "d": "Le logement rendu propre pour l'état des lieux.",
+   "icone": "brillant"
+  },
+  {
+   "t": "Fournitures de déménagement",
+   "d": "Cartons et protections en magasin.",
+   "icone": "outil"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Déménagements vers l'Espagne gérés de bout en bout",
+   "icone": "etoile"
+  },
+  {
+   "t": "Un créneau trouvé vite, même en urgence",
+   "icone": "horloge"
+  },
+  {
+   "t": "Aucune casse",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Une équipe soudée et souriante",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone, en deux minutes."
+  },
+  {
+   "t": "On fixe le volume et la date",
+   "d": "Visite ou estimation à distance, prix clair avant le jour J."
+  },
+  {
+   "t": "On déménage, vous vous installez",
+   "d": "Protection, transport, remontage si besoin."
+  }
+ ],
+ "contact": {
+  "tel": "06 71 69 61 51",
+  "email": "contact.gsd.france@gmail.com",
+  "adresse": "36 rue François Chénieux, 87000 Limoges",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "9 h – 19 h"
+   ],
+   [
+    "Samedi",
+    "9 h – 18 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Un bandeau cookies propre (plus de « {vendor_count} » ni de libellés en double)",
+  "Vos meilleurs avis mis en avant, et le bon nombre d'avis Google",
+  "Accents corrigés (« Déménagez », « Actualités », « Étudiants »)",
+  "Mentions de modèle retirées, copyright affiché une seule fois",
+  "Un devis directement sur l'accueil"
+ ],
+ "theme": "light",
+ "cta": "Demander un devis gratuit",
+ "cta_court": "Devis gratuit",
+ "devis_titre": "Votre devis gratuit",
+ "note": "4,5/5",
+ "note_detail": "56 avis Google",
+ "avis_intro": "Hervé cité jusqu'en Espagne, des créneaux trouvés en urgence, aucune casse.",
+ "chiffres": [
+  {
+   "n": "56",
+   "t": "avis Google, 4,5 de moyenne"
+  }
+ ],
+ "villes": [
+  "Limoges",
+  "Haute-Vienne",
+  "Charente, Corrèze, Creuse, Dordogne, Vienne",
+  "Toute la France",
+  "Espagne, Italie, Suisse, Belgique"
+ ]
+}

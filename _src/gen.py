@@ -39,6 +39,7 @@ P = {
     "outil": '<path d="M14.5 4.5a4.5 4.5 0 0 0 4.9 6l-8.6 8.6a2 2 0 0 1-2.9-2.9l8.6-8.6a4.5 4.5 0 0 0-2-3.1z"/>',
     "personnes": '<circle cx="9" cy="8" r="3.2"/><path d="M3 19.5c.5-3.5 3-5.5 6-5.5s5.5 2 6 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c2.6.2 4.4 2 4.8 5.3"/>',
     "graphique": '<path d="M4 19.5h16M6.5 16V11M11 16V6.5M15.5 16v-7M20 16v-3"/>',
+    "haltere": '<path d="M2.5 12h19M5.5 8v8M8.5 6.5v11M15.5 6.5v11M18.5 8v8"/>',
     "permis": '<rect x="3" y="5.5" width="18" height="13" rx="2"/><circle cx="8.5" cy="11" r="2"/><path d="M5.8 15.5c.5-1.5 1.5-2.2 2.7-2.2s2.2.7 2.7 2.2M13.5 10h5M13.5 13.5h4"/>',
 }
 
@@ -108,6 +109,7 @@ SHAPES = {  # liste des formes (8 max) puis index : hero, services, récit, enga
     "auto-ecole": {"list": "volant,voiture,route,permis,bouclier,star,repere,valide", "hero": 0, "svc": 1, "seq": "0,2,3", "eng": 4, "avis": 5, "zone": 6, "devis": 7},
     "conciergerie": {"list": "cle,maison,phone,bars,bouclier,star,repere,valide", "hero": 0, "svc": 1, "seq": "2,0,3", "eng": 4, "avis": 5, "zone": 6, "devis": 7},
     "immobilier": {"list": "maison,cle,immeuble,phone,bouclier,star,repere,valide", "hero": 0, "svc": 2, "seq": "3,1,0", "eng": 4, "avis": 5, "zone": 6, "devis": 7},
+    "sport": {"list": "haltere,chrono,phone,bars,bouclier,star,repere,valide", "hero": 0, "svc": 1, "seq": "2,1,3", "eng": 4, "avis": 5, "zone": 6, "devis": 7},
     "general": {"list": "globe,phone,star,bars,bouclier,repere,valide", "hero": 0, "svc": 3, "seq": "1,3,6", "eng": 4, "avis": 2, "zone": 5, "devis": 6},
 }
 
@@ -129,6 +131,8 @@ FORMS = {
                      ("Déjà en location courte durée ?", "select", "deja", ["Oui", "Non, pas encore"])],
     "immobilier": [("Votre projet", "select", "projet", ["Vendre", "Acheter", "Louer", "Faire estimer mon bien"]),
                    ("Ville", "text", "ville", None)],
+    "sport": [("Votre objectif", "select", "objectif", ["Perdre du poids", "Prendre du muscle", "Remise en forme", "Préparation sportive", "Autre"]),
+              ("Créneau préféré", "select", "creneau", ["Matin", "Midi", "Soir", "Week-end"])],
     "general": [("Votre demande", "textarea", "demande", None)],
 }
 

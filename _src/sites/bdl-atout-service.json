@@ -1,0 +1,141 @@
+{
+ "slug": "bdl-atout-service",
+ "mode": "apercu",
+ "site_actuel": "https://www.bdl-atoutservice.com/",
+ "nom": "BDL-Atout Service",
+ "nom_court": "BDL-Atout Service",
+ "baseline": "Déménagement et transport · Angers",
+ "ville": "Angers",
+ "titre_page": "Déménagement et transport à Angers",
+ "accent": "#E07A1F",
+ "devis": "demenagement",
+ "avis": true,
+ "hero_etiquette": "Angers et tout l'Ouest · depuis 2014",
+ "titre": [
+  "Déménagement,",
+  "transport, livraison.",
+  "Clé en main."
+ ],
+ "accroche": "Déménagement, transport tout gabarit, retrait en magasin et livraison, monte-meuble : à Angers, dans l'Ouest et partout en France.",
+ "faits": [
+  {
+   "t": "Intervention dans l'heure si urgent",
+   "icone": "horloge"
+  },
+  {
+   "t": "Devis gratuit",
+   "icone": "euro"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Déménagement",
+   "d": "Particuliers et pros, du studio à la maison.",
+   "icone": "camion"
+  },
+  {
+   "t": "Transport et livraison",
+   "d": "Tout gabarit, retrait en magasin et livraison chez vous.",
+   "icone": "carton"
+  },
+  {
+   "t": "Monte-meuble",
+   "d": "Pour descendre meubles et cartons sans passer par l'escalier.",
+   "icone": "outil"
+  },
+  {
+   "t": "Emballage sur mesure",
+   "d": "Protection anti-casse adaptée à chaque objet.",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Véhicule avec chauffeur",
+   "d": "Vous avez le volume, on fournit le camion et le chauffeur.",
+   "icone": "cle"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Une équipe ponctuelle et soigneuse",
+   "icone": "etoile"
+  },
+  {
+   "t": "Le monte-meuble, très apprécié",
+   "icone": "horloge"
+  },
+  {
+   "t": "Un déménagement clé en main",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Facile à organiser",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone, en deux minutes."
+  },
+  {
+   "t": "On fixe le volume et la date",
+   "d": "Visite ou estimation à distance, prix clair avant le jour J."
+  },
+  {
+   "t": "On déménage, vous vous installez",
+   "d": "Protection, transport, remontage si besoin."
+  }
+ ],
+ "contact": {
+  "tel": "06 88 13 35 10",
+  "email": "contact@bdl-atoutservice.com",
+  "adresse": "23 bis rue du Roussillon, 49100 Angers",
+  "horaires": [
+   [
+    "Lundi – samedi",
+    "8 h – 20 h"
+   ],
+   [
+    "Urgence",
+    "7 j/7, intervention dans l'heure possible"
+   ]
+  ]
+ },
+ "changements": [
+  "Un vrai formulaire de devis sur la page, à la place du lien vers un formulaire externe",
+  "Votre e-mail et votre numéro visibles sur l'accueil (l'e-mail n'est aujourd'hui que dans les mentions légales)",
+  "Un seul nom de marque, partout le même",
+  "Vos 337 avis Google mis en avant dès l'ouverture",
+  "Fautes corrigées sur la page Services"
+ ],
+ "theme": "light",
+ "cta": "Demander un devis gratuit",
+ "cta_court": "Devis gratuit",
+ "devis_titre": "Votre devis gratuit",
+ "note": "4,9/5",
+ "note_detail": "337 avis Google",
+ "avis_intro": "337 avis à 4,9 : ponctualité, soin et monte-meuble reviennent sans cesse.",
+ "chiffres": [
+  {
+   "n": "2014",
+   "t": "année de création"
+  },
+  {
+   "n": "337",
+   "t": "avis Google, 4,9 de moyenne"
+  }
+ ],
+ "villes": [
+  "Angers",
+  "Avrillé",
+  "Beaucouzé",
+  "Cholet",
+  "Saumur",
+  "Tout l'Ouest",
+  "Toute la France"
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "slug": "bardon-demenagements",
+ "mode": "apercu",
+ "site_actuel": "https://bardon-demenagements.fr/",
+ "nom": "Bardon Déménagements",
+ "nom_court": "Bardon",
+ "baseline": "Déménagement · Limoges",
+ "ville": "Limoges",
+ "titre_page": "Déménagement à Limoges",
+ "accent": "#8C2F2F",
+ "devis": "demenagement",
+ "avis": true,
+ "hero_etiquette": "Limoges, Haute-Vienne et Creuse · depuis 1850",
+ "titre": [
+  "Déménager",
+  "avec une maison",
+  "de Limoges."
+ ],
+ "accroche": "Particuliers et entreprises, Haute-Vienne et Creuse, toute la France et l'Europe : déménagement, stockage et monte-meuble.",
+ "faits": [
+  {
+   "t": "Maison fondée en 1850",
+   "icone": "horloge"
+  },
+  {
+   "t": "Devis gratuit",
+   "icone": "euro"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Déménagement",
+   "d": "Particuliers, en Limousin, en France et en Europe.",
+   "icone": "camion"
+  },
+  {
+   "t": "Transfert d'entreprises",
+   "d": "Bureaux et locaux professionnels, organisés avec vous.",
+   "icone": "personnes"
+  },
+  {
+   "t": "Stockage pour professionnels",
+   "d": "Des espaces sécurisés pour vos stocks et archives.",
+   "icone": "cle"
+  },
+  {
+   "t": "Garde-meuble",
+   "d": "Vos affaires à l'abri entre deux logements.",
+   "icone": "carton"
+  },
+  {
+   "t": "Location de monte-meuble",
+   "d": "Pour les étages et les accès difficiles.",
+   "icone": "outil"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Une équipe efficace, même avec des meubles très lourds",
+   "icone": "etoile"
+  },
+  {
+   "t": "Des clients qui reviennent",
+   "icone": "horloge"
+  },
+  {
+   "t": "Des solutions rapides aux imprévus",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Un garde-meubles bien géré",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone, en deux minutes."
+  },
+  {
+   "t": "On fixe le volume et la date",
+   "d": "Visite ou estimation à distance, prix clair avant le jour J."
+  },
+  {
+   "t": "On déménage, vous vous installez",
+   "d": "Protection, transport, remontage si besoin."
+  }
+ ],
+ "contact": {
+  "tel": "05 55 38 19 26",
+  "email": "contact@bardon-demenagements.fr",
+  "adresse": "16 rue d'Aguesseau, 87000 Limoges",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "8 h 30 – 12 h · 13 h 30 – 18 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Les liens « espaces de stockage » et « monte-meubles » qui mènent enfin quelque part (ils pointent aujourd'hui vers « #ne »)",
+  "Une seule histoire de la maison : 1850, dite une fois, clairement",
+  "Le bandeau cookies en français",
+  "Vos avis clients affichés, pas seulement la note",
+  "Un devis directement sur l'accueil, numéro en haut de chaque écran"
+ ],
+ "theme": "light",
+ "cta": "Demander un devis gratuit",
+ "cta_court": "Devis gratuit",
+ "devis_titre": "Votre devis gratuit",
+ "note": "4,8/5",
+ "note_detail": "141 avis Google",
+ "avis_intro": "Équipe efficace, clients fidèles, imprévus réglés vite : vos 141 avis le disent.",
+ "chiffres": [
+  {
+   "n": "1850",
+   "t": "année de création"
+  },
+  {
+   "n": "141",
+   "t": "avis Google, 4,8 de moyenne"
+  }
+ ],
+ "villes": [
+  "Limoges",
+  "Haute-Vienne",
+  "Creuse",
+  "Toute la France",
+  "Espagne, Portugal, Belgique, Suisse, Italie, Allemagne"
+ ]
+}

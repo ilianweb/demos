@@ -1,0 +1,137 @@
+{
+ "slug": "j2m-demenagement",
+ "mode": "apercu",
+ "site_actuel": "https://j2m-demenagement.fr/",
+ "nom": "J2M Déménagement",
+ "nom_court": "J2M",
+ "baseline": "Déménagement · Le Mans",
+ "ville": "Le Mans",
+ "titre_page": "Déménagement à Le Mans",
+ "accent": "#2D6CDF",
+ "devis": "demenagement",
+ "avis": true,
+ "hero_etiquette": "Sarthe · Le Mans, La Flèche, Sablé",
+ "titre": [
+  "Le déménagement",
+  "en Sarthe,",
+  "en famille."
+ ],
+ "accroche": "Mathilde et Jérôme déménagent particuliers et entreprises dans toute la Sarthe, et jusqu'à Tours, Nantes et Rennes.",
+ "faits": [
+  {
+   "t": "Entreprise familiale",
+   "icone": "personnes"
+  },
+  {
+   "t": "Devis gratuit",
+   "icone": "euro"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Déménagement de particuliers",
+   "d": "Du studio à la maison, meubles protégés sous couvertures.",
+   "icone": "camion"
+  },
+  {
+   "t": "Déménagement d'entreprise",
+   "d": "Bureaux et locaux, organisés avec vous.",
+   "icone": "personnes"
+  },
+  {
+   "t": "Garde-meubles",
+   "d": "Vos affaires à l'abri entre deux logements.",
+   "icone": "cle"
+  },
+  {
+   "t": "Location de monte-meubles",
+   "d": "Pour les étages et les accès difficiles.",
+   "icone": "outil"
+  },
+  {
+   "t": "Piano et billard",
+   "d": "Les objets lourds et fragiles, déplacés par des pros.",
+   "icone": "carton"
+  }
+ ],
+ "engagements_titre": "Ce que disent vos clients",
+ "engagements_intro": "Relevé dans vos avis Google.",
+ "engagements": [
+  {
+   "t": "Des gérants réactifs, une ambiance familiale",
+   "icone": "etoile"
+  },
+  {
+   "t": "Des clients qui reviennent, déménagement après déménagement",
+   "icone": "horloge"
+  },
+  {
+   "t": "Des tarifs jugés raisonnables",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Rien de cassé, cartons et scotch fournis",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone, en deux minutes."
+  },
+  {
+   "t": "On fixe le volume et la date",
+   "d": "Visite ou estimation à distance, prix clair avant le jour J."
+  },
+  {
+   "t": "On déménage, vous vous installez",
+   "d": "Protection, transport, remontage si besoin."
+  }
+ ],
+ "contact": {
+  "tel": "02 43 38 01 44",
+  "email": "j2mdemenagement@gmail.com",
+  "adresse": "3 rue de La Faigne, 72360 Mayet",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "9 h – 12 h · 13 h 30 – 17 h 30"
+   ],
+   [
+    "Samedi",
+    "9 h – 12 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Une page qui parle de la Sarthe, plus de « Déménageur près de Région parisienne »",
+  "Fautes corrigées (« entrerprise », « Enterprise »)",
+  "Le lien e-mail du pied de page réparé",
+  "Vos avis Google et vos prénoms mis en avant",
+  "Un devis directement sur l'accueil"
+ ],
+ "theme": "light",
+ "cta": "Demander un devis gratuit",
+ "cta_court": "Devis gratuit",
+ "devis_titre": "Votre devis gratuit",
+ "note": "4,8/5",
+ "note_detail": "49 avis Google",
+ "avis_intro": "Vos clients citent Mathilde et Jérôme par leur prénom, et reviennent.",
+ "chiffres": [
+  {
+   "n": "49",
+   "t": "avis Google, 4,8 de moyenne"
+  }
+ ],
+ "villes": [
+  "Le Mans",
+  "La Flèche",
+  "Sablé-sur-Sarthe",
+  "La Ferté-Bernard",
+  "Allonnes",
+  "Arnage",
+  "Tours, Nantes, Rennes"
+ ]
+}
