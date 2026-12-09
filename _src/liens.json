@@ -1,0 +1,21 @@
+{
+ "chemin": "envoi-w8njshm6",
+ "mon_site": "https://demos.5zv44jkgf8.workers.dev",
+ "base": "https://demos.5zv44jkgf8.workers.dev/pour/",
+ "lots": [
+  {
+   "titre": "Lot 1",
+   "etat": "envoye",
+   "date": "Envoyé le 09/12, relance le 12/12",
+   "prospects": [
+    {"nom": "La Fourmi Rose", "slug": "la-fourmi-rose", "email": "demenagementlafourmirose@gmail.com"},
+    {"nom": "TDS Déménagement", "slug": "tds-demenagement", "email": "contact@tds-toulouse.fr"},
+    {"nom": "Médard Déménagements", "slug": "medard-demenagements", "email": "secretariat@demenagements-nantes.fr"},
+    {"nom": "Nice Renting", "slug": "nice-renting", "email": "contact@nice-renting.com"},
+    {"nom": "Conciergerie Tête d'Or", "slug": "conciergerie-tete-dor", "email": "contact@conciergerietetedor.fr"},
+    {"nom": "Lively Déménagement", "slug": "lively-demenagement", "email": "lively.demenagement@gmail.com"},
+    {"nom": "Auto-école des Brotteaux", "slug": "auto-ecole-des-brotteaux", "email": "autoecoledesbrotteaux@orange.fr"}
+   ]
+  }
+ ]
+}
