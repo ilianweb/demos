@@ -5,8 +5,8 @@
  "lots": [
   {
    "titre": "Lot 2 · paquet 1",
-   "etat": "a_envoyer",
-   "date": "Préparé le 09/12",
+   "etat": "envoye",
+   "date": "Envoyé le 09/12, relance le 12/12",
    "prospects": [
     {
      "nom": "Alain Gesbert Déménagements",
@@ -56,8 +56,8 @@
   },
   {
    "titre": "Lot 2 · paquet 2",
-   "etat": "a_envoyer",
-   "date": "Préparé le 09/12",
+   "etat": "envoye",
+   "date": "Envoyé le 09/12, relance le 12/12",
    "prospects": [
     {
      "nom": "C.S.T. Les Déménageurs de père en fils",
@@ -111,8 +111,8 @@
   },
   {
    "titre": "Lot 2 · paquet 3",
-   "etat": "a_envoyer",
-   "date": "Préparé le 09/12",
+   "etat": "envoye",
+   "date": "Envoyé le 09/12, relance le 12/12",
    "prospects": [
     {
      "nom": "Sejourneur",
