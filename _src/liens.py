@@ -19,7 +19,7 @@ out.mkdir(exist_ok=True)
 COPY = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>'
 
 
-SIGNATURE = ("\n\nIlian Sinseau, Ilian Web Express\n06 65 47 09 93 · "
+SIGNATURE = ("Ilian Sinseau, Ilian Web Express\n06 65 47 09 93 · "
              + cfg["mon_site"] + " · Instagram @ilianwebexpress")
 
 
@@ -27,7 +27,7 @@ def carte(p, lot):
     url = cfg["base"] + p["slug"] + "/"
     return f'''<li class="card" data-id="{e(p["slug"])}">
   <div class="top"><span class="nom">{e(p["nom"])}</span><a class="voir" href="{e(url)}" target="_blank" rel="noopener">Voir</a></div>
-  <button class="btn copy" type="button" data-url="{e(url + SIGNATURE)}">{COPY}<span>Copier lien + signature</span></button>
+  <button class="btn copy" type="button" data-url="{e(url)}">{COPY}<span>Copier le lien</span></button>
   <button class="reset" type="button">Remettre à envoyer</button>
 </li>'''
 
@@ -101,10 +101,10 @@ h1{{font-stretch:125%;font-weight:800;font-size:2rem;letter-spacing:-.03em;line-
 <body>
 <main>
 <h1>Envoi des mails</h1>
-<p class="how">Ouvre le brouillon dans Gmail. Ici, touche <b>Copier</b>. Dans Gmail, touche deux fois <b>LIEN</b> (ou <b>SITE</b>) puis <b>Coller</b>.</p>
+<p class="how">Ouvre le brouillon dans Gmail. Ici, touche <b>Copier le lien</b>, puis dans Gmail touche deux fois la ligne « COLLER ICI » et <b>Coller</b>. Fais pareil avec <b>Ma signature</b> sous « Ilian ».</p>
 <div class="mine">
-  <span class="lbl"><span class="t">Mon site</span><span class="s">pour remplacer SITE</span></span>
-  <button class="btn copy" type="button" data-url="{e(cfg["mon_site"])}" data-keep>{COPY}<span>Copier</span></button>
+  <span class="lbl"><span class="t">Ma signature</span><span class="s">à coller sous « Ilian »</span></span>
+  <button class="btn copy" type="button" data-url="{e(SIGNATURE)}" data-keep>{COPY}<span>Copier</span></button>
 </div>
 {"".join(sections) if any(l["etat"] == "a_envoyer" for l in cfg["lots"]) else '<p class="empty">Aucun lot à envoyer pour l’instant. Le prochain apparaîtra ici.</p>' + "".join(sections)}
 </main>
