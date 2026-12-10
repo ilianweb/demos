@@ -1,0 +1,140 @@
+{
+ "slug": "celtic-school-rennes",
+ "mode": "apercu",
+ "site_actuel": "https://celtic-school.fr/",
+ "nom": "Celtic School",
+ "nom_court": "Celtic School",
+ "baseline": "Auto-école · Rennes",
+ "ville": "Rennes",
+ "titre_page": "Auto-école à Rennes",
+ "accent": "#0E7490",
+ "devis": "auto-ecole",
+ "avis": true,
+ "hero_etiquette": "Rennes Patton · permis B, accéléré, boîte auto",
+ "titre": [
+  "Votre permis",
+  "à Rennes,",
+  "à votre rythme."
+ ],
+ "accroche": "Permis B, conduite accompagnée, permis accéléré en 2 semaines et boîte automatique, financement CPF possible.",
+ "faits": [
+  {
+   "t": "Plus de 10 ans d'expérience",
+   "icone": "horloge"
+  },
+  {
+   "t": "Finançable CPF",
+   "icone": "euro"
+  }
+ ],
+ "services_titre": "Nos formations",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Permis B",
+   "d": "Forfait 20 h, 1 400 €.",
+   "icone": "volant"
+  },
+  {
+   "t": "Conduite accompagnée",
+   "d": "Dès 15 ans, 1 700 €.",
+   "icone": "voiture"
+  },
+  {
+   "t": "Permis accéléré",
+   "d": "30 h sur 2 semaines, 2 300 €.",
+   "icone": "calendrier"
+  },
+  {
+   "t": "Boîte automatique",
+   "d": "Forfait 13 h, 1 150 €.",
+   "icone": "check"
+  },
+  {
+   "t": "Code de la route",
+   "d": "Dès 140 €.",
+   "icone": "permis"
+  }
+ ],
+ "engagements_titre": "Ce qui nous distingue",
+ "engagements_intro": "Tiré de votre site actuel.",
+ "engagements": [
+  {
+   "t": "Certifiée Qualiopi",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Finançable CPF",
+   "icone": "euro"
+  },
+  {
+   "t": "Paiement en 3 fois sans frais",
+   "icone": "euro"
+  },
+  {
+   "t": "Leçons dès 7 h 30",
+   "icone": "horloge"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous vous pré-inscrivez",
+   "d": "Trois champs, on vous rappelle."
+  },
+  {
+   "t": "On choisit la formule ensemble",
+   "d": "Selon votre niveau, votre budget et vos disponibilités."
+  },
+  {
+   "t": "Code, conduite, permis",
+   "d": "Avec un moniteur qui vous suit jusqu'à l'examen."
+  }
+ ],
+ "contact": {
+  "tel": "02 99 63 90 06",
+  "email": "contact@celtic-school.fr",
+  "adresse": "181 avenue Général Patton, 35700 Rennes",
+  "horaires": [
+   [
+    "Lun – mer",
+    "8 h – 13 h · 14 h – 19 h"
+   ],
+   [
+    "Jeudi",
+    "8 h – 11 h 30 · 14 h – 19 h"
+   ],
+   [
+    "Vendredi",
+    "8 h – 13 h · 14 h – 17 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Les compteurs de l'accueil corrigés (ils affichent « 0 ans » et « 0/5 »)",
+  "Le lien de l'adresse qui mène à la carte",
+  "Vos 353 avis Google mis en avant",
+  "Vos tarifs bien visibles",
+  "Une pré-inscription en trois champs"
+ ],
+ "theme": "light",
+ "cta": "Me pré-inscrire",
+ "cta_court": "Pré-inscription",
+ "devis_titre": "Votre pré-inscription",
+ "note": "4,7/5",
+ "note_detail": "353 avis Google",
+ "avis_intro": "353 avis à 4,7 sur Google : vos élèves vous recommandent.",
+ "chiffres": [
+  {
+   "n": "10+",
+   "t": "ans d'expérience"
+  },
+  {
+   "n": "353",
+   "t": "avis Google, 4,7 de moyenne"
+  }
+ ],
+ "villes": [
+  "Rennes",
+  "Avenue Général Patton"
+ ]
+}

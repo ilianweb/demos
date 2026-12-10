@@ -1,0 +1,141 @@
+{
+ "slug": "rapid-demenagement-montpellier",
+ "mode": "apercu",
+ "site_actuel": "https://www.rapiddemenagement.com/",
+ "nom": "Rapid'Déménagement",
+ "nom_court": "Rapid'Déménagement",
+ "baseline": "Déménagement · Montpellier",
+ "ville": "Montpellier",
+ "titre_page": "Déménagement à Montpellier",
+ "accent": "#D7263D",
+ "devis": "demenagement",
+ "avis": true,
+ "hero_etiquette": "Montpellier et Occitanie · depuis 1972",
+ "titre": [
+  "Une entreprise",
+  "familiale",
+  "depuis 1972."
+ ],
+ "accroche": "Déménagements de particuliers et d'entreprises, trois formules, garde-meuble et location de monte-meubles.",
+ "faits": [
+  {
+   "t": "Depuis 1972",
+   "icone": "horloge"
+  },
+  {
+   "t": "Devis gratuit sur place",
+   "icone": "check"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Particuliers",
+   "d": "Emballage, transport, installation.",
+   "icone": "camion"
+  },
+  {
+   "t": "Entreprises",
+   "d": "Transferts de locaux.",
+   "icone": "maison"
+  },
+  {
+   "t": "Garde-meuble",
+   "d": "Stockage de vos affaires.",
+   "icone": "cle"
+  },
+  {
+   "t": "Monte-meuble",
+   "d": "En location.",
+   "icone": "outil"
+  },
+  {
+   "t": "Remorque-fourgon",
+   "d": "En location.",
+   "icone": "camion"
+  }
+ ],
+ "engagements_titre": "Ce qui nous distingue",
+ "engagements_intro": "Tiré de votre site actuel.",
+ "engagements": [
+  {
+   "t": "Plus de 50 ans d'expérience",
+   "icone": "horloge"
+  },
+  {
+   "t": "Entreprise familiale",
+   "icone": "personnes"
+  },
+  {
+   "t": "Inscrit au registre des transports",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Devis gratuit avec visite",
+   "icone": "check"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone, en deux minutes."
+  },
+  {
+   "t": "On fixe le volume et la date",
+   "d": "Visite ou estimation à distance, prix clair avant le jour J."
+  },
+  {
+   "t": "On déménage, vous vous installez",
+   "d": "Protection, transport, remontage si besoin."
+  }
+ ],
+ "contact": {
+  "tel": "04 67 47 33 23",
+  "email": "rapiddemenagement@gmail.com",
+  "adresse": "30 rue Mas de Lemasson, 34070 Montpellier",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "7 h 30 – 19 h"
+   ],
+   [
+    "Samedi",
+    "9 h – 12 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Le lien « actualités » qui mène à une vraie page",
+  "Le champ « Nouveau champ » retiré du formulaire",
+  "Le lien des avis affiché proprement",
+  "Vos 112 avis Google mis en avant",
+  "Un devis directement sur l'accueil"
+ ],
+ "theme": "light",
+ "cta": "Demander un devis gratuit",
+ "cta_court": "Devis gratuit",
+ "devis_titre": "Votre devis gratuit",
+ "note": "5,0/5",
+ "note_detail": "112 avis Google",
+ "avis_intro": "112 avis à 5,0 sur Google : la preuve que vos clients vous recommandent.",
+ "chiffres": [
+  {
+   "n": "1972",
+   "t": "année de création"
+  },
+  {
+   "n": "112",
+   "t": "avis Google, 5,0 de moyenne"
+  }
+ ],
+ "villes": [
+  "Montpellier",
+  "Lunel",
+  "Sète",
+  "La Grande-Motte",
+  "Castelnau-le-Lez",
+  "Saint-Jean-de-Védas",
+  "France"
+ ]
+}

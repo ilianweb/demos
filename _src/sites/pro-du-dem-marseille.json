@@ -1,0 +1,133 @@
+{
+ "slug": "pro-du-dem-marseille",
+ "mode": "apercu",
+ "site_actuel": "https://www.produdem.fr/",
+ "nom": "PRO-DU-DEM",
+ "nom_court": "PRO-DU-DEM",
+ "baseline": "Déménagement · Marseille",
+ "ville": "Marseille",
+ "titre_page": "Déménagement à Marseille",
+ "accent": "#C8102E",
+ "devis": "demenagement",
+ "avis": true,
+ "hero_etiquette": "Marseille · trois générations",
+ "titre": [
+  "Déménager",
+  "en famille,",
+  "depuis 2007."
+ ],
+ "accroche": "Entreprise familiale marseillaise : déménagement toute distance, charges lourdes, monte-meuble et garde-meuble.",
+ "faits": [
+  {
+   "t": "Trois générations",
+   "icone": "personnes"
+  },
+  {
+   "t": "Visite technique gratuite",
+   "icone": "check"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Déménagement",
+   "d": "Toute distance, particuliers et professionnels.",
+   "icone": "camion"
+  },
+  {
+   "t": "Charges lourdes",
+   "d": "Pianos, coffres-forts.",
+   "icone": "outil"
+  },
+  {
+   "t": "Monte-meuble",
+   "d": "En location.",
+   "icone": "outil"
+  },
+  {
+   "t": "Garde-meuble",
+   "d": "Stockage.",
+   "icone": "cle"
+  },
+  {
+   "t": "Matériel",
+   "d": "Vente de cartons et accessoires.",
+   "icone": "carton"
+  }
+ ],
+ "engagements_titre": "Ce qui nous distingue",
+ "engagements_intro": "Tiré de votre site actuel.",
+ "engagements": [
+  {
+   "t": "Entreprise familiale marseillaise",
+   "icone": "personnes"
+  },
+  {
+   "t": "Depuis 2007",
+   "icone": "horloge"
+  },
+  {
+   "t": "Visite technique sans engagement",
+   "icone": "check"
+  },
+  {
+   "t": "Toute la France et frontaliers",
+   "icone": "fleche"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone, en deux minutes."
+  },
+  {
+   "t": "On fixe le volume et la date",
+   "d": "Visite ou estimation à distance, prix clair avant le jour J."
+  },
+  {
+   "t": "On déménage, vous vous installez",
+   "d": "Protection, transport, remontage si besoin."
+  }
+ ],
+ "contact": {
+  "tel": "04 91 79 56 65",
+  "email": "contact@produdem.fr",
+  "adresse": "3 boulevard de l'Octroi, 13010 Marseille",
+  "horaires": [
+   [
+    "Contact",
+    "Sur rendez-vous"
+   ]
+  ]
+ },
+ "changements": [
+  "Un seul nom : PRO-DU-DEM",
+  "Un en-tête et un menu qui n'apparaissent qu'une fois",
+  "Le zoom du téléphone débloqué",
+  "Vos 478 avis Google mis en avant",
+  "Un devis directement sur l'accueil"
+ ],
+ "theme": "light",
+ "cta": "Demander un devis gratuit",
+ "cta_court": "Devis gratuit",
+ "devis_titre": "Votre devis gratuit",
+ "note": "4,9/5",
+ "note_detail": "478 avis Google",
+ "avis_intro": "478 avis à 4,9 sur Google : la preuve que vos clients vous recommandent.",
+ "chiffres": [
+  {
+   "n": "2007",
+   "t": "année de création"
+  },
+  {
+   "n": "478",
+   "t": "avis Google, 4,9 de moyenne"
+  }
+ ],
+ "villes": [
+  "Marseille",
+  "Bouches-du-Rhône",
+  "France"
+ ]
+}

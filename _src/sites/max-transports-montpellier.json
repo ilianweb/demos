@@ -1,0 +1,129 @@
+{
+ "slug": "max-transports-montpellier",
+ "mode": "apercu",
+ "site_actuel": "https://www.maxtransports.com/",
+ "nom": "Max Transports",
+ "nom_court": "Max Transports",
+ "baseline": "Déménagement · Montpellier",
+ "ville": "Montpellier",
+ "titre_page": "Déménagement à Montpellier",
+ "accent": "#F29E1F",
+ "devis": "demenagement",
+ "avis": true,
+ "hero_etiquette": "Montpellier et toute la France",
+ "titre": [
+  "Déménager",
+  "au meilleur",
+  "prix."
+ ],
+ "accroche": "Trois formules (Éco, Gold, All In) pour particuliers et entreprises, au départ de Montpellier.",
+ "faits": [
+  {
+   "t": "Créé en 2018",
+   "icone": "horloge"
+  },
+  {
+   "t": "Devis gratuit en ligne",
+   "icone": "check"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Formule Éco",
+   "d": "Protection et emballage du mobilier et de la literie.",
+   "icone": "carton"
+  },
+  {
+   "t": "Formule Gold",
+   "d": "Éco, plus démontage et remontage des meubles.",
+   "icone": "outil"
+  },
+  {
+   "t": "Formule All In",
+   "d": "Gold, plus cartons fournis et mise en cartons.",
+   "icone": "camion"
+  },
+  {
+   "t": "Transport lourd",
+   "d": "Marchandises volumineuses.",
+   "icone": "camion"
+  }
+ ],
+ "engagements_titre": "Ce qui nous distingue",
+ "engagements_intro": "Tiré de votre site actuel.",
+ "engagements": [
+  {
+   "t": "Trois formules lisibles",
+   "icone": "check"
+  },
+  {
+   "t": "Particuliers, entreprises, fonctionnaires, militaires",
+   "icone": "personnes"
+  },
+  {
+   "t": "Prise en charge possible par l'employeur",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Montpellier, France, Europe",
+   "icone": "fleche"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone, en deux minutes."
+  },
+  {
+   "t": "On fixe le volume et la date",
+   "d": "Visite ou estimation à distance, prix clair avant le jour J."
+  },
+  {
+   "t": "On déménage, vous vous installez",
+   "d": "Protection, transport, remontage si besoin."
+  }
+ ],
+ "contact": {
+  "tel": "06 62 59 00 87",
+  "email": "maxtransports@orange.fr",
+  "adresse": "48 rue Claude Balbastre, 34070 Montpellier",
+  "horaires": [
+   [
+    "Contact",
+    "Sur rendez-vous"
+   ]
+  ]
+ },
+ "changements": [
+  "Un en-tête et un menu qui n'apparaissent qu'une fois",
+  "Le calculateur de prix visible sur l'accueil",
+  "Vos 269 avis Google mis en avant",
+  "Un devis directement sur l'accueil",
+  "Des horaires affichés"
+ ],
+ "theme": "light",
+ "cta": "Demander un devis gratuit",
+ "cta_court": "Devis gratuit",
+ "devis_titre": "Votre devis gratuit",
+ "note": "4,9/5",
+ "note_detail": "269 avis Google",
+ "avis_intro": "269 avis à 4,9 sur Google : la preuve que vos clients vous recommandent.",
+ "chiffres": [
+  {
+   "n": "2018",
+   "t": "année de création"
+  },
+  {
+   "n": "269",
+   "t": "avis Google, 4,9 de moyenne"
+  }
+ ],
+ "villes": [
+  "Montpellier",
+  "Occitanie",
+  "France",
+  "Europe"
+ ]
+}

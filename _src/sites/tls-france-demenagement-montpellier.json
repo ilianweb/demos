@@ -1,0 +1,128 @@
+{
+ "slug": "tls-france-demenagement-montpellier",
+ "mode": "apercu",
+ "site_actuel": "https://tlsfrancedemenagement.com/",
+ "nom": "TLS France Déménagement",
+ "nom_court": "TLS France",
+ "baseline": "Déménagement · Montpellier",
+ "ville": "Montpellier",
+ "titre_page": "Déménagement à Montpellier",
+ "accent": "#3D5AFE",
+ "devis": "demenagement",
+ "avis": true,
+ "hero_etiquette": "Montpellier, France et international",
+ "titre": [
+  "Déménager",
+  "partout,",
+  "sans souci."
+ ],
+ "accroche": "Quatre formules de déménagement, stockage, cartons et location de monte-charge à Montpellier.",
+ "faits": [
+  {
+   "t": "Depuis 2012",
+   "icone": "horloge"
+  },
+  {
+   "t": "Assuré Allianz",
+   "icone": "bouclier"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Déménagement",
+   "d": "Économique, Standard, Standard + ou Complète.",
+   "icone": "camion"
+  },
+  {
+   "t": "Garde-meuble",
+   "d": "Stockage sécurisé.",
+   "icone": "cle"
+  },
+  {
+   "t": "Cartons et consommables",
+   "d": "Tout pour emballer.",
+   "icone": "carton"
+  },
+  {
+   "t": "Monte-charge",
+   "d": "Location d'équipement.",
+   "icone": "outil"
+  }
+ ],
+ "engagements_titre": "Ce qui nous distingue",
+ "engagements_intro": "Tiré de votre site actuel.",
+ "engagements": [
+  {
+   "t": "Quatre formules",
+   "icone": "check"
+  },
+  {
+   "t": "Assurance Allianz",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Depuis 2012",
+   "icone": "horloge"
+  },
+  {
+   "t": "France et international",
+   "icone": "fleche"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone, en deux minutes."
+  },
+  {
+   "t": "On fixe le volume et la date",
+   "d": "Visite ou estimation à distance, prix clair avant le jour J."
+  },
+  {
+   "t": "On déménage, vous vous installez",
+   "d": "Protection, transport, remontage si besoin."
+  }
+ ],
+ "contact": {
+  "tel": "09 83 80 57 70",
+  "email": "tls34france@gmail.com",
+  "adresse": "9 Esplanade de l'Europe, 34000 Montpellier",
+  "horaires": [
+   [
+    "Contact",
+    "Sur rendez-vous"
+   ]
+  ]
+ },
+ "changements": [
+  "Le menu « Autres services » qui mène à une vraie page",
+  "Le texte anglais de modèle remplacé par vos vrais arguments",
+  "Le copyright 2021 mis à jour",
+  "Vos 105 avis Google mis en avant",
+  "Un devis directement sur l'accueil"
+ ],
+ "theme": "light",
+ "cta": "Demander un devis gratuit",
+ "cta_court": "Devis gratuit",
+ "devis_titre": "Votre devis gratuit",
+ "note": "4,9/5",
+ "note_detail": "105 avis Google",
+ "avis_intro": "105 avis à 4,9 sur Google : la preuve que vos clients vous recommandent.",
+ "chiffres": [
+  {
+   "n": "2012",
+   "t": "année de création"
+  },
+  {
+   "n": "105",
+   "t": "avis Google, 4,9 de moyenne"
+  }
+ ],
+ "villes": [
+  "Montpellier",
+  "France",
+  "International"
+ ]
+}

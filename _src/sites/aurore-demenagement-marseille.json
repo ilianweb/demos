@@ -1,0 +1,131 @@
+{
+ "slug": "aurore-demenagement-marseille",
+ "mode": "apercu",
+ "site_actuel": "https://demenagement-pfbv.com/",
+ "nom": "Aurore Déménagements & Transports",
+ "nom_court": "Aurore",
+ "baseline": "Déménagement · Marseille",
+ "ville": "Marseille",
+ "titre_page": "Déménagement à Marseille",
+ "accent": "#B45309",
+ "devis": "demenagement",
+ "avis": true,
+ "hero_etiquette": "Marseille, Cannes et Provence · 30 ans",
+ "titre": [
+  "30 ans",
+  "de métier,",
+  "à votre service."
+ ],
+ "accroche": "Entreprise familiale : particuliers, entreprises, objets fragiles, militaires et gendarmes, entre Marseille et Cannes.",
+ "faits": [
+  {
+   "t": "30 ans d'expérience",
+   "icone": "horloge"
+  },
+  {
+   "t": "Entreprise familiale",
+   "icone": "personnes"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Particuliers",
+   "d": "Déménagement de A à Z.",
+   "icone": "camion"
+  },
+  {
+   "t": "Entreprises",
+   "d": "Bureaux, informatique, archives.",
+   "icone": "maison"
+  },
+  {
+   "t": "Objets fragiles",
+   "d": "Emballage spécialisé.",
+   "icone": "brillant"
+  },
+  {
+   "t": "Militaires et gendarmes",
+   "d": "Tarifs adaptés.",
+   "icone": "bouclier"
+  }
+ ],
+ "engagements_titre": "Ce qui nous distingue",
+ "engagements_intro": "Tiré de votre site actuel.",
+ "engagements": [
+  {
+   "t": "30 ans d'expérience",
+   "icone": "horloge"
+  },
+  {
+   "t": "Entreprise familiale",
+   "icone": "personnes"
+  },
+  {
+   "t": "Emballage spécialisé",
+   "icone": "carton"
+  },
+  {
+   "t": "Devis gratuit",
+   "icone": "check"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone, en deux minutes."
+  },
+  {
+   "t": "On fixe le volume et la date",
+   "d": "Visite ou estimation à distance, prix clair avant le jour J."
+  },
+  {
+   "t": "On déménage, vous vous installez",
+   "d": "Protection, transport, remontage si besoin."
+  }
+ ],
+ "contact": {
+  "tel": "06 76 69 40 80",
+  "email": "contact@demenagement-pfbv.com",
+  "adresse": "Marseille et Cannes",
+  "horaires": [
+   [
+    "Contact",
+    "Sur rendez-vous"
+   ]
+  ]
+ },
+ "changements": [
+  "Une seule adresse mail, affichée et utilisée",
+  "Votre site visible sur Google (il est aujourd'hui masqué aux moteurs de recherche)",
+  "Les zones d'intervention corrigées (« Rhônes », « Alpes-Hautes »)",
+  "Vos 171 avis Google mis en avant",
+  "Un devis directement sur l'accueil"
+ ],
+ "theme": "light",
+ "cta": "Demander un devis gratuit",
+ "cta_court": "Devis gratuit",
+ "devis_titre": "Votre devis gratuit",
+ "note": "4,9/5",
+ "note_detail": "171 avis Google",
+ "avis_intro": "171 avis à 4,9 sur Google : la preuve que vos clients vous recommandent.",
+ "chiffres": [
+  {
+   "n": "30",
+   "t": "ans d'expérience"
+  },
+  {
+   "n": "171",
+   "t": "avis Google, 4,9 de moyenne"
+  }
+ ],
+ "villes": [
+  "Marseille",
+  "Cannes",
+  "Bouches-du-Rhône",
+  "Var",
+  "Vaucluse",
+  "Monaco"
+ ]
+}

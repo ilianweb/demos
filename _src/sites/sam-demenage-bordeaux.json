@@ -1,0 +1,126 @@
+{
+ "slug": "sam-demenage-bordeaux",
+ "mode": "apercu",
+ "site_actuel": "https://www.samdemenage.fr/",
+ "nom": "Sam Déménage",
+ "nom_court": "Sam Déménage",
+ "baseline": "Déménagement · Bordeaux",
+ "ville": "Bordeaux",
+ "titre_page": "Déménagement à Bordeaux",
+ "accent": "#E4572E",
+ "devis": "demenagement",
+ "avis": true,
+ "hero_etiquette": "Bordeaux et toute la France",
+ "titre": [
+  "Un déménagement",
+  "serein,",
+  "du début à la fin."
+ ],
+ "accroche": "Particuliers et professionnels, garde-meuble à Saint-Loubès, longue distance depuis Bordeaux.",
+ "faits": [
+  {
+   "t": "Depuis 2021",
+   "icone": "horloge"
+  },
+  {
+   "t": "5,0/5 sur Google",
+   "icone": "etoile"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Particuliers et pros",
+   "d": "Appartement, maison, bureaux, locaux.",
+   "icone": "camion"
+  },
+  {
+   "t": "Garde-meuble",
+   "d": "À Saint-Loubès, durée flexible.",
+   "icone": "cle"
+  },
+  {
+   "t": "Longue distance",
+   "d": "Paris, Lyon, Marseille, Nice.",
+   "icone": "fleche"
+  }
+ ],
+ "engagements_titre": "Ce qui nous distingue",
+ "engagements_intro": "Tiré de votre site actuel.",
+ "engagements": [
+  {
+   "t": "Équipe expérimentée",
+   "icone": "personnes"
+  },
+  {
+   "t": "5,0 sur Google",
+   "icone": "etoile"
+  },
+  {
+   "t": "Garde-meuble accessible",
+   "icone": "cle"
+  },
+  {
+   "t": "Toute la France",
+   "icone": "fleche"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone, en deux minutes."
+  },
+  {
+   "t": "On fixe le volume et la date",
+   "d": "Visite ou estimation à distance, prix clair avant le jour J."
+  },
+  {
+   "t": "On déménage, vous vous installez",
+   "d": "Protection, transport, remontage si besoin."
+  }
+ ],
+ "contact": {
+  "tel": "05 54 54 03 08",
+  "email": "contact@samdemenage.fr",
+  "adresse": "77 rue Reinette, 33100 Bordeaux",
+  "horaires": [
+   [
+    "Contact",
+    "Sur rendez-vous"
+   ]
+  ]
+ },
+ "changements": [
+  "Espaces manquants corrigés dans les titres",
+  "FAQ avec toutes les réponses visibles",
+  "Vos 245 avis Google mis en avant",
+  "Un devis directement sur l'accueil",
+  "Un titre de page propre pour Google"
+ ],
+ "theme": "light",
+ "cta": "Demander un devis gratuit",
+ "cta_court": "Devis gratuit",
+ "devis_titre": "Votre devis gratuit",
+ "note": "5,0/5",
+ "note_detail": "245 avis Google",
+ "avis_intro": "245 avis à 5,0 sur Google : la preuve que vos clients vous recommandent.",
+ "chiffres": [
+  {
+   "n": "2021",
+   "t": "année de création"
+  },
+  {
+   "n": "245",
+   "t": "avis Google, 5,0 de moyenne"
+  }
+ ],
+ "villes": [
+  "Bordeaux",
+  "Mérignac",
+  "Pessac",
+  "Arcachon",
+  "Libourne",
+  "France entière"
+ ]
+}

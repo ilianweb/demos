@@ -1,0 +1,130 @@
+{
+ "slug": "taquet-et-fils-bordeaux",
+ "mode": "apercu",
+ "site_actuel": "https://prestaservices.fr/",
+ "nom": "Taquet & Fils",
+ "nom_court": "Taquet & Fils",
+ "baseline": "Déménagement · Bordeaux",
+ "ville": "Bordeaux",
+ "titre_page": "Déménagement à Bordeaux",
+ "accent": "#1F8A70",
+ "devis": "demenagement",
+ "avis": true,
+ "hero_etiquette": "Bordeaux et Gironde",
+ "titre": [
+  "Déménager,",
+  "stocker,",
+  "débarrasser."
+ ],
+ "accroche": "Déménagement, monte-meubles, garde-meuble, débarras et location de camion à Bordeaux.",
+ "faits": [
+  {
+   "t": "Plus de 15 ans d'expérience",
+   "icone": "horloge"
+  },
+  {
+   "t": "Qualifications CTE, Normatest, NF",
+   "icone": "bouclier"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Déménagement",
+   "d": "Particuliers et entreprises.",
+   "icone": "camion"
+  },
+  {
+   "t": "Monte-charges",
+   "d": "Monte-meubles et monte-matériaux.",
+   "icone": "outil"
+  },
+  {
+   "t": "Garde-meuble",
+   "d": "Stockage sécurisé.",
+   "icone": "cle"
+  },
+  {
+   "t": "Débarras",
+   "d": "Déchetterie et encombrants.",
+   "icone": "carton"
+  },
+  {
+   "t": "Location de camion",
+   "d": "Avec ou sans chauffeur.",
+   "icone": "camion"
+  }
+ ],
+ "engagements_titre": "Ce qui nous distingue",
+ "engagements_intro": "Tiré de votre site actuel.",
+ "engagements": [
+  {
+   "t": "Qualifié CTE, Normatest, NF",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Cartons et accessoires en vente",
+   "icone": "carton"
+  },
+  {
+   "t": "Camion avec ou sans chauffeur",
+   "icone": "camion"
+  },
+  {
+   "t": "Une seule adresse, Bordeaux",
+   "icone": "repere"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone, en deux minutes."
+  },
+  {
+   "t": "On fixe le volume et la date",
+   "d": "Visite ou estimation à distance, prix clair avant le jour J."
+  },
+  {
+   "t": "On déménage, vous vous installez",
+   "d": "Protection, transport, remontage si besoin."
+  }
+ ],
+ "contact": {
+  "tel": "07 45 12 75 15",
+  "email": "contact@apdem.fr",
+  "adresse": "309 rue Georges Bonnac, 33000 Bordeaux",
+  "horaires": [
+   [
+    "Contact",
+    "Sur rendez-vous"
+   ]
+  ]
+ },
+ "changements": [
+  "Un seul nom de marque partout",
+  "Une seule durée d'expérience, sans contradiction",
+  "Le lien « Plus d'avis » qui mène aux vrais avis",
+  "Vos 177 avis Google mis en avant",
+  "Un devis propre, sans texte de test"
+ ],
+ "theme": "light",
+ "cta": "Demander un devis gratuit",
+ "cta_court": "Devis gratuit",
+ "devis_titre": "Votre devis gratuit",
+ "note": "4,9/5",
+ "note_detail": "177 avis Google",
+ "avis_intro": "177 avis à 4,9 sur Google : la preuve que vos clients vous recommandent.",
+ "chiffres": [
+  {
+   "n": "177",
+   "t": "avis Google, 4,9 de moyenne"
+  }
+ ],
+ "villes": [
+  "Bordeaux",
+  "Gironde",
+  "Paris",
+  "Royan"
+ ]
+}

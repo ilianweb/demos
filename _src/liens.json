@@ -221,6 +221,64 @@
      "email": "autoecoledesbrotteaux@orange.fr"
     }
    ]
+  },
+  {
+   "titre": "Lot 3 · 10/12",
+   "etat": "a_envoyer",
+   "prospects": [
+    {
+     "nom": "Air Déménagement Bordeaux",
+     "slug": "air-demenagement-bordeaux"
+    },
+    {
+     "nom": "Sam Déménage",
+     "slug": "sam-demenage-bordeaux"
+    },
+    {
+     "nom": "Taquet & Fils",
+     "slug": "taquet-et-fils-bordeaux"
+    },
+    {
+     "nom": "Max Transports",
+     "slug": "max-transports-montpellier"
+    },
+    {
+     "nom": "Rapid'Déménagement",
+     "slug": "rapid-demenagement-montpellier"
+    },
+    {
+     "nom": "TLS France Déménagement",
+     "slug": "tls-france-demenagement-montpellier"
+    },
+    {
+     "nom": "PRO-DU-DEM",
+     "slug": "pro-du-dem-marseille"
+    },
+    {
+     "nom": "Amice Déménagement",
+     "slug": "amice-demenagement-marseille"
+    },
+    {
+     "nom": "STL Déménagement",
+     "slug": "stl-demenagement-marseille"
+    },
+    {
+     "nom": "Aurore Déménagements",
+     "slug": "aurore-demenagement-marseille"
+    },
+    {
+     "nom": "Auto-école Républik",
+     "slug": "auto-ecole-republik-rennes"
+    },
+    {
+     "nom": "Celtic School",
+     "slug": "celtic-school-rennes"
+    },
+    {
+     "nom": "BNBeFree",
+     "slug": "bnbefree-lille"
+    }
+   ]
   }
  ]
 }

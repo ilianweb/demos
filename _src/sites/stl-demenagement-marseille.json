@@ -1,0 +1,130 @@
+{
+ "slug": "stl-demenagement-marseille",
+ "mode": "apercu",
+ "site_actuel": "https://www.stl-demenagement.fr/",
+ "nom": "STL Déménagement",
+ "nom_court": "STL",
+ "baseline": "Déménagement · Marseille",
+ "ville": "Marseille",
+ "titre_page": "Déménagement à Marseille",
+ "accent": "#1D4ED8",
+ "devis": "demenagement",
+ "avis": true,
+ "hero_etiquette": "Marseille, France, Suisse et Europe",
+ "titre": [
+  "Déménager",
+  "24 h sur 24,",
+  "7 jours sur 7."
+ ],
+ "accroche": "Déménagement pour particuliers, entreprises et successions, livraison de cuisines et de meubles, depuis Marseille.",
+ "faits": [
+  {
+   "t": "Plus de 10 ans d'expérience",
+   "icone": "horloge"
+  },
+  {
+   "t": "Disponible 24 h/24, 7 j/7",
+   "icone": "check"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Particuliers et entreprises",
+   "d": "Y compris les successions.",
+   "icone": "camion"
+  },
+  {
+   "t": "Livraison",
+   "d": "Cuisines et meubles.",
+   "icone": "carton"
+  },
+  {
+   "t": "Stockage et emballage",
+   "d": "Selon vos besoins.",
+   "icone": "cle"
+  },
+  {
+   "t": "Démarches administratives",
+   "d": "On vous accompagne.",
+   "icone": "check"
+  }
+ ],
+ "engagements_titre": "Ce qui nous distingue",
+ "engagements_intro": "Tiré de votre site actuel.",
+ "engagements": [
+  {
+   "t": "Trois formules : Éco, Standard, VIP",
+   "icone": "check"
+  },
+  {
+   "t": "France, Suisse, Europe",
+   "icone": "fleche"
+  },
+  {
+   "t": "Plus de 10 ans d'expérience",
+   "icone": "horloge"
+  },
+  {
+   "t": "Disponible 7 j/7",
+   "icone": "horloge"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone, en deux minutes."
+  },
+  {
+   "t": "On fixe le volume et la date",
+   "d": "Visite ou estimation à distance, prix clair avant le jour J."
+  },
+  {
+   "t": "On déménage, vous vous installez",
+   "d": "Protection, transport, remontage si besoin."
+  }
+ ],
+ "contact": {
+  "tel": "06 13 51 85 16",
+  "email": "contact@stl-demenagement.fr",
+  "adresse": "81 route des Trois Lucs, 13012 Marseille",
+  "horaires": [
+   [
+    "Lundi – dimanche",
+    "24 h / 24"
+   ]
+  ]
+ },
+ "changements": [
+  "Le lien « À propos » qui mène à une vraie page",
+  "Les lettres parasites retirées des listes",
+  "Un seul chiffre d'avis, sans contradiction : 235 avis Google",
+  "Un devis directement sur l'accueil",
+  "Une section « Localisation » qui n'apparaît qu'une fois"
+ ],
+ "theme": "light",
+ "cta": "Demander un devis gratuit",
+ "cta_court": "Devis gratuit",
+ "devis_titre": "Votre devis gratuit",
+ "note": "4,9/5",
+ "note_detail": "235 avis Google",
+ "avis_intro": "235 avis à 4,9 sur Google : la preuve que vos clients vous recommandent.",
+ "chiffres": [
+  {
+   "n": "10+",
+   "t": "ans d'expérience"
+  },
+  {
+   "n": "235",
+   "t": "avis Google, 4,9 de moyenne"
+  }
+ ],
+ "villes": [
+  "Marseille",
+  "Bouches-du-Rhône",
+  "France",
+  "Suisse",
+  "Europe"
+ ]
+}

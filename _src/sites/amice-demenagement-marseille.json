@@ -1,0 +1,127 @@
+{
+ "slug": "amice-demenagement-marseille",
+ "mode": "apercu",
+ "site_actuel": "https://www.amicedemenagement.fr/",
+ "nom": "Amice Déménagement",
+ "nom_court": "Amice",
+ "baseline": "Déménagement · Marseille",
+ "ville": "Marseille",
+ "titre_page": "Déménagement à Marseille",
+ "accent": "#0F766E",
+ "devis": "demenagement",
+ "avis": true,
+ "hero_etiquette": "Marseille, Aix-en-Provence et toute la France",
+ "titre": [
+  "Déménager",
+  "avec",
+  "délicatesse."
+ ],
+ "accroche": "Déménagements haut de gamme, transport de pianos, coffres-forts et œuvres d'art, depuis Marseille et Aix-en-Provence.",
+ "faits": [
+  {
+   "t": "Meilleur artisan de France 2017",
+   "icone": "etoile"
+  },
+  {
+   "t": "Visite et devis gratuits",
+   "icone": "check"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Particuliers et entreprises",
+   "d": "Villa, transfert d'entreprise.",
+   "icone": "camion"
+  },
+  {
+   "t": "Haut de gamme",
+   "d": "Manipulation soignée.",
+   "icone": "brillant"
+  },
+  {
+   "t": "Piano, coffre-fort, art",
+   "d": "Transport délicat.",
+   "icone": "outil"
+  },
+  {
+   "t": "Garde-meubles",
+   "d": "Stockage.",
+   "icone": "cle"
+  }
+ ],
+ "engagements_titre": "Ce qui nous distingue",
+ "engagements_intro": "Tiré de votre site actuel.",
+ "engagements": [
+  {
+   "t": "Meilleur artisan de France 2017",
+   "icone": "etoile"
+  },
+  {
+   "t": "Visite et devis gratuits",
+   "icone": "check"
+  },
+  {
+   "t": "Marseille, Nice, Monaco",
+   "icone": "repere"
+  },
+  {
+   "t": "Partout en France",
+   "icone": "fleche"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone, en deux minutes."
+  },
+  {
+   "t": "On fixe le volume et la date",
+   "d": "Visite ou estimation à distance, prix clair avant le jour J."
+  },
+  {
+   "t": "On déménage, vous vous installez",
+   "d": "Protection, transport, remontage si besoin."
+  }
+ ],
+ "contact": {
+  "tel": "06 64 12 43 10",
+  "email": "amicedemenagement@gmail.com",
+  "adresse": "Aix-en-Provence et Marseille",
+  "horaires": [
+   [
+    "Contact",
+    "Sur rendez-vous"
+   ]
+  ]
+ },
+ "changements": [
+  "Vos réseaux sociaux qui mènent à vos comptes, pas à ceux de Wix",
+  "Le menu en français, sans texte anglais",
+  "Un menu qui n'apparaît qu'une fois",
+  "Vos 407 avis Google mis en avant",
+  "Un devis directement sur l'accueil"
+ ],
+ "theme": "light",
+ "cta": "Demander un devis gratuit",
+ "cta_court": "Devis gratuit",
+ "devis_titre": "Votre devis gratuit",
+ "note": "4,9/5",
+ "note_detail": "407 avis Google",
+ "avis_intro": "407 avis à 4,9 sur Google : la preuve que vos clients vous recommandent.",
+ "chiffres": [
+  {
+   "n": "407",
+   "t": "avis Google, 4,9 de moyenne"
+  }
+ ],
+ "villes": [
+  "Marseille",
+  "Aix-en-Provence",
+  "Cassis",
+  "Nice",
+  "Monaco",
+  "France"
+ ]
+}

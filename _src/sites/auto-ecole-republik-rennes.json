@@ -1,0 +1,136 @@
+{
+ "slug": "auto-ecole-republik-rennes",
+ "mode": "apercu",
+ "site_actuel": "https://auto-ecole-republik.com/",
+ "nom": "Auto-École Républik",
+ "nom_court": "Républik",
+ "baseline": "Auto-école · Rennes",
+ "ville": "Rennes",
+ "titre_page": "Auto-école à Rennes",
+ "accent": "#7C3AED",
+ "devis": "auto-ecole",
+ "avis": true,
+ "hero_etiquette": "Rennes centre · près du métro République",
+ "titre": [
+  "Votre permis",
+  "à Rennes,",
+  "sans stress."
+ ],
+ "accroche": "Permis B, conduite accompagnée dès 15 ans, conduite supervisée et permis accéléré en 3 mois.",
+ "faits": [
+  {
+   "t": "Depuis 2010",
+   "icone": "horloge"
+  },
+  {
+   "t": "7 moniteurs, 8 véhicules",
+   "icone": "voiture"
+  }
+ ],
+ "services_titre": "Nos formations",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Permis B",
+   "d": "Code et conduite.",
+   "icone": "volant"
+  },
+  {
+   "t": "Permis accéléré",
+   "d": "En 3 mois, selon disponibilités.",
+   "icone": "calendrier"
+  },
+  {
+   "t": "Conduite accompagnée",
+   "d": "Dès 15 ans.",
+   "icone": "voiture"
+  },
+  {
+   "t": "Conduite supervisée",
+   "d": "Pour gagner en expérience.",
+   "icone": "check"
+  }
+ ],
+ "engagements_titre": "Ce qui nous distingue",
+ "engagements_intro": "Tiré de votre site actuel.",
+ "engagements": [
+  {
+   "t": "Depuis 2010",
+   "icone": "horloge"
+  },
+  {
+   "t": "7 moniteurs",
+   "icone": "personnes"
+  },
+  {
+   "t": "20 h dont 5 h de simulateur",
+   "icone": "volant"
+  },
+  {
+   "t": "Paiement en plusieurs fois sans frais",
+   "icone": "euro"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous vous pré-inscrivez",
+   "d": "Trois champs, on vous rappelle."
+  },
+  {
+   "t": "On choisit la formule ensemble",
+   "d": "Selon votre niveau, votre budget et vos disponibilités."
+  },
+  {
+   "t": "Code, conduite, permis",
+   "d": "Avec un moniteur qui vous suit jusqu'à l'examen."
+  }
+ ],
+ "contact": {
+  "tel": "02 99 78 12 22",
+  "email": "contact@auto-ecole-republik.com",
+  "adresse": "13 rue du Pré Botté, 35000 Rennes",
+  "horaires": [
+   [
+    "Bureau lun, mar, jeu",
+    "14 h – 19 h"
+   ],
+   [
+    "Mercredi",
+    "14 h – 18 h"
+   ],
+   [
+    "Vendredi",
+    "14 h – 17 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Vos avis Google affichés sur la page (la section est aujourd'hui vide)",
+  "Une seule adresse, partout",
+  "Vos tarifs visibles directement",
+  "Le copyright 2014 mis à jour",
+  "Une pré-inscription en trois champs"
+ ],
+ "theme": "light",
+ "cta": "Me pré-inscrire",
+ "cta_court": "Pré-inscription",
+ "devis_titre": "Votre pré-inscription",
+ "note": "4,8/5",
+ "note_detail": "459 avis Google",
+ "avis_intro": "459 avis à 4,8 sur Google : vos élèves vous recommandent.",
+ "chiffres": [
+  {
+   "n": "2010",
+   "t": "année de création"
+  },
+  {
+   "n": "459",
+   "t": "avis Google, 4,8 de moyenne"
+  }
+ ],
+ "villes": [
+  "Rennes",
+  "Centre-ville",
+  "Métro République"
+ ]
+}

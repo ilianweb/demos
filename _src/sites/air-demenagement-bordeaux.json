@@ -1,0 +1,137 @@
+{
+ "slug": "air-demenagement-bordeaux",
+ "mode": "apercu",
+ "site_actuel": "https://bordeaux-demenagement.fr/",
+ "nom": "Air Déménagement Bordeaux",
+ "nom_court": "Air Déménagement",
+ "baseline": "Déménagement · Bordeaux",
+ "ville": "Bordeaux",
+ "titre_page": "Déménagement à Bordeaux",
+ "accent": "#2A7DE1",
+ "devis": "demenagement",
+ "avis": true,
+ "hero_etiquette": "Bordeaux, Mérignac et Gironde",
+ "titre": [
+  "Déménager",
+  "sans",
+  "stress."
+ ],
+ "accroche": "Trois formules (Économique, Standard, Confort), longue distance, bureaux et garde-meuble sous vidéosurveillance.",
+ "faits": [
+  {
+   "t": "Plus de 10 ans d'activité",
+   "icone": "horloge"
+  },
+  {
+   "t": "Garde-meuble sous vidéosurveillance",
+   "icone": "bouclier"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Déménagement particuliers",
+   "d": "Économique, Standard ou Confort, avec option ménage.",
+   "icone": "camion"
+  },
+  {
+   "t": "Longue distance",
+   "d": "France, Portugal, Angleterre, Suisse.",
+   "icone": "fleche"
+  },
+  {
+   "t": "Entreprises et archives",
+   "d": "Bureaux et locaux professionnels.",
+   "icone": "maison"
+  },
+  {
+   "t": "Garde-meuble",
+   "d": "Vidéosurveillance 24 h/24.",
+   "icone": "cle"
+  },
+  {
+   "t": "Monte-meuble",
+   "d": "Jusqu'à 300 kg de levage.",
+   "icone": "outil"
+  }
+ ],
+ "engagements_titre": "Ce qui nous distingue",
+ "engagements_intro": "Tiré de votre site actuel.",
+ "engagements": [
+  {
+   "t": "Trois formules claires",
+   "icone": "check"
+  },
+  {
+   "t": "Monte-meuble jusqu'à 300 kg",
+   "icone": "outil"
+  },
+  {
+   "t": "Assurance des marchandises",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Du lundi au samedi",
+   "icone": "horloge"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone, en deux minutes."
+  },
+  {
+   "t": "On fixe le volume et la date",
+   "d": "Visite ou estimation à distance, prix clair avant le jour J."
+  },
+  {
+   "t": "On déménage, vous vous installez",
+   "d": "Protection, transport, remontage si besoin."
+  }
+ ],
+ "contact": {
+  "tel": "05 56 45 04 63",
+  "email": "devisdemenagements@icloud.com",
+  "adresse": "Zone Industrielle du Phare, avenue Gustave Eiffel, 33700 Mérignac",
+  "horaires": [
+   [
+    "Lundi – samedi",
+    "8 h – 18 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Les boutons du menu et du garde-meuble qui mènent à la bonne page",
+  "Un seul message de délai pour le devis",
+  "Vos 350 avis Google mis en avant",
+  "Un devis directement sur l'accueil",
+  "Une adresse mail professionnelle à votre nom de domaine"
+ ],
+ "theme": "light",
+ "cta": "Demander un devis gratuit",
+ "cta_court": "Devis gratuit",
+ "devis_titre": "Votre devis gratuit",
+ "note": "4,9/5",
+ "note_detail": "350 avis Google",
+ "avis_intro": "350 avis à 4,9 sur Google : la preuve que vos clients vous recommandent.",
+ "chiffres": [
+  {
+   "n": "10+",
+   "t": "ans d'activité"
+  },
+  {
+   "n": "350",
+   "t": "avis Google, 4,9 de moyenne"
+  }
+ ],
+ "villes": [
+  "Bordeaux",
+  "Mérignac",
+  "Pessac",
+  "Talence",
+  "Gironde",
+  "France",
+  "International"
+ ]
+}

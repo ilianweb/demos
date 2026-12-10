@@ -1,0 +1,126 @@
+{
+ "slug": "bnbefree-lille",
+ "mode": "apercu",
+ "site_actuel": "https://www.bnbefree.com/",
+ "nom": "BNBeFree",
+ "nom_court": "BNBeFree",
+ "baseline": "Conciergerie Airbnb · Lille",
+ "ville": "Lille",
+ "titre_page": "Conciergerie Airbnb à Lille",
+ "accent": "#EA580C",
+ "motif": "maisons",
+ "devis": "conciergerie",
+ "initiales": "NR",
+ "avis": true,
+ "hero_etiquette": "Lille, La Madeleine et Marcq-en-Barœul",
+ "titre": [
+  "Votre logement",
+  "rapporte plus,",
+  "sans vous."
+ ],
+ "accroche": "Conciergerie de location courte durée, partenaire local de Luckey par Airbnb, à Lille et dans la métropole.",
+ "faits": [
+  {
+   "t": "Partenaire Luckey par Airbnb",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Garantie financière Galian",
+   "icone": "bouclier"
+  }
+ ],
+ "services_titre": "Ce qu'on gère pour vous",
+ "services_intro": "Une gestion clé en main, pour les propriétaires à Nice et à Antibes.",
+ "services": [
+  {
+   "t": "Gestion de location courte durée",
+   "d": "On gère votre logement à votre place.",
+   "icone": "cle"
+  },
+  {
+   "t": "Logements pour voyageurs",
+   "d": "Réservez un séjour à Lille.",
+   "icone": "lit"
+  },
+  {
+   "t": "Logements équipés pour entreprises",
+   "d": "Pour vos équipes en déplacement.",
+   "icone": "maison"
+  }
+ ],
+ "engagements_titre": "Ce qui rassure un propriétaire",
+ "engagements_intro": "Tiré de votre site actuel.",
+ "engagements": [
+  {
+   "t": "Carte professionnelle d'agence",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Garantie financière Galian",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Responsabilité civile MMA",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Partenaire Luckey par Airbnb",
+   "icone": "check"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Estimation gratuite",
+   "d": "Trois informations, une réponse rapide."
+  },
+  {
+   "t": "Mise en location",
+   "d": "Annonce, prix et démarches."
+  },
+  {
+   "t": "Vous percevez vos revenus",
+   "d": "On gère les voyageurs, vous suivez vos revenus."
+  }
+ ],
+ "devis_titre": "Combien peut rapporter votre logement ?",
+ "devis_bouton": "Recevoir mon estimation",
+ "cta": "Estimer mes revenus",
+ "cta_court": "Estimation",
+ "devis_intro": "Gratuit, sans engagement, réponse sous 24 h.",
+ "contact": {
+  "tel": "06 60 19 97 92",
+  "email": "contact@bnbefree.com",
+  "adresse": "26 avenue des Fleurs, 59110 La Madeleine",
+  "horaires": [
+   [
+    "Contact",
+    "Sur rendez-vous"
+   ]
+  ]
+ },
+ "changements": [
+  "Vos liens Facebook et Instagram qui mènent à vos vrais comptes",
+  "La bannière cookies sans texte de modèle non rempli",
+  "Vos 139 avis Google (4,9/5) mis en avant",
+  "Ce que vous faites expliqué clairement : gestion, ménage, check-in",
+  "Estimation gratuite accessible depuis chaque écran"
+ ],
+ "theme": "light",
+ "note": "4,9/5",
+ "note_detail": "139 avis Google",
+ "avis_url": "https://www.google.com/maps/place/?q=place_id:ChIJcVrWb9nbzRIRmDxupqp1KZU",
+ "chiffres": [
+  {
+   "n": "139",
+   "t": "avis Google, 4,9 de moyenne"
+  }
+ ],
+ "villes": [
+  "Lille",
+  "La Madeleine",
+  "Marcq-en-Barœul",
+  "Lambersart"
+ ],
+ "avis_intro": "139 avis à 4,9 sur Google : ce sont eux qui rassurent un propriétaire avant d'appeler.",
+ "changements_titre": "Votre site est déjà propre. Voici ce qui change"
+}
