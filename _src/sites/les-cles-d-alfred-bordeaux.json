@@ -1,0 +1,128 @@
+{
+ "slug": "les-cles-d-alfred-bordeaux",
+ "mode": "apercu",
+ "site_actuel": "http://www.lesclesdalfred.fr/",
+ "nom": "Les Clés d'Alfred",
+ "nom_court": "Les Clés d'Alfred",
+ "baseline": "Conciergerie Airbnb · Bordeaux",
+ "ville": "Bordeaux",
+ "titre_page": "Conciergerie Airbnb à Bordeaux",
+ "accent": "#B8860B",
+ "motif": "maisons",
+ "devis": "conciergerie",
+ "initiales": "CA",
+ "avis": true,
+ "hero_etiquette": "Bordeaux et métropole bordelaise · depuis 2016",
+ "titre": [
+  "Vos locations,",
+  "gérées de A",
+  "à Z."
+ ],
+ "accroche": "Gestion complète de votre location : annonce, accueil des voyageurs, ménage hôtelier et suivi, à Bordeaux depuis 2016.",
+ "faits": [
+  {
+   "t": "Depuis 2016",
+   "icone": "horloge"
+  },
+  {
+   "t": "Sans engagement de durée",
+   "icone": "check"
+  }
+ ],
+ "services_titre": "Ce qu'on gère pour vous",
+ "services_intro": "Une gestion clé en main, pour les propriétaires à Nice et à Antibes.",
+ "services": [
+  {
+   "t": "Gestion complète",
+   "d": "De l'annonce à l'accueil des voyageurs.",
+   "icone": "cle"
+  },
+  {
+   "t": "Revenus optimisés",
+   "d": "Annonce, taux d'occupation et tarifs.",
+   "icone": "graphique"
+  },
+  {
+   "t": "Ménage et linge hôtelier",
+   "d": "Après chaque départ.",
+   "icone": "brillant"
+  },
+  {
+   "t": "Assistance 7 j/7",
+   "d": "Voyageurs et propriétaires.",
+   "icone": "bulle"
+  }
+ ],
+ "engagements_titre": "Ce qui rassure un propriétaire",
+ "engagements_intro": "Tiré de votre site actuel.",
+ "engagements": [
+  {
+   "t": "Commission dès 15 % HT en moyenne durée",
+   "icone": "euro"
+  },
+  {
+   "t": "Aucune avance, aucun frais caché",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Application de suivi",
+   "icone": "check"
+  },
+  {
+   "t": "Sans engagement",
+   "icone": "horloge"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Estimation gratuite",
+   "d": "Trois informations, une réponse sous 24 h."
+  },
+  {
+   "t": "Mise en location",
+   "d": "Annonce, prix et démarches auprès de la mairie."
+  },
+  {
+   "t": "Vous percevez vos revenus",
+   "d": "On gère les voyageurs, vous suivez vos revenus."
+  }
+ ],
+ "devis_titre": "Combien peut rapporter votre logement ?",
+ "devis_bouton": "Recevoir mon estimation",
+ "cta": "Estimer mes revenus",
+ "cta_court": "Estimation",
+ "devis_intro": "Gratuit, sans engagement, réponse sous 24 h.",
+ "contact": {
+  "tel": "05 64 72 01 32",
+  "email": "contact@lesclesdalfred.fr",
+  "adresse": "Bordeaux",
+  "horaires": [
+   [
+    "Contact",
+    "Sur rendez-vous"
+   ]
+  ]
+ },
+ "changements": [
+  "Votre offre claire dès l'accueil, pour le propriétaire qui hésite",
+  "Vos tarifs (15 % en moyenne durée, dès 17,5 % en saisonnier) mis en avant",
+  "Vos avis Google affichés comme preuve",
+  "Une estimation gratuite accessible depuis chaque écran",
+  "Une adresse et un numéro visibles partout"
+ ],
+ "theme": "light",
+ "note": "4,9/5",
+ "note_detail": "avis Google",
+ "chiffres": [
+  {
+   "n": "2016",
+   "t": "année de création"
+  }
+ ],
+ "villes": [
+  "Bordeaux",
+  "Métropole bordelaise"
+ ],
+ "avis_intro": "Ce sont les avis de vos propriétaires et voyageurs qui remplissent votre calendrier.",
+ "changements_titre": "Votre site est déjà propre. Voici ce qui change"
+}

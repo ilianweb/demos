@@ -1,0 +1,132 @@
+{
+ "slug": "hotes-en-nord-lille",
+ "mode": "apercu",
+ "site_actuel": "https://hotesennord.com/",
+ "nom": "Hôtes en Nord",
+ "nom_court": "Hôtes en Nord",
+ "baseline": "Conciergerie Airbnb · Lille",
+ "ville": "Lille",
+ "titre_page": "Conciergerie Airbnb à Lille",
+ "accent": "#1D4ED8",
+ "motif": "maisons",
+ "devis": "conciergerie",
+ "initiales": "HN",
+ "avis": true,
+ "hero_etiquette": "Lille et Marcq-en-Barœul · depuis 2019",
+ "titre": [
+  "Votre logement",
+  "lillois,",
+  "en de bonnes mains."
+ ],
+ "accroche": "Conciergerie Airbnb à Lille depuis 2019 : gestion courte et moyenne durée, ménage, linge, maintenance et revenue management.",
+ "faits": [
+  {
+   "t": "Depuis 2019",
+   "icone": "horloge"
+  },
+  {
+   "t": "3 500 réservations gérées en 2025",
+   "icone": "graphique"
+  }
+ ],
+ "services_titre": "Ce qu'on gère pour vous",
+ "services_intro": "Une gestion clé en main, pour les propriétaires à Nice et à Antibes.",
+ "services": [
+  {
+   "t": "Gestion courte et moyenne durée",
+   "d": "Annonce, photos, accueil.",
+   "icone": "cle"
+  },
+  {
+   "t": "Ménage, linge, maintenance",
+   "d": "Après chaque séjour.",
+   "icone": "brillant"
+  },
+  {
+   "t": "Revenue management",
+   "d": "Selon la saisonnalité.",
+   "icone": "graphique"
+  },
+  {
+   "t": "Pendant vos absences",
+   "d": "On loue à votre place.",
+   "icone": "maison"
+  }
+ ],
+ "engagements_titre": "Ce qui rassure un propriétaire",
+ "engagements_intro": "Tiré de votre site actuel.",
+ "engagements": [
+  {
+   "t": "999 000 € de revenus générés en 2025",
+   "icone": "euro"
+  },
+  {
+   "t": "Équipe locale à Lille",
+   "icone": "repere"
+  },
+  {
+   "t": "7 908 personnes accueillies",
+   "icone": "personnes"
+  },
+  {
+   "t": "Depuis 2019",
+   "icone": "horloge"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Estimation gratuite",
+   "d": "Trois informations, une réponse sous 24 h."
+  },
+  {
+   "t": "Mise en location",
+   "d": "Annonce, prix et démarches auprès de la mairie."
+  },
+  {
+   "t": "Vous percevez vos revenus",
+   "d": "On gère les voyageurs, vous suivez vos revenus."
+  }
+ ],
+ "devis_titre": "Combien peut rapporter votre logement ?",
+ "devis_bouton": "Recevoir mon estimation",
+ "cta": "Estimer mes revenus",
+ "cta_court": "Estimation",
+ "devis_intro": "Gratuit, sans engagement, réponse sous 24 h.",
+ "contact": {
+  "tel": "07 57 84 01 02",
+  "email": "contact@hotesennord.com",
+  "adresse": "36 rue du Plat, 59800 Lille",
+  "horaires": [
+   [
+    "Contact",
+    "Sur rendez-vous"
+   ]
+  ]
+ },
+ "changements": [
+  "Vos chiffres 2025 (999 000 €, 3 500 réservations) en première vue",
+  "Vos tarifs affichés clairement",
+  "Vos avis Google mis en avant",
+  "Une estimation gratuite depuis chaque écran",
+  "Votre adresse et votre numéro visibles partout"
+ ],
+ "theme": "light",
+ "note": "4,8/5",
+ "note_detail": "avis Google",
+ "chiffres": [
+  {
+   "n": "2019",
+   "t": "année de création"
+  },
+  {
+   "n": "3 500",
+   "t": "réservations gérées en 2025"
+  }
+ ],
+ "villes": [
+  "Lille",
+  "Marcq-en-Barœul"
+ ],
+ "avis_intro": "Vos propriétaires vous recommandent sur Google : c'est ce qui rassure avant d'appeler.",
+ "changements_titre": "Votre site est déjà propre. Voici ce qui change"
+}

@@ -280,6 +280,36 @@
     }
    ],
    "date": "Envoyé le 10/12, relance le 13/12"
+  },
+  {
+   "titre": "Lot 4 · 10/12",
+   "etat": "a_envoyer",
+   "prospects": [
+    {
+     "nom": "Les Clés d'Alfred",
+     "slug": "les-cles-d-alfred-bordeaux"
+    },
+    {
+     "nom": "YouNeedMe",
+     "slug": "youneedme-bordeaux"
+    },
+    {
+     "nom": "Locatum",
+     "slug": "locatum-toulouse"
+    },
+    {
+     "nom": "Yumē Conciergerie",
+     "slug": "yume-conciergerie-toulouse"
+    },
+    {
+     "nom": "Oh My Conciergerie",
+     "slug": "oh-my-conciergerie-toulouse"
+    },
+    {
+     "nom": "Hôtes en Nord",
+     "slug": "hotes-en-nord-lille"
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,128 @@
+{
+ "slug": "youneedme-bordeaux",
+ "mode": "apercu",
+ "site_actuel": "https://www.youneedme-bordeaux.com/",
+ "nom": "YouNeedMe",
+ "nom_court": "YouNeedMe",
+ "baseline": "Conciergerie Airbnb · Bordeaux",
+ "ville": "Bordeaux",
+ "titre_page": "Conciergerie Airbnb à Bordeaux",
+ "accent": "#7C3AED",
+ "motif": "maisons",
+ "devis": "conciergerie",
+ "initiales": "YM",
+ "avis": true,
+ "hero_etiquette": "Bordeaux · conciergerie privée",
+ "titre": [
+  "Votre quotidien,",
+  "géré par",
+  "quelqu'un de confiance."
+ ],
+ "accroche": "Conciergerie privée à Bordeaux : gestion locative, vie quotidienne, famille, événements, administratif.",
+ "faits": [
+  {
+   "t": "Conciergerie privée",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Sur abonnement",
+   "icone": "check"
+  }
+ ],
+ "services_titre": "Ce qu'on gère pour vous",
+ "services_intro": "Une gestion clé en main, pour les propriétaires à Nice et à Antibes.",
+ "services": [
+  {
+   "t": "Gestion locative",
+   "d": "Votre logement, accueil et suivi.",
+   "icone": "cle"
+  },
+  {
+   "t": "Quotidien et famille",
+   "d": "Un coup de main au bon moment.",
+   "icone": "personnes"
+  },
+  {
+   "t": "Événements",
+   "d": "Organisation clé en main.",
+   "icone": "calendrier"
+  },
+  {
+   "t": "Administratif et déménagement",
+   "d": "Démarches et logistique.",
+   "icone": "check"
+  }
+ ],
+ "engagements_titre": "Ce qui rassure un propriétaire",
+ "engagements_intro": "Tiré de votre site actuel.",
+ "engagements": [
+  {
+   "t": "Un interlocuteur unique",
+   "icone": "personnes"
+  },
+  {
+   "t": "Abonnements clairs",
+   "icone": "euro"
+  },
+  {
+   "t": "Basé à Bordeaux",
+   "icone": "repere"
+  },
+  {
+   "t": "Réponse rapide",
+   "icone": "horloge"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Estimation gratuite",
+   "d": "Trois informations, une réponse sous 24 h."
+  },
+  {
+   "t": "Mise en location",
+   "d": "Annonce, prix et démarches auprès de la mairie."
+  },
+  {
+   "t": "Vous percevez vos revenus",
+   "d": "On gère les voyageurs, vous suivez vos revenus."
+  }
+ ],
+ "devis_titre": "Combien peut rapporter votre logement ?",
+ "devis_bouton": "Recevoir mon estimation",
+ "cta": "Estimer mes revenus",
+ "cta_court": "Estimation",
+ "devis_intro": "Gratuit, sans engagement, réponse sous 24 h.",
+ "contact": {
+  "tel": "06 79 34 34 70",
+  "email": "youneedme.bordeaux@gmail.com",
+  "adresse": "Bordeaux",
+  "horaires": [
+   [
+    "Contact",
+    "Sur rendez-vous"
+   ]
+  ]
+ },
+ "changements": [
+  "Un seul numéro et une seule adresse mail, sans contradiction",
+  "Vos abonnements détaillés directement sur le site",
+  "Vos avis Google mis en avant",
+  "Des services regroupés par besoin",
+  "Une demande de contact accessible depuis chaque écran"
+ ],
+ "theme": "light",
+ "note": "4,6/5",
+ "note_detail": "avis Google",
+ "chiffres": [
+  {
+   "n": "4,6",
+   "t": "sur Google"
+  }
+ ],
+ "villes": [
+  "Bordeaux",
+  "Gironde"
+ ],
+ "avis_intro": "Vos clients vous recommandent sur Google : c'est votre meilleure preuve.",
+ "changements_titre": "Votre site est déjà propre. Voici ce qui change"
+}

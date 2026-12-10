@@ -1,0 +1,128 @@
+{
+ "slug": "oh-my-conciergerie-toulouse",
+ "mode": "apercu",
+ "site_actuel": "https://www.ohmyconciergerie.fr/",
+ "nom": "Oh My Conciergerie",
+ "nom_court": "Oh My Conciergerie",
+ "baseline": "Conciergerie Airbnb · Toulouse",
+ "ville": "Toulouse",
+ "titre_page": "Conciergerie Airbnb à Toulouse",
+ "accent": "#E11D48",
+ "motif": "maisons",
+ "devis": "conciergerie",
+ "initiales": "OM",
+ "avis": true,
+ "hero_etiquette": "Toulouse et environs",
+ "titre": [
+  "Votre location,",
+  "entre de bonnes",
+  "mains."
+ ],
+ "accroche": "Conciergerie Airbnb à Toulouse : optimisation des revenus, accueil, ménage professionnel, gardiennage et pack de démarrage.",
+ "faits": [
+  {
+   "t": "Note voyageurs 4,94/5",
+   "icone": "etoile"
+  },
+  {
+   "t": "Pack de démarrage offert jusqu'à 200 €",
+   "icone": "euro"
+  }
+ ],
+ "services_titre": "Ce qu'on gère pour vous",
+ "services_intro": "Une gestion clé en main, pour les propriétaires à Nice et à Antibes.",
+ "services": [
+  {
+   "t": "Revenus optimisés",
+   "d": "Airbnb et Booking.",
+   "icone": "graphique"
+  },
+  {
+   "t": "Accueil et ménage pro",
+   "d": "Remise de clés et entretien.",
+   "icone": "cle"
+  },
+  {
+   "t": "Décoration et home staging",
+   "d": "Avant la mise en location.",
+   "icone": "brillant"
+  },
+  {
+   "t": "Pack de démarrage",
+   "d": "Photos, livret numérique, conseils LMNP/LMP.",
+   "icone": "check"
+  }
+ ],
+ "engagements_titre": "Ce qui rassure un propriétaire",
+ "engagements_intro": "Tiré de votre site actuel.",
+ "engagements": [
+  {
+   "t": "Commission unique, aucun frais annexe",
+   "icone": "euro"
+  },
+  {
+   "t": "Ménage 4,95/5",
+   "icone": "etoile"
+  },
+  {
+   "t": "Offre Essentielle à 25 %",
+   "icone": "check"
+  },
+  {
+   "t": "Basée à Toulouse",
+   "icone": "repere"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Estimation gratuite",
+   "d": "Trois informations, une réponse sous 24 h."
+  },
+  {
+   "t": "Mise en location",
+   "d": "Annonce, prix et démarches auprès de la mairie."
+  },
+  {
+   "t": "Vous percevez vos revenus",
+   "d": "On gère les voyageurs, vous suivez vos revenus."
+  }
+ ],
+ "devis_titre": "Combien peut rapporter votre logement ?",
+ "devis_bouton": "Recevoir mon estimation",
+ "cta": "Estimer mes revenus",
+ "cta_court": "Estimation",
+ "devis_intro": "Gratuit, sans engagement, réponse sous 24 h.",
+ "contact": {
+  "tel": "06 37 16 65 30",
+  "email": "ohmyconciergerie@gmail.com",
+  "adresse": "Toulouse",
+  "horaires": [
+   [
+    "Contact",
+    "Sur rendez-vous"
+   ]
+  ]
+ },
+ "changements": [
+  "Votre note voyageurs mise en avant dès l'accueil",
+  "Votre commission unique expliquée en une phrase",
+  "Votre pack de démarrage détaillé",
+  "Une estimation gratuite depuis chaque écran",
+  "Votre adresse affichée"
+ ],
+ "theme": "light",
+ "note": "4,9/5",
+ "note_detail": "note voyageurs 4,94/5",
+ "chiffres": [
+  {
+   "n": "4,94",
+   "t": "note voyageurs sur 5"
+  }
+ ],
+ "villes": [
+  "Toulouse",
+  "Environs"
+ ],
+ "avis_intro": "Vos voyageurs vous notent 4,94/5 : c'est ce qui remplit votre calendrier.",
+ "changements_titre": "Votre site est déjà propre. Voici ce qui change"
+}

@@ -1,0 +1,132 @@
+{
+ "slug": "yume-conciergerie-toulouse",
+ "mode": "apercu",
+ "site_actuel": "https://www.yume-conciergerie.com/",
+ "nom": "Yumē Conciergerie",
+ "nom_court": "Yumē",
+ "baseline": "Conciergerie Airbnb · Toulouse",
+ "ville": "Toulouse",
+ "titre_page": "Conciergerie Airbnb à Toulouse",
+ "accent": "#C026D3",
+ "motif": "maisons",
+ "devis": "conciergerie",
+ "initiales": "YU",
+ "avis": true,
+ "hero_etiquette": "Hypercentre de Toulouse · 8 ans d'activité",
+ "titre": [
+  "Louez sans",
+  "y penser,",
+  "depuis 8 ans."
+ ],
+ "accroche": "Gestion de location courte durée dans l'hypercentre de Toulouse : ménage, linge hôtelier, assurance jusqu'à 50 000 € par an.",
+ "faits": [
+  {
+   "t": "8 ans d'activité",
+   "icone": "horloge"
+  },
+  {
+   "t": "Une trentaine de logements",
+   "icone": "maison"
+  }
+ ],
+ "services_titre": "Ce qu'on gère pour vous",
+ "services_intro": "Une gestion clé en main, pour les propriétaires à Nice et à Antibes.",
+ "services": [
+  {
+   "t": "Gestion complète",
+   "d": "Annonce, tarifs, accueil autonome.",
+   "icone": "cle"
+  },
+  {
+   "t": "Ménage et linge hôtelier",
+   "d": "Après chaque séjour.",
+   "icone": "brillant"
+  },
+  {
+   "t": "Litiges et dégradations",
+   "d": "Assurance jusqu'à 50 000 € par an.",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Démarches en mairie",
+   "d": "Numéro d'enregistrement, changement d'usage.",
+   "icone": "check"
+  }
+ ],
+ "engagements_titre": "Ce qui rassure un propriétaire",
+ "engagements_intro": "Tiré de votre site actuel.",
+ "engagements": [
+  {
+   "t": "25 % TTC, 0 € de frais de démarrage",
+   "icone": "euro"
+  },
+  {
+   "t": "Équipe de 14 personnes",
+   "icone": "personnes"
+  },
+  {
+   "t": "Disponible 7 j/7",
+   "icone": "horloge"
+  },
+  {
+   "t": "Sous-location à loyer fixe",
+   "icone": "check"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Estimation gratuite",
+   "d": "Trois informations, une réponse sous 24 h."
+  },
+  {
+   "t": "Mise en location",
+   "d": "Annonce, prix et démarches auprès de la mairie."
+  },
+  {
+   "t": "Vous percevez vos revenus",
+   "d": "On gère les voyageurs, vous suivez vos revenus."
+  }
+ ],
+ "devis_titre": "Combien peut rapporter votre logement ?",
+ "devis_bouton": "Recevoir mon estimation",
+ "cta": "Estimer mes revenus",
+ "cta_court": "Estimation",
+ "devis_intro": "Gratuit, sans engagement, réponse sous 24 h.",
+ "contact": {
+  "tel": "07 72 09 26 13",
+  "email": "hello@yume-conciergerie.com",
+  "adresse": "53 rue Lejeune, 31000 Toulouse",
+  "horaires": [
+   [
+    "Contact",
+    "7 j / 7"
+   ]
+  ]
+ },
+ "changements": [
+  "Vos 65 avis Google (4,9/5) mis en avant dès l'accueil",
+  "Vos deux offres (gestion et sous-location) comparées clairement",
+  "Votre assurance de 50 000 € mise en valeur",
+  "Une estimation gratuite depuis chaque écran",
+  "Vos chiffres clés en première vue"
+ ],
+ "theme": "light",
+ "note": "4,9/5",
+ "note_detail": "65 avis Google",
+ "chiffres": [
+  {
+   "n": "8",
+   "t": "ans d'activité"
+  },
+  {
+   "n": "65",
+   "t": "avis Google, 4,9 de moyenne"
+  }
+ ],
+ "villes": [
+  "Toulouse",
+  "Hypercentre"
+ ],
+ "avis_intro": "65 avis à 4,9 : la preuve que vos propriétaires vous recommandent.",
+ "changements_titre": "Votre site est déjà propre. Voici ce qui change"
+}

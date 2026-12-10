@@ -1,0 +1,135 @@
+{
+ "slug": "locatum-toulouse",
+ "mode": "apercu",
+ "site_actuel": "https://www.monlocatum.com/",
+ "nom": "Locatum",
+ "nom_court": "Locatum",
+ "baseline": "Conciergerie Airbnb · Toulouse",
+ "ville": "Toulouse",
+ "titre_page": "Conciergerie Airbnb à Toulouse",
+ "accent": "#0E7C66",
+ "motif": "maisons",
+ "devis": "conciergerie",
+ "initiales": "LO",
+ "avis": true,
+ "hero_etiquette": "Toulouse et périphérie",
+ "titre": [
+  "Votre logement",
+  "tourne à 90 %",
+  "d'occupation."
+ ],
+ "accroche": "Conciergerie Airbnb à Toulouse : annonce, pricing dynamique, ménage hôtelier, assistance 24 h/24 et reporting mensuel.",
+ "faits": [
+  {
+   "t": "90 % de taux d'occupation annoncé",
+   "icone": "graphique"
+  },
+  {
+   "t": "2 000+ nuitées gérées",
+   "icone": "maison"
+  }
+ ],
+ "services_titre": "Ce qu'on gère pour vous",
+ "services_intro": "Une gestion clé en main, pour les propriétaires à Nice et à Antibes.",
+ "services": [
+  {
+   "t": "Annonce et photos pro",
+   "d": "Création et optimisation.",
+   "icone": "brillant"
+  },
+  {
+   "t": "Pricing dynamique",
+   "d": "Ajusté chaque jour.",
+   "icone": "graphique"
+  },
+  {
+   "t": "Accueil et ménage hôtelier",
+   "d": "Linge et consommables inclus.",
+   "icone": "cle"
+  },
+  {
+   "t": "Assistance 24 h/24",
+   "d": "7 j/7 pour vos voyageurs.",
+   "icone": "bulle"
+  }
+ ],
+ "engagements_titre": "Ce qui rassure un propriétaire",
+ "engagements_intro": "Tiré de votre site actuel.",
+ "engagements": [
+  {
+   "t": "25 % tout inclus",
+   "icone": "euro"
+  },
+  {
+   "t": "Aucun engagement de durée",
+   "icone": "check"
+  },
+  {
+   "t": "Reporting mensuel",
+   "icone": "graphique"
+  },
+  {
+   "t": "Voyageurs vérifiés",
+   "icone": "bouclier"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Estimation gratuite",
+   "d": "Trois informations, une réponse sous 24 h."
+  },
+  {
+   "t": "Mise en location",
+   "d": "Annonce, prix et démarches auprès de la mairie."
+  },
+  {
+   "t": "Vous percevez vos revenus",
+   "d": "On gère les voyageurs, vous suivez vos revenus."
+  }
+ ],
+ "devis_titre": "Combien peut rapporter votre logement ?",
+ "devis_bouton": "Recevoir mon estimation",
+ "cta": "Estimer mes revenus",
+ "cta_court": "Estimation",
+ "devis_intro": "Gratuit, sans engagement, réponse sous 24 h.",
+ "contact": {
+  "tel": "",
+  "email": "contact.locatum@gmail.com",
+  "adresse": "Toulouse et périphérie",
+  "horaires": [
+   [
+    "Contact",
+    "Formulaire en ligne"
+   ]
+  ]
+ },
+ "changements": [
+  "Une adresse mail visible, pas seulement un formulaire",
+  "Votre commission « tout inclus » expliquée en une phrase",
+  "Vos 38 avis Google mis en avant",
+  "Une estimation gratuite depuis chaque écran",
+  "Vos chiffres clés (2 000 nuitées, 90 %) en première vue"
+ ],
+ "theme": "light",
+ "note": "4,9/5",
+ "note_detail": "38 avis Google",
+ "chiffres": [
+  {
+   "n": "2000+",
+   "t": "nuitées gérées"
+  },
+  {
+   "n": "38",
+   "t": "avis Google, 4,9 de moyenne"
+  }
+ ],
+ "villes": [
+  "Toulouse",
+  "Blagnac",
+  "Colomiers",
+  "Balma",
+  "Tournefeuille"
+ ],
+ "avis_intro": "38 avis à 4,9 : ce sont eux qui rassurent un propriétaire avant d'appeler.",
+ "changements_titre": "Votre site est déjà propre. Voici ce qui change"
+}
