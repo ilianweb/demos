@@ -1,0 +1,131 @@
+{
+ "slug": "happy-keys-nice",
+ "mode": "apercu",
+ "site_actuel": "https://www.happykeysconciergerie.com/",
+ "nom": "Happy Keys Conciergerie",
+ "nom_court": "Happy Keys",
+ "baseline": "Conciergerie Airbnb · Nice",
+ "ville": "Nice",
+ "titre_page": "Conciergerie Airbnb à Nice",
+ "accent": "#16A34A",
+ "motif": "maisons",
+ "devis": "conciergerie",
+ "initiales": "HK",
+ "avis": true,
+ "hero_etiquette": "Nice et alentours · depuis 2018",
+ "titre": [
+  "Vos clés",
+  "entre de bonnes",
+  "mains à Nice."
+ ],
+ "accroche": "Conciergerie à Nice depuis 2018 : accueil voyageurs en français, anglais et espagnol, ménage, annonces et optimisation des revenus.",
+ "faits": [
+  {
+   "t": "Depuis 2018",
+   "icone": "horloge"
+  },
+  {
+   "t": "Service 24 h/24",
+   "icone": "check"
+  }
+ ],
+ "services_titre": "Ce qu'on gère pour vous",
+ "services_intro": "Une gestion clé en main, pour les propriétaires à Nice et à Antibes.",
+ "services": [
+  {
+   "t": "Accueil voyageurs",
+   "d": "Remise des clés, check-in, conseils.",
+   "icone": "cle"
+  },
+  {
+   "t": "Ménage et nettoyage",
+   "d": "Intérieur et extérieur.",
+   "icone": "brillant"
+  },
+  {
+   "t": "Gestion d'annonces",
+   "d": "Airbnb et Booking.",
+   "icone": "graphique"
+  },
+  {
+   "t": "Optimisation des revenus",
+   "d": "Prix ajustés en temps réel.",
+   "icone": "euro"
+  }
+ ],
+ "engagements_titre": "Ce qui rassure un propriétaire",
+ "engagements_intro": "Tiré de votre site actuel.",
+ "engagements": [
+  {
+   "t": "Pas de frais cachés",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Service de conciergerie 24 h/24",
+   "icone": "horloge"
+  },
+  {
+   "t": "Accueil en 3 langues",
+   "icone": "bulle"
+  },
+  {
+   "t": "Depuis 2018",
+   "icone": "horloge"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Estimation gratuite",
+   "d": "Trois informations, une réponse sous 24 h."
+  },
+  {
+   "t": "Mise en location",
+   "d": "Annonce, prix et démarches auprès de la mairie."
+  },
+  {
+   "t": "Vous percevez vos revenus",
+   "d": "On gère les voyageurs, vous suivez vos revenus."
+  }
+ ],
+ "devis_titre": "Combien peut rapporter votre logement ?",
+ "devis_bouton": "Recevoir mon estimation",
+ "cta": "Estimer mes revenus",
+ "cta_court": "Estimation",
+ "devis_intro": "Gratuit, sans engagement, réponse sous 24 h.",
+ "contact": {
+  "tel": "06 98 42 86 36",
+  "email": "happykeysconciergerie@gmail.com",
+  "adresse": "6 rue Bavastro, 06300 Nice",
+  "horaires": [
+   [
+    "Contact",
+    "Sur rendez-vous"
+   ]
+  ]
+ },
+ "changements": [
+  "Vos tarifs affichés clairement, sans cliquer",
+  "Vos avis Google mis en avant dès l'accueil",
+  "Votre accueil en trois langues valorisé",
+  "Une estimation gratuite depuis chaque écran",
+  "Une seule adresse mail visible"
+ ],
+ "theme": "light",
+ "note": "4,9/5",
+ "note_detail": "avis Google",
+ "chiffres": [
+  {
+   "n": "2018",
+   "t": "année de création"
+  }
+ ],
+ "villes": [
+  "Nice",
+  "Villefranche-sur-Mer",
+  "Cagnes-sur-Mer",
+  "Saint-Laurent-du-Var",
+  "Cap-Ferrat"
+ ],
+ "avis_intro": "Vos avis 5 étoiles sont votre meilleur argument.",
+ "changements_titre": "Votre site est déjà propre. Voici ce qui change"
+}

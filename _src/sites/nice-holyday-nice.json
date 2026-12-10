@@ -1,0 +1,128 @@
+{
+ "slug": "nice-holyday-nice",
+ "mode": "apercu",
+ "site_actuel": "https://www.niceholyday.com/",
+ "nom": "Nice Holyday",
+ "nom_court": "Nice Holyday",
+ "baseline": "Conciergerie Airbnb · Nice",
+ "ville": "Nice",
+ "titre_page": "Conciergerie Airbnb à Nice",
+ "accent": "#DB2777",
+ "motif": "maisons",
+ "devis": "conciergerie",
+ "initiales": "NH",
+ "avis": true,
+ "hero_etiquette": "Nice et Côte d'Azur",
+ "titre": [
+  "Votre location",
+  "sur la Riviera,",
+  "vue par des voyageurs."
+ ],
+ "accroche": "Conciergerie de Damien et Coralie à Nice : annonces, accueil, ménage, linge et services premium (bateau, voiture, chauffeur).",
+ "faits": [
+  {
+   "t": "Couple d'hôtes à Nice",
+   "icone": "personnes"
+  },
+  {
+   "t": "100+ logements testés",
+   "icone": "maison"
+  }
+ ],
+ "services_titre": "Ce qu'on gère pour vous",
+ "services_intro": "Une gestion clé en main, pour les propriétaires à Nice et à Antibes.",
+ "services": [
+  {
+   "t": "Annonce et photos pro",
+   "d": "Création et mise à jour des tarifs.",
+   "icone": "brillant"
+  },
+  {
+   "t": "Accueil voyageurs",
+   "d": "Check-in et check-out.",
+   "icone": "cle"
+  },
+  {
+   "t": "Ménage et blanchisserie",
+   "d": "Après chaque séjour.",
+   "icone": "check"
+  },
+  {
+   "t": "Services premium",
+   "d": "Bateau, voiture, chauffeur.",
+   "icone": "etoile"
+  }
+ ],
+ "engagements_titre": "Ce qui rassure un propriétaire",
+ "engagements_intro": "Tiré de votre site actuel.",
+ "engagements": [
+  {
+   "t": "Interlocuteurs uniques",
+   "icone": "personnes"
+  },
+  {
+   "t": "Partenaires locaux sélectionnés",
+   "icone": "repere"
+  },
+  {
+   "t": "Gestion complète",
+   "icone": "check"
+  },
+  {
+   "t": "Basés à Nice",
+   "icone": "repere"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Estimation gratuite",
+   "d": "Trois informations, une réponse sous 24 h."
+  },
+  {
+   "t": "Mise en location",
+   "d": "Annonce, prix et démarches auprès de la mairie."
+  },
+  {
+   "t": "Vous percevez vos revenus",
+   "d": "On gère les voyageurs, vous suivez vos revenus."
+  }
+ ],
+ "devis_titre": "Combien peut rapporter votre logement ?",
+ "devis_bouton": "Recevoir mon estimation",
+ "cta": "Estimer mes revenus",
+ "cta_court": "Estimation",
+ "devis_intro": "Gratuit, sans engagement, réponse sous 24 h.",
+ "contact": {
+  "tel": "06 58 00 53 10",
+  "email": "niceholyday.conciergerie@gmail.com",
+  "adresse": "121 boulevard Napoléon III, Nice",
+  "horaires": [
+   [
+    "Contact",
+    "Sur rendez-vous"
+   ]
+  ]
+ },
+ "changements": [
+  "Votre histoire de couple d'hôtes mise en avant",
+  "Vos services premium présentés clairement",
+  "Vos avis Google affichés comme preuve",
+  "Une estimation gratuite depuis chaque écran",
+  "Votre adresse et votre numéro visibles partout"
+ ],
+ "theme": "light",
+ "note": "4,8/5",
+ "note_detail": "avis Google",
+ "chiffres": [
+  {
+   "n": "100+",
+   "t": "logements testés par vos fondateurs"
+  }
+ ],
+ "villes": [
+  "Nice",
+  "Côte d'Azur"
+ ],
+ "avis_intro": "Vos propriétaires vous recommandent : c'est ce qui rassure avant d'appeler.",
+ "changements_titre": "Votre site est déjà propre. Voici ce qui change"
+}

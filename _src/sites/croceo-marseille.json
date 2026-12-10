@@ -1,0 +1,133 @@
+{
+ "slug": "croceo-marseille",
+ "mode": "apercu",
+ "site_actuel": "https://www.croceo.fr/",
+ "nom": "Croceo",
+ "nom_court": "Croceo",
+ "baseline": "Conciergerie Airbnb · Marseille",
+ "ville": "Marseille",
+ "titre_page": "Conciergerie Airbnb à Marseille",
+ "accent": "#0F766E",
+ "motif": "maisons",
+ "devis": "conciergerie",
+ "initiales": "CR",
+ "avis": true,
+ "hero_etiquette": "Marseille et Provence",
+ "titre": [
+  "Votre logement,",
+  "entre les mains",
+  "de 200 hôtes."
+ ],
+ "accroche": "Conciergerie Airbnb basée à Marseille : plus de 200 logements, 40 destinations et diffusion sur plus de 10 plateformes.",
+ "faits": [
+  {
+   "t": "200+ logements",
+   "icone": "maison"
+  },
+  {
+   "t": "Plus de 10 plateformes",
+   "icone": "graphique"
+  }
+ ],
+ "services_titre": "Ce qu'on gère pour vous",
+ "services_intro": "Une gestion clé en main, pour les propriétaires à Nice et à Antibes.",
+ "services": [
+  {
+   "t": "Conciergerie Airbnb",
+   "d": "Gestion courte durée complète.",
+   "icone": "cle"
+  },
+  {
+   "t": "Gestion locative",
+   "d": "Location longue durée.",
+   "icone": "maison"
+  },
+  {
+   "t": "Vente immobilière",
+   "d": "Accompagnement à la vente.",
+   "icone": "euro"
+  },
+  {
+   "t": "Assistance 7 j/7",
+   "d": "Pour vos voyageurs.",
+   "icone": "bulle"
+  }
+ ],
+ "engagements_titre": "Ce qui rassure un propriétaire",
+ "engagements_intro": "Tiré de votre site actuel.",
+ "engagements": [
+  {
+   "t": "4,8/5 sur 2 988 avis Airbnb",
+   "icone": "etoile"
+  },
+  {
+   "t": "40+ destinations",
+   "icone": "repere"
+  },
+  {
+   "t": "Diffusion sur 10+ plateformes",
+   "icone": "graphique"
+  },
+  {
+   "t": "Basée à Marseille",
+   "icone": "repere"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Estimation gratuite",
+   "d": "Trois informations, une réponse sous 24 h."
+  },
+  {
+   "t": "Mise en location",
+   "d": "Annonce, prix et démarches auprès de la mairie."
+  },
+  {
+   "t": "Vous percevez vos revenus",
+   "d": "On gère les voyageurs, vous suivez vos revenus."
+  }
+ ],
+ "devis_titre": "Combien peut rapporter votre logement ?",
+ "devis_bouton": "Recevoir mon estimation",
+ "cta": "Estimer mes revenus",
+ "cta_court": "Estimation",
+ "devis_intro": "Gratuit, sans engagement, réponse sous 24 h.",
+ "contact": {
+  "tel": "04 11 92 00 14",
+  "email": "contact@croceo.fr",
+  "adresse": "Marseille",
+  "horaires": [
+   [
+    "Contact",
+    "Sur rendez-vous"
+   ]
+  ]
+ },
+ "changements": [
+  "Vos 200+ logements et votre note Airbnb en première vue",
+  "Vos trois métiers présentés clairement",
+  "Vos honoraires visibles sans cliquer",
+  "Une estimation gratuite depuis chaque écran",
+  "Votre numéro visible partout"
+ ],
+ "theme": "light",
+ "note": "4,8/5",
+ "note_detail": "2 988 avis Airbnb",
+ "chiffres": [
+  {
+   "n": "200+",
+   "t": "logements"
+  },
+  {
+   "n": "2 988",
+   "t": "avis Airbnb, 4,8 de moyenne"
+  }
+ ],
+ "villes": [
+  "Marseille",
+  "Provence",
+  "Côte d'Azur"
+ ],
+ "avis_intro": "Près de 3 000 avis à 4,8 : c'est ce qui remplit votre calendrier.",
+ "changements_titre": "Votre site est déjà propre. Voici ce qui change"
+}

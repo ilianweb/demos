@@ -1,0 +1,130 @@
+{
+ "slug": "lm-sud-conciergerie-montpellier",
+ "mode": "apercu",
+ "site_actuel": "https://lmsudconciergerie.com",
+ "nom": "LM Sud Conciergerie",
+ "nom_court": "LM Sud",
+ "baseline": "Conciergerie Airbnb · Montpellier",
+ "ville": "Montpellier",
+ "titre_page": "Conciergerie Airbnb à Montpellier",
+ "accent": "#0891B2",
+ "motif": "maisons",
+ "devis": "conciergerie",
+ "initiales": "LM",
+ "avis": true,
+ "hero_etiquette": "Montpellier Sud et plages",
+ "titre": [
+  "Votre logement,",
+  "géré avec soin",
+  "près des plages."
+ ],
+ "accroche": "Gestion Airbnb personnalisée et humaine à Montpellier Sud, Palavas-les-Flots, Grabels et Vic-la-Gardiole.",
+ "faits": [
+  {
+   "t": "43 logements gérés",
+   "icone": "maison"
+  },
+  {
+   "t": "Gestion humaine",
+   "icone": "personnes"
+  }
+ ],
+ "services_titre": "Ce qu'on gère pour vous",
+ "services_intro": "Une gestion clé en main, pour les propriétaires à Nice et à Antibes.",
+ "services": [
+  {
+   "t": "Gestion Airbnb",
+   "d": "Annonce, accueil, suivi.",
+   "icone": "cle"
+  },
+  {
+   "t": "Estimation de revenus",
+   "d": "Gratuite depuis le site.",
+   "icone": "graphique"
+  },
+  {
+   "t": "Serrures connectées",
+   "d": "Installées sans frais.",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Linge intégré",
+   "d": "Ménage et blanchisserie.",
+   "icone": "brillant"
+  }
+ ],
+ "engagements_titre": "Ce qui rassure un propriétaire",
+ "engagements_intro": "Tiré de votre site actuel.",
+ "engagements": [
+  {
+   "t": "Installation de serrures connectées offerte",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Blanchisserie intégrée",
+   "icone": "brillant"
+  },
+  {
+   "t": "43 logements gérés",
+   "icone": "maison"
+  },
+  {
+   "t": "Équipe locale",
+   "icone": "repere"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Estimation gratuite",
+   "d": "Trois informations, une réponse sous 24 h."
+  },
+  {
+   "t": "Mise en location",
+   "d": "Annonce, prix et démarches auprès de la mairie."
+  },
+  {
+   "t": "Vous percevez vos revenus",
+   "d": "On gère les voyageurs, vous suivez vos revenus."
+  }
+ ],
+ "devis_titre": "Combien peut rapporter votre logement ?",
+ "devis_bouton": "Recevoir mon estimation",
+ "cta": "Estimer mes revenus",
+ "cta_court": "Estimation",
+ "devis_intro": "Gratuit, sans engagement, réponse sous 24 h.",
+ "contact": {
+  "tel": "07 56 98 64 01",
+  "email": "contact@lmsudconciergerie.com",
+  "adresse": "81 rue Marius Carrieu, 34080 Montpellier",
+  "horaires": [
+   [
+    "Contact",
+    "Sur rendez-vous"
+   ]
+  ]
+ },
+ "changements": [
+  "Votre estimation de revenus accessible dès l'accueil",
+  "Vos 43 logements mis en avant",
+  "Vos avis Google affichés comme preuve",
+  "Votre offre expliquée en trois étapes",
+  "Votre adresse et votre numéro visibles partout"
+ ],
+ "theme": "light",
+ "note": "5,0/5",
+ "note_detail": "avis Google",
+ "chiffres": [
+  {
+   "n": "43",
+   "t": "logements gérés"
+  }
+ ],
+ "villes": [
+  "Montpellier Sud",
+  "Palavas-les-Flots",
+  "Grabels",
+  "Vic-la-Gardiole"
+ ],
+ "avis_intro": "Vos propriétaires vous recommandent : c'est ce qui rassure avant d'appeler.",
+ "changements_titre": "Votre site est déjà propre. Voici ce qui change"
+}

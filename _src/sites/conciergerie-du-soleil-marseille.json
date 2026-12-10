@@ -1,0 +1,129 @@
+{
+ "slug": "conciergerie-du-soleil-marseille",
+ "mode": "apercu",
+ "site_actuel": "https://laconciergeriedusoleil.fr",
+ "nom": "La Conciergerie du Soleil",
+ "nom_court": "Conciergerie du Soleil",
+ "baseline": "Conciergerie Airbnb · Marseille",
+ "ville": "Marseille",
+ "titre_page": "Conciergerie Airbnb à Marseille",
+ "accent": "#EA580C",
+ "motif": "maisons",
+ "devis": "conciergerie",
+ "initiales": "CS",
+ "avis": true,
+ "hero_etiquette": "Marseille, Aix et Côte Varoise",
+ "titre": [
+  "Votre bien,",
+  "au soleil",
+  "et bien tenu."
+ ],
+ "accroche": "Conciergerie Airbnb à Marseille, Aix-en-Provence et Saint-Tropez : accueil, ménage, linge, maintenance et audit offert.",
+ "faits": [
+  {
+   "t": "Assistance 7 j/7",
+   "icone": "horloge"
+  },
+  {
+   "t": "Audit initial offert",
+   "icone": "check"
+  }
+ ],
+ "services_titre": "Ce qu'on gère pour vous",
+ "services_intro": "Une gestion clé en main, pour les propriétaires à Nice et à Antibes.",
+ "services": [
+  {
+   "t": "Accueil voyageurs",
+   "d": "Remise des clés, assistance 7 j/7.",
+   "icone": "cle"
+  },
+  {
+   "t": "Ménage et linge",
+   "d": "Après chaque séjour.",
+   "icone": "brillant"
+  },
+  {
+   "t": "Prix dynamiques",
+   "d": "Annonces multi-plateformes.",
+   "icone": "graphique"
+  },
+  {
+   "t": "Maintenance technique",
+   "d": "Petites réparations suivies.",
+   "icone": "outil"
+  }
+ ],
+ "engagements_titre": "Ce qui rassure un propriétaire",
+ "engagements_intro": "Tiré de votre site actuel.",
+ "engagements": [
+  {
+   "t": "20 à 25 % tout compris",
+   "icone": "euro"
+  },
+  {
+   "t": "Réponse sous 24 h",
+   "icone": "horloge"
+  },
+  {
+   "t": "Audit initial gratuit",
+   "icone": "check"
+  },
+  {
+   "t": "3 zones couvertes",
+   "icone": "repere"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Estimation gratuite",
+   "d": "Trois informations, une réponse sous 24 h."
+  },
+  {
+   "t": "Mise en location",
+   "d": "Annonce, prix et démarches auprès de la mairie."
+  },
+  {
+   "t": "Vous percevez vos revenus",
+   "d": "On gère les voyageurs, vous suivez vos revenus."
+  }
+ ],
+ "devis_titre": "Combien peut rapporter votre logement ?",
+ "devis_bouton": "Recevoir mon estimation",
+ "cta": "Estimer mes revenus",
+ "cta_court": "Estimation",
+ "devis_intro": "Gratuit, sans engagement, réponse sous 24 h.",
+ "contact": {
+  "tel": "06 29 93 42 70",
+  "email": "contact@laconciergeriedusoleil.fr",
+  "adresse": "150B rue Paradis, 13006 Marseille",
+  "horaires": [
+   [
+    "Contact",
+    "Sur rendez-vous"
+   ]
+  ]
+ },
+ "changements": [
+  "Vos tarifs (20 à 25 % tout compris) expliqués en une phrase",
+  "Votre audit gratuit mis en avant",
+  "Vos trois zones clairement présentées",
+  "Une estimation gratuite depuis chaque écran",
+  "Vos avis Google affichés comme preuve"
+ ],
+ "theme": "light",
+ "note": "4,8/5",
+ "note_detail": "avis Google",
+ "chiffres": [
+  {
+   "n": "7/7",
+   "t": "assistance voyageurs"
+  }
+ ],
+ "villes": [
+  "Marseille",
+  "Aix-en-Provence",
+  "Saint-Tropez"
+ ],
+ "avis_intro": "Vos propriétaires vous recommandent : c'est ce qui rassure avant d'appeler.",
+ "changements_titre": "Votre site est déjà propre. Voici ce qui change"
+}

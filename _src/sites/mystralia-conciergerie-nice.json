@@ -1,0 +1,133 @@
+{
+ "slug": "mystralia-conciergerie-nice",
+ "mode": "apercu",
+ "site_actuel": "https://mystralia-conciergerie.fr",
+ "nom": "Mystralia Conciergerie",
+ "nom_court": "Mystralia",
+ "baseline": "Conciergerie Airbnb · Nice",
+ "ville": "Nice",
+ "titre_page": "Conciergerie Airbnb à Nice",
+ "accent": "#6D28D9",
+ "motif": "maisons",
+ "devis": "conciergerie",
+ "initiales": "MY",
+ "avis": true,
+ "hero_etiquette": "Nice · Superhost depuis 2024",
+ "titre": [
+  "Vos locations",
+  "à Nice,",
+  "sans y penser."
+ ],
+ "accroche": "Gestion complète de votre location courte durée à Nice : annonce, ménage hôtelier, tarifs dynamiques, assurance dommages jusqu'à 50 000 € par an.",
+ "faits": [
+  {
+   "t": "30 appartements gérés à Nice",
+   "icone": "maison"
+  },
+  {
+   "t": "Superhost depuis 2024",
+   "icone": "etoile"
+  }
+ ],
+ "services_titre": "Ce qu'on gère pour vous",
+ "services_intro": "Une gestion clé en main, pour les propriétaires à Nice et à Antibes.",
+ "services": [
+  {
+   "t": "Annonce et photos pro",
+   "d": "Au moins 20 photos offertes.",
+   "icone": "brillant"
+  },
+  {
+   "t": "Tarifs dynamiques",
+   "d": "Ajustés avec PriceLabs.",
+   "icone": "graphique"
+  },
+  {
+   "t": "Ménage et linge hôtelier",
+   "d": "Après chaque séjour.",
+   "icone": "cle"
+  },
+  {
+   "t": "Portail propriétaire",
+   "d": "Calendrier et rapport mensuel.",
+   "icone": "calendrier"
+  }
+ ],
+ "engagements_titre": "Ce qui rassure un propriétaire",
+ "engagements_intro": "Tiré de votre site actuel.",
+ "engagements": [
+  {
+   "t": "25 % TTC, aucun frais d'entrée",
+   "icone": "euro"
+  },
+  {
+   "t": "Sans engagement",
+   "icone": "check"
+  },
+  {
+   "t": "Assurance jusqu'à 50 000 € par an",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Messages voyageurs en 3 minutes",
+   "icone": "horloge"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Estimation gratuite",
+   "d": "Trois informations, une réponse sous 24 h."
+  },
+  {
+   "t": "Mise en location",
+   "d": "Annonce, prix et démarches auprès de la mairie."
+  },
+  {
+   "t": "Vous percevez vos revenus",
+   "d": "On gère les voyageurs, vous suivez vos revenus."
+  }
+ ],
+ "devis_titre": "Combien peut rapporter votre logement ?",
+ "devis_bouton": "Recevoir mon estimation",
+ "cta": "Estimer mes revenus",
+ "cta_court": "Estimation",
+ "devis_intro": "Gratuit, sans engagement, réponse sous 24 h.",
+ "contact": {
+  "tel": "06 68 11 16 97",
+  "email": "contact@mystralia-conciergerie.fr",
+  "adresse": "18 rue Masséna, 06000 Nice",
+  "horaires": [
+   [
+    "Contact",
+    "Sur rendez-vous"
+   ]
+  ]
+ },
+ "changements": [
+  "Vos 107 avis Google (5,0/5) mis en avant dès l'accueil",
+  "Vos 25 % tout compris expliqués en une phrase",
+  "Votre premier mois offert mis en valeur",
+  "Une estimation gratuite depuis chaque écran",
+  "Vos chiffres clés en première vue"
+ ],
+ "theme": "light",
+ "note": "5,0/5",
+ "note_detail": "107 avis Google",
+ "chiffres": [
+  {
+   "n": "107",
+   "t": "avis Google, 5,0 de moyenne"
+  },
+  {
+   "n": "30",
+   "t": "appartements gérés à Nice"
+  }
+ ],
+ "villes": [
+  "Nice",
+  "Cagnes-sur-Mer",
+  "Beaulieu-sur-Mer"
+ ],
+ "avis_intro": "107 avis à 5,0 : la meilleure preuve pour un propriétaire.",
+ "changements_titre": "Votre site est déjà propre. Voici ce qui change"
+}

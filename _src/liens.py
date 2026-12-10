@@ -101,10 +101,10 @@ h1{{font-stretch:125%;font-weight:800;font-size:2rem;letter-spacing:-.03em;line-
 <body>
 <main>
 <h1>Envoi des mails</h1>
-<p class="how">Ouvre le brouillon dans Gmail. Ici, touche <b>Copier le lien</b>, puis dans Gmail touche deux fois la ligne « COLLER ICI » et <b>Coller</b>. Fais pareil avec <b>Ma signature</b> sous « Ilian ».</p>
+<p class="how">Ouvre le brouillon dans Gmail. Ici, touche <b>Copier le lien</b>, puis dans Gmail touche deux fois la ligne « COLLER ICI » et <b>Coller</b>. Puis copie <b>Mon site</b> et colle-le sous ta signature.</p>
 <div class="mine">
-  <span class="lbl"><span class="t">Ma signature</span><span class="s">à coller sous « Ilian »</span></span>
-  <button class="btn copy" type="button" data-url="{e(SIGNATURE)}" data-keep>{COPY}<span>Copier</span></button>
+  <span class="lbl"><span class="t">Mon site</span><span class="s">à coller sous ta signature</span></span>
+  <button class="btn copy" type="button" data-url="{e(cfg["mon_site"])}" data-keep>{COPY}<span>Copier</span></button>
 </div>
 {"".join(sections) if any(l["etat"] == "a_envoyer" for l in cfg["lots"]) else '<p class="empty">Aucun lot à envoyer pour l’instant. Le prochain apparaîtra ici.</p>' + "".join(sections)}
 </main>
