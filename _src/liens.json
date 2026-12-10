@@ -224,7 +224,7 @@
   },
   {
    "titre": "Lot 3 · 10/12",
-   "etat": "a_envoyer",
+   "etat": "envoye",
    "prospects": [
     {
      "nom": "Air Déménagement Bordeaux",
@@ -278,7 +278,8 @@
      "nom": "BNBeFree",
      "slug": "bnbefree-lille"
     }
-   ]
+   ],
+   "date": "Envoyé le 10/12, relance le 13/12"
   }
  ]
 }
