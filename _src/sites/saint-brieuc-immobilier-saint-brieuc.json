@@ -1,0 +1,131 @@
+{
+ "slug": "saint-brieuc-immobilier-saint-brieuc",
+ "mode": "apercu",
+ "nom": "S.B.I – Saint-Brieuc Immobilier",
+ "nom_court": "S.B.I",
+ "baseline": "Agence immobilière · Saint-Brieuc",
+ "ville": "Saint-Brieuc",
+ "titre_page": "Agence immobilière à Saint-Brieuc",
+ "accent": "#3B5BDB",
+ "devis": "immobilier",
+ "theme": "dark",
+ "hero_etiquette": "Saint-Brieuc · depuis 1999",
+ "titre": [
+  "Votre projet",
+  "immobilier",
+  "à Saint-Brieuc."
+ ],
+ "accroche": "Agence immobilière au centre de Saint-Brieuc depuis 1999 : estimation, vente et achat dans la région briochine.",
+ "faits": [
+  {
+   "t": "Depuis 1999",
+   "icone": "horloge"
+  },
+  {
+   "t": "Adhérente FNAIM",
+   "icone": "bouclier"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Vente et achat",
+   "d": "Appartements, maisons, terrains, immeubles et locaux professionnels.",
+   "icone": "maison"
+  },
+  {
+   "t": "Estimation",
+   "d": "Estimation de votre bien, avec un outil en ligne.",
+   "icone": "euro"
+  },
+  {
+   "t": "Biens de prestige",
+   "d": "Diffusion des biens d'exception sur des sites spécialisés.",
+   "icone": "cle"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Agence créée en 1999",
+   "icone": "etoile"
+  },
+  {
+   "t": "En centre-ville de Saint-Brieuc",
+   "icone": "horloge"
+  },
+  {
+   "t": "Adhérente FNAIM",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Diffusion des annonces sur plusieurs portails",
+   "icone": "personnes"
+  }
+ ],
+ "devis_note": "Vos informations servent uniquement à vous recontacter.",
+ "devis_intro": "Quelques informations suffisent pour préparer votre demande.",
+ "contact": {
+  "tel": "02 96 68 19 99",
+  "email": "sbi@st-brieuc-immobilier.fr",
+  "adresse": "4 rue Saint-Benoît, 22000 Saint-Brieuc",
+  "horaires": [
+   [
+    "Lundi",
+    "Sur rendez-vous"
+   ],
+   [
+    "Mardi – vendredi",
+    "9 h 15 – 12 h / 14 h – 19 h"
+   ],
+   [
+    "Samedi",
+    "9 h 15 – 12 h / 14 h – 18 h"
+   ]
+  ]
+ },
+ "villes": [
+  "Saint-Brieuc",
+  "Plérin",
+  "Pordic",
+  "Binic",
+  "Langueux",
+  "Pléneuf-Val-André"
+ ],
+ "changements_titre": "Ce que cet aperçu met en avant",
+ "site_actuel": "https://www.st-brieuc-immobilier.fr/",
+ "cta": "Faire estimer mon bien",
+ "cta_court": "Estimation",
+ "devis_titre": "Parlez-nous de votre projet",
+ "devis_bouton": "Envoyer ma demande",
+ "devis_kicker": "Votre projet",
+ "etapes": [
+  {
+   "t": "Vous décrivez votre projet",
+   "d": "Vendre, acheter ou louer."
+  },
+  {
+   "t": "On étudie votre bien",
+   "d": "Estimation et conseils."
+  },
+  {
+   "t": "On vous accompagne",
+   "d": "Jusqu'à la signature."
+  }
+ ],
+ "avis": false,
+ "chiffres": [
+  {
+   "n": "5,0/5",
+   "t": "d'avis clients sur Immodvisor"
+  }
+ ],
+ "changements": [
+  "Une demande d'estimation dès l'accueil",
+  "Vos services lisibles d'un coup d'œil sur téléphone",
+  "Un bouton pour appeler toujours à portée de pouce",
+  "Vos points forts mis en avant"
+ ]
+}

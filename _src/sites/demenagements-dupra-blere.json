@@ -1,0 +1,136 @@
+{
+ "slug": "demenagements-dupra-blere",
+ "mode": "apercu",
+ "nom": "Déménagements Dupra",
+ "nom_court": "Dupra",
+ "baseline": "Déménagement · Tours",
+ "ville": "Tours",
+ "titre_page": "Déménagement à Tours",
+ "accent": "#C2255C",
+ "devis": "demenagement",
+ "theme": "light",
+ "hero_etiquette": "Bléré · Tours · Amboise · Loches",
+ "titre": [
+  "Déménager",
+  "à Tours,",
+  "sereinement."
+ ],
+ "accroche": "Déménageur à Bléré, près de Tours : particuliers, entreprises, pianos, monte-meubles et garde-meubles.",
+ "faits": [
+  {
+   "t": "Pianos et charges lourdes",
+   "icone": "outil"
+  },
+  {
+   "t": "Chambre Syndicale du Déménagement",
+   "icone": "bouclier"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Déménagement",
+   "d": "Particuliers, professionnels, seniors et militaires.",
+   "icone": "brillant"
+  },
+  {
+   "t": "Pianos",
+   "d": "Transport de pianos et manutention de charges lourdes.",
+   "icone": "outil"
+  },
+  {
+   "t": "Monte-meubles",
+   "d": "Location de monte-meubles.",
+   "icone": "outil"
+  },
+  {
+   "t": "Garde-meubles",
+   "d": "Stockage et garde-meubles.",
+   "icone": "cle"
+  },
+  {
+   "t": "Emballage",
+   "d": "Vente ou location de matériel d'emballage.",
+   "icone": "carton"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Plus de 8 ans d'expérience",
+   "icone": "etoile"
+  },
+  {
+   "t": "Adhérent à la Chambre Syndicale du Déménagement",
+   "icone": "horloge"
+  },
+  {
+   "t": "Transport d'œuvres d'art",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Interventions en France métropolitaine",
+   "icone": "personnes"
+  }
+ ],
+ "devis_note": "Vos informations servent uniquement à vous recontacter.",
+ "devis_intro": "Quelques informations suffisent pour préparer votre demande.",
+ "contact": {
+  "tel": "02 85 73 50 35",
+  "email": "contact@demenagements-dupra.com",
+  "adresse": "10 rue Marc Seguin, 37150 Bléré",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "9 h – 12 h 30, 14 h – 17 h 30"
+   ]
+  ]
+ },
+ "villes": [
+  "Tours",
+  "Saint-Cyr-sur-Loire",
+  "Amboise",
+  "Loches",
+  "France métropolitaine"
+ ],
+ "changements_titre": "Ce que cet aperçu met en avant",
+ "site_actuel": "https://www.demenagements-dupra.com/",
+ "cta": "Demander un devis",
+ "cta_court": "Devis",
+ "devis_titre": "Votre devis",
+ "devis_bouton": "Recevoir mon devis",
+ "devis_kicker": "Devis",
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone."
+  },
+  {
+   "t": "On fixe le volume et la date",
+   "d": "Pour préparer le jour J."
+  },
+  {
+   "t": "On déménage, vous vous installez",
+   "d": "Chargement, transport, installation."
+  }
+ ],
+ "avis": false,
+ "chiffres": [
+  {
+   "n": "8",
+   "t": "ans d'expérience et plus"
+  },
+  {
+   "n": "4,7/5",
+   "t": "sur Plus que pro (59 avis)"
+  }
+ ],
+ "changements": [
+  "Une demande de devis dès l'accueil",
+  "Vos services lisibles d'un coup d'œil sur téléphone",
+  "Un bouton pour appeler toujours à portée de pouce",
+  "Vos points forts mis en avant"
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "slug": "delacquis-contini-valence",
+ "mode": "apercu",
+ "nom": "Déménagement Delacquis Contini",
+ "nom_court": "Delacquis",
+ "baseline": "Déménagement · Valence",
+ "ville": "Valence",
+ "titre_page": "Déménagement à Valence",
+ "accent": "#B8860B",
+ "devis": "demenagement",
+ "theme": "light",
+ "hero_etiquette": "Valence · depuis 28 ans",
+ "titre": [
+  "Déménager",
+  "à Valence,",
+  "sereinement."
+ ],
+ "accroche": "Déménageur à Valence actif depuis 28 ans : particuliers, entreprises, international et garde-meubles.",
+ "faits": [
+  {
+   "t": "France, DOM-TOM et Europe",
+   "icone": "repere"
+  },
+  {
+   "t": "Garde-meubles et box",
+   "icone": "cle"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Particuliers",
+   "d": "Déménagement de particuliers, militaires et retraités.",
+   "icone": "camion"
+  },
+  {
+   "t": "Entreprises",
+   "d": "Bureaux, usines, administrations et collectivités.",
+   "icone": "personnes"
+  },
+  {
+   "t": "International",
+   "d": "Déménagements internationaux.",
+   "icone": "repere"
+  },
+  {
+   "t": "Garde-meubles",
+   "d": "Location de garde-meubles et de box de stockage.",
+   "icone": "cle"
+  },
+  {
+   "t": "Monte-meubles",
+   "d": "Location de monte-meubles.",
+   "icone": "outil"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Active depuis 28 ans",
+   "icone": "etoile"
+  },
+  {
+   "t": "Garde-meubles et box de stockage",
+   "icone": "horloge"
+  },
+  {
+   "t": "Archivage pour les entreprises",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Interventions en France, DOM-TOM et Europe",
+   "icone": "personnes"
+  }
+ ],
+ "devis_note": "Vos informations servent uniquement à vous recontacter.",
+ "devis_intro": "Quelques informations suffisent pour préparer votre demande.",
+ "contact": {
+  "tel": "04 75 56 70 07",
+  "email": "contact@ddc26.com",
+  "adresse": "17 rue Ferdinand de Lesseps, 26000 Valence",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "9 h – 12 h, 14 h – 18 h"
+   ]
+  ]
+ },
+ "villes": [
+  "Valence",
+  "Auvergne-Rhône-Alpes",
+  "France métropolitaine",
+  "DOM-TOM",
+  "Europe"
+ ],
+ "changements_titre": "Ce que cet aperçu met en avant",
+ "site_actuel": "https://www.demenagementdelacquiscontini.com/",
+ "cta": "Demander un devis",
+ "cta_court": "Devis",
+ "devis_titre": "Votre devis",
+ "devis_bouton": "Recevoir mon devis",
+ "devis_kicker": "Devis",
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone."
+  },
+  {
+   "t": "On fixe le volume et la date",
+   "d": "Pour préparer le jour J."
+  },
+  {
+   "t": "On déménage, vous vous installez",
+   "d": "Chargement, transport, installation."
+  }
+ ],
+ "avis": true,
+ "note": "4,9/5",
+ "note_detail": "Avis Google",
+ "chiffres": [
+  {
+   "n": "28",
+   "t": "ans d'activité"
+  }
+ ],
+ "changements": [
+  "Une demande de devis dès l'accueil",
+  "Vos services lisibles d'un coup d'œil sur téléphone",
+  "Un bouton pour appeler toujours à portée de pouce",
+  "Vos avis Google mis en avant"
+ ]
+}

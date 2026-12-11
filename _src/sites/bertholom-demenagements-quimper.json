@@ -1,0 +1,134 @@
+{
+ "slug": "bertholom-demenagements-quimper",
+ "mode": "apercu",
+ "nom": "A. Bertholom Déménagements",
+ "nom_court": "Bertholom",
+ "baseline": "Déménagement · Quimper",
+ "ville": "Quimper",
+ "titre_page": "Déménagement à Quimper",
+ "accent": "#1C7ED6",
+ "devis": "demenagement",
+ "theme": "dark",
+ "hero_etiquette": "Quimper · entreprise familiale depuis 1949",
+ "titre": [
+  "Déménager",
+  "à Quimper,",
+  "sereinement."
+ ],
+ "accroche": "Entreprise familiale de Quimper depuis 1949 : déménagement, garde-meubles et monte-meubles.",
+ "faits": [
+  {
+   "t": "Depuis 1949",
+   "icone": "horloge"
+  },
+  {
+   "t": "Entrepôt de 3 000 m²",
+   "icone": "maison"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Déménagement",
+   "d": "Déménagements en Bretagne et en France.",
+   "icone": "brillant"
+  },
+  {
+   "t": "Garde-meubles",
+   "d": "Box sécurisés dans un entrepôt de 3 000 m².",
+   "icone": "cle"
+  },
+  {
+   "t": "Monte-meubles",
+   "d": "Location de monte-meubles.",
+   "icone": "outil"
+  },
+  {
+   "t": "Militaires",
+   "d": "Déménagement militaire.",
+   "icone": "cle"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Entreprise familiale et indépendante depuis 1949",
+   "icone": "etoile"
+  },
+  {
+   "t": "Entrepôt de 3 000 m²",
+   "icone": "horloge"
+  },
+  {
+   "t": "Groupages hebdomadaires région parisienne – Grand Ouest",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Chambre Syndicale du Déménagement",
+   "icone": "personnes"
+  }
+ ],
+ "devis_note": "Vos informations servent uniquement à vous recontacter.",
+ "devis_intro": "Quelques informations suffisent pour préparer votre demande.",
+ "contact": {
+  "tel": "02 98 64 04 60",
+  "email": "contact@abertholom.com",
+  "adresse": "15 rue Marcel Paul, 29000 Quimper",
+  "horaires": []
+ },
+ "villes": [
+  "Quimper",
+  "Brest",
+  "Lorient",
+  "Vannes",
+  "Rennes",
+  "Paris",
+  "Toulon"
+ ],
+ "changements_titre": "Ce que cet aperçu met en avant",
+ "site_actuel": "https://www.bertholom-demenagements.fr/",
+ "cta": "Demander un devis",
+ "cta_court": "Devis",
+ "devis_titre": "Votre devis",
+ "devis_bouton": "Recevoir mon devis",
+ "devis_kicker": "Devis",
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone."
+  },
+  {
+   "t": "On fixe le volume et la date",
+   "d": "Pour préparer le jour J."
+  },
+  {
+   "t": "On déménage, vous vous installez",
+   "d": "Chargement, transport, installation."
+  }
+ ],
+ "avis": true,
+ "note": "4,5/5",
+ "note_detail": "50 avis Google",
+ "chiffres": [
+  {
+   "n": "3 000",
+   "t": "m² d'entrepôt"
+  },
+  {
+   "n": "1949",
+   "t": "année de création"
+  },
+  {
+   "n": "50",
+   "t": "avis Google, 4,5 de moyenne"
+  }
+ ],
+ "changements": [
+  "Une demande de devis dès l'accueil",
+  "Vos services lisibles d'un coup d'œil sur téléphone",
+  "Un bouton pour appeler toujours à portée de pouce",
+  "Vos avis Google mis en avant"
+ ]
+}

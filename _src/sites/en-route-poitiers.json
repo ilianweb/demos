@@ -1,0 +1,122 @@
+{
+ "slug": "en-route-poitiers",
+ "mode": "apercu",
+ "nom": "École de conduite En Route",
+ "nom_court": "En Route",
+ "baseline": "Auto-école · Poitiers",
+ "ville": "Poitiers",
+ "titre_page": "Auto-école à Poitiers",
+ "accent": "#1971C2",
+ "devis": "auto-ecole",
+ "theme": "light",
+ "hero_etiquette": "Poitiers · code et permis B",
+ "titre": [
+  "Votre permis",
+  "à Poitiers,",
+  "pas à pas."
+ ],
+ "accroche": "École de conduite à Poitiers, Faubourg de la Cueille Mirebalaise : code, permis B et conduite accompagnée.",
+ "faits": [
+  {
+   "t": "Boîte automatique possible",
+   "icone": "voiture"
+  },
+  {
+   "t": "Tarifs affichés",
+   "icone": "euro"
+  }
+ ],
+ "services_titre": "Nos formations",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Code de la route",
+   "d": "Code et préparation à l'examen.",
+   "icone": "calendrier"
+  },
+  {
+   "t": "Permis B",
+   "d": "Formation au permis voiture, boîte automatique possible.",
+   "icone": "voiture"
+  },
+  {
+   "t": "Conduite accompagnée",
+   "d": "Formation avec accompagnateur.",
+   "icone": "personnes"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Code et préparation à l'examen",
+   "icone": "etoile"
+  },
+  {
+   "t": "Permis B et conduite accompagnée",
+   "icone": "horloge"
+  },
+  {
+   "t": "Boîte automatique possible",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Tarifs affichés",
+   "icone": "personnes"
+  }
+ ],
+ "devis_note": "Vos informations servent uniquement à vous recontacter.",
+ "devis_intro": "Quelques informations suffisent pour préparer votre demande.",
+ "contact": {
+  "tel": "05 49 41 83 81",
+  "email": "contact@en-route-86.fr",
+  "adresse": "10 Faubourg de la Cueille Mirebalaise, 86000 Poitiers",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "16 h – 18 h"
+   ],
+   [
+    "Samedi",
+    "Sur rendez-vous"
+   ]
+  ]
+ },
+ "villes": [
+  "Poitiers"
+ ],
+ "changements_titre": "Ce que cet aperçu met en avant",
+ "site_actuel": "https://en-route-86.fr/",
+ "cta": "Me pré-inscrire",
+ "cta_court": "Pré-inscription",
+ "devis_titre": "Votre pré-inscription",
+ "devis_bouton": "Envoyer ma demande",
+ "devis_kicker": "Pré-inscription",
+ "etapes": [
+  {
+   "t": "Vous vous pré-inscrivez",
+   "d": "Quelques champs suffisent."
+  },
+  {
+   "t": "On choisit la formule ensemble",
+   "d": "Selon votre niveau et vos disponibilités."
+  },
+  {
+   "t": "Code, conduite, permis",
+   "d": "Une étape après l'autre."
+  }
+ ],
+ "avis": false,
+ "chiffres": [
+  {
+   "n": "5,0/5",
+   "t": "de moyenne sur les avis en ligne"
+  }
+ ],
+ "changements": [
+  "Une pré-inscription dès l'accueil",
+  "Vos services lisibles d'un coup d'œil sur téléphone",
+  "Un bouton pour appeler toujours à portée de pouce",
+  "Vos points forts mis en avant"
+ ]
+}

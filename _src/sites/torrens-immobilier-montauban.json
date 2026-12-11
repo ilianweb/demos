@@ -1,0 +1,121 @@
+{
+ "slug": "torrens-immobilier-montauban",
+ "mode": "apercu",
+ "nom": "Torrens Immobilier",
+ "nom_court": "Torrens Immo",
+ "baseline": "Agence immobilière · Montauban",
+ "ville": "Montauban",
+ "titre_page": "Agence immobilière à Montauban",
+ "accent": "#A61E4D",
+ "devis": "immobilier",
+ "theme": "light",
+ "hero_etiquette": "Montauban · agence familiale depuis 2000",
+ "titre": [
+  "Votre projet",
+  "immobilier",
+  "à Montauban."
+ ],
+ "accroche": "Agence familiale et indépendante à Montauban depuis 2000 : vente, location, gestion locative et syndic.",
+ "faits": [
+  {
+   "t": "Depuis 2000",
+   "icone": "horloge"
+  },
+  {
+   "t": "Agence indépendante",
+   "icone": "bouclier"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Vente",
+   "d": "Accompagnement pour vendre ou acheter un bien.",
+   "icone": "maison"
+  },
+  {
+   "t": "Location et gestion",
+   "d": "Location longue durée et gestion locative.",
+   "icone": "cle"
+  },
+  {
+   "t": "Syndic",
+   "d": "Syndic de copropriété à Montauban.",
+   "icone": "personnes"
+  },
+  {
+   "t": "Estimation",
+   "d": "Estimation de votre bien.",
+   "icone": "euro"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Agence familiale à Montauban depuis 2000",
+   "icone": "etoile"
+  },
+  {
+   "t": "Indépendante",
+   "icone": "horloge"
+  },
+  {
+   "t": "Fondateurs nés et formés dans la région",
+   "icone": "bouclier"
+  },
+  {
+   "t": "La nouvelle génération poursuit l'activité",
+   "icone": "personnes"
+  }
+ ],
+ "devis_note": "Vos informations servent uniquement à vous recontacter.",
+ "devis_intro": "Quelques informations suffisent pour préparer votre demande.",
+ "contact": {
+  "tel": "05 63 21 02 10",
+  "email": "montauban@immobilier82.fr",
+  "adresse": "5 Esplanade des Fontaines, 82000 Montauban",
+  "horaires": []
+ },
+ "villes": [
+  "Montauban",
+  "Albias",
+  "Saint-Étienne-de-Tulmont",
+  "Léojac"
+ ],
+ "changements_titre": "Ce que cet aperçu met en avant",
+ "site_actuel": "https://www.immobilier82.fr/",
+ "cta": "Faire estimer mon bien",
+ "cta_court": "Estimation",
+ "devis_titre": "Parlez-nous de votre projet",
+ "devis_bouton": "Envoyer ma demande",
+ "devis_kicker": "Votre projet",
+ "etapes": [
+  {
+   "t": "Vous décrivez votre projet",
+   "d": "Vendre, acheter ou louer."
+  },
+  {
+   "t": "On étudie votre bien",
+   "d": "Estimation et conseils."
+  },
+  {
+   "t": "On vous accompagne",
+   "d": "Jusqu'à la signature."
+  }
+ ],
+ "avis": false,
+ "chiffres": [
+  {
+   "n": "4,9/5",
+   "t": "d'avis clients sur Immodvisor"
+  }
+ ],
+ "changements": [
+  "Une demande d'estimation dès l'accueil",
+  "Vos services lisibles d'un coup d'œil sur téléphone",
+  "Un bouton pour appeler toujours à portée de pouce",
+  "Vos points forts mis en avant"
+ ]
+}

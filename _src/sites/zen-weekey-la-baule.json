@@ -1,0 +1,129 @@
+{
+ "slug": "zen-weekey-la-baule",
+ "mode": "apercu",
+ "nom": "Zen WeeKey",
+ "nom_court": "Zen WeeKey",
+ "baseline": "Conciergerie · La Baule",
+ "ville": "La Baule",
+ "titre_page": "Conciergerie à La Baule",
+ "accent": "#5F8D4E",
+ "devis": "conciergerie",
+ "theme": "light",
+ "hero_etiquette": "La Baule · Pornichet · Saint-Nazaire",
+ "titre": [
+  "Confiez votre",
+  "location,",
+  "on s'en occupe."
+ ],
+ "accroche": "Conciergerie indépendante pour locations courte et moyenne durée à La Baule, Pornichet et Saint-Nazaire.",
+ "faits": [
+  {
+   "t": "Courte et moyenne durée",
+   "icone": "calendrier"
+  },
+  {
+   "t": "Commission si le bien est loué",
+   "icone": "euro"
+  }
+ ],
+ "services_titre": "Ce qu'on gère pour vous",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Courte et moyenne durée",
+   "d": "Annonces, réservations, tarification et accueil des voyageurs.",
+   "icone": "cle"
+  },
+  {
+   "t": "Ménage et linge",
+   "d": "Ménage, linge et états des lieux.",
+   "icone": "brillant"
+  },
+  {
+   "t": "Petites réparations",
+   "d": "Petites réparations et aide administrative.",
+   "icone": "brillant"
+  },
+  {
+   "t": "Extras voyageurs",
+   "d": "Matériel bébé, livraison de petits-déjeuners, orientation vers la location de vélos ou bateaux.",
+   "icone": "personnes"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous confier votre logement",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Formule Zen + à 20 % HT des revenus locatifs nets encaissés",
+   "icone": "etoile"
+  },
+  {
+   "t": "Commission uniquement si le bien est loué",
+   "icone": "horloge"
+  },
+  {
+   "t": "Environ 3 ans d'expérience",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Gérante : Cécilia Guérin",
+   "icone": "personnes"
+  }
+ ],
+ "devis_note": "Vos informations servent uniquement à vous recontacter.",
+ "devis_intro": "Quelques informations suffisent pour préparer votre demande.",
+ "contact": {
+  "tel": "06 08 91 11 40",
+  "email": "contact@zenweekey.com",
+  "adresse": "78 avenue des Noëlles, 44500 La Baule-Escoublac",
+  "horaires": [
+   [
+    "Lundi – dimanche",
+    "Ouvert 7j/7"
+   ]
+  ]
+ },
+ "villes": [
+  "La Baule",
+  "Pornichet",
+  "Saint-Nazaire",
+  "Guérande"
+ ],
+ "changements_titre": "Ce que cet aperçu met en avant",
+ "site_actuel": "https://www.zenweekey.com/",
+ "cta": "Parler de mon logement",
+ "cta_court": "Contact",
+ "devis_titre": "Parlez-nous de votre logement",
+ "devis_bouton": "Envoyer ma demande",
+ "devis_kicker": "Propriétaires",
+ "motif": "maisons",
+ "etapes": [
+  {
+   "t": "Vous présentez votre logement",
+   "d": "Ville, type de bien et projet."
+  },
+  {
+   "t": "On prépare la mise en location",
+   "d": "Les services dont vous avez besoin."
+  },
+  {
+   "t": "On s'occupe du quotidien",
+   "d": "Vous gardez l'œil sur votre bien."
+  }
+ ],
+ "avis": true,
+ "note": "4,9/5",
+ "note_detail": "Avis Google",
+ "chiffres": [
+  {
+   "n": "20 %",
+   "t": "HT de commission (Formule Zen +)"
+  }
+ ],
+ "changements": [
+  "Une prise de contact pensée pour les propriétaires",
+  "Vos services lisibles d'un coup d'œil sur téléphone",
+  "Un bouton pour appeler toujours à portée de pouce",
+  "Vos avis Google mis en avant"
+ ]
+}

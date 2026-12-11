@@ -1,0 +1,127 @@
+{
+ "slug": "demenagements-mallet-orleans",
+ "mode": "apercu",
+ "nom": "Déménagements Mallet",
+ "nom_court": "Mallet",
+ "baseline": "Déménagement · Orléans",
+ "ville": "Orléans",
+ "titre_page": "Déménagement à Orléans",
+ "accent": "#1F6FB2",
+ "devis": "demenagement",
+ "theme": "light",
+ "hero_etiquette": "Orléans · Loiret · Pithiviers",
+ "titre": [
+  "Déménager",
+  "à Orléans,",
+  "sereinement."
+ ],
+ "accroche": "Déménageur de l'Orléanais avec plus de 60 ans d'expertise : particuliers, entreprises et garde-meubles.",
+ "faits": [
+  {
+   "t": "Plus de 60 ans d'expertise",
+   "icone": "horloge"
+  },
+  {
+   "t": "Visite à domicile ou en visio",
+   "icone": "maison"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Particuliers",
+   "d": "Déménagement de particuliers au départ d'Orléans.",
+   "icone": "camion"
+  },
+  {
+   "t": "Entreprises",
+   "d": "Déménagement d'entreprises et transferts administratifs.",
+   "icone": "personnes"
+  },
+  {
+   "t": "Garde-meubles",
+   "d": "Stockage de courte ou de longue durée.",
+   "icone": "cle"
+  },
+  {
+   "t": "Cartons",
+   "d": "Fourniture de cartons de déménagement.",
+   "icone": "carton"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Plus de 60 ans d'expertise",
+   "icone": "etoile"
+  },
+  {
+   "t": "Agences à Saint-Jean-de-la-Ruelle et Pithiviers",
+   "icone": "horloge"
+  },
+  {
+   "t": "Visite technique à domicile ou en visio",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Devis gratuit",
+   "icone": "personnes"
+  }
+ ],
+ "devis_note": "Vos informations servent uniquement à vous recontacter.",
+ "devis_intro": "Quelques informations suffisent pour préparer votre demande.",
+ "contact": {
+  "tel": "02 52 56 40 05",
+  "email": "mallet@mallet-demenagements.fr",
+  "adresse": "7 rue de la Batardière, 45000 Saint-Jean-de-la-Ruelle",
+  "horaires": []
+ },
+ "villes": [
+  "Orléans",
+  "Loiret",
+  "Centre-Val de Loire",
+  "Pithiviers"
+ ],
+ "changements_titre": "Ce que cet aperçu met en avant",
+ "site_actuel": "https://www.dem-orleans.com/",
+ "cta": "Demander un devis",
+ "cta_court": "Devis",
+ "devis_titre": "Votre devis",
+ "devis_bouton": "Recevoir mon devis",
+ "devis_kicker": "Devis",
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone."
+  },
+  {
+   "t": "On fixe le volume et la date",
+   "d": "Pour préparer le jour J."
+  },
+  {
+   "t": "On déménage, vous vous installez",
+   "d": "Chargement, transport, installation."
+  }
+ ],
+ "avis": true,
+ "note": "4,2/5",
+ "note_detail": "138 avis Google",
+ "chiffres": [
+  {
+   "n": "60",
+   "t": "ans d'expertise et plus"
+  },
+  {
+   "n": "138",
+   "t": "avis Google, 4,2 de moyenne"
+  }
+ ],
+ "changements": [
+  "Une demande de devis dès l'accueil",
+  "Vos services lisibles d'un coup d'œil sur téléphone",
+  "Un bouton pour appeler toujours à portée de pouce",
+  "Vos avis Google mis en avant"
+ ]
+}

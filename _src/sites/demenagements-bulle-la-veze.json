@@ -1,0 +1,143 @@
+{
+ "slug": "demenagements-bulle-la-veze",
+ "mode": "apercu",
+ "nom": "Déménagements Bulle",
+ "nom_court": "Bulle",
+ "baseline": "Déménagement · Besançon",
+ "ville": "Besançon",
+ "titre_page": "Déménagement à Besançon",
+ "accent": "#E8590C",
+ "devis": "demenagement",
+ "theme": "dark",
+ "hero_etiquette": "La Vèze · Pontarlier · depuis 1974",
+ "titre": [
+  "Déménager",
+  "à Besançon,",
+  "sereinement."
+ ],
+ "accroche": "Entreprise familiale fondée en 1974, à La Vèze et Pontarlier : déménagement et garde-meubles.",
+ "faits": [
+  {
+   "t": "Entreprise familiale",
+   "icone": "personnes"
+  },
+  {
+   "t": "Box de 10 à 50 m³",
+   "icone": "cle"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Particuliers",
+   "d": "Quatre formules, du plein service aux meubles vides.",
+   "icone": "camion"
+  },
+  {
+   "t": "Professionnels",
+   "d": "Déménagement pour les professionnels.",
+   "icone": "personnes"
+  },
+  {
+   "t": "International",
+   "d": "Déménagement international.",
+   "icone": "repere"
+  },
+  {
+   "t": "Garde-meubles",
+   "d": "Box ou conteneurs de 10 à 50 m³ et self-stockage.",
+   "icone": "cle"
+  },
+  {
+   "t": "Monte-meubles",
+   "d": "Location de monte-meubles avec technicien.",
+   "icone": "outil"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Entreprise familiale fondée en 1974",
+   "icone": "etoile"
+  },
+  {
+   "t": "Agences à La Vèze et Pontarlier",
+   "icone": "horloge"
+  },
+  {
+   "t": "Box de 10 à 50 m³",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Calculateur de volume en ligne",
+   "icone": "personnes"
+  }
+ ],
+ "devis_note": "Vos informations servent uniquement à vous recontacter.",
+ "devis_intro": "Quelques informations suffisent pour préparer votre demande.",
+ "contact": {
+  "tel": "03 81 81 22 94",
+  "email": "contact@demenagements-bulle.com",
+  "adresse": "33 Grande Rue, 25660 La Vèze",
+  "horaires": [
+   [
+    "Lundi, mardi, jeudi, vendredi",
+    "8 h 15 – 12 h, 14 h – 17 h"
+   ],
+   [
+    "Mercredi",
+    "8 h 15 – 12 h"
+   ]
+  ]
+ },
+ "villes": [
+  "Doubs",
+  "Haute-Saône",
+  "Côte-d'Or",
+  "Jura",
+  "Pontarlier",
+  "Toute la France"
+ ],
+ "changements_titre": "Ce que cet aperçu met en avant",
+ "site_actuel": "https://www.demenagements-bulle-25.fr/",
+ "cta": "Demander un devis",
+ "cta_court": "Devis",
+ "devis_titre": "Votre devis",
+ "devis_bouton": "Recevoir mon devis",
+ "devis_kicker": "Devis",
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone."
+  },
+  {
+   "t": "On fixe le volume et la date",
+   "d": "Pour préparer le jour J."
+  },
+  {
+   "t": "On déménage, vous vous installez",
+   "d": "Chargement, transport, installation."
+  }
+ ],
+ "avis": true,
+ "note": "4,8/5",
+ "note_detail": "Avis Google",
+ "chiffres": [
+  {
+   "n": "1974",
+   "t": "année de création"
+  },
+  {
+   "n": "2",
+   "t": "agences"
+  }
+ ],
+ "changements": [
+  "Une demande de devis dès l'accueil",
+  "Vos services lisibles d'un coup d'œil sur téléphone",
+  "Un bouton pour appeler toujours à portée de pouce",
+  "Vos avis Google mis en avant"
+ ]
+}

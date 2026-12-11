@@ -1,0 +1,141 @@
+{
+ "slug": "amiens-services-demenagements-saint-sauveur",
+ "mode": "apercu",
+ "nom": "Amiens Services Déménagements",
+ "nom_court": "ASD Amiens",
+ "baseline": "Déménagement · Amiens",
+ "ville": "Amiens",
+ "titre_page": "Déménagement à Amiens",
+ "accent": "#0E7C66",
+ "devis": "demenagement",
+ "theme": "light",
+ "hero_etiquette": "Amiens · Somme · toute la France",
+ "titre": [
+  "Déménager",
+  "à Amiens,",
+  "sereinement."
+ ],
+ "accroche": "Entreprise de déménagement près d'Amiens : particuliers, bureaux, mutations et garde-meubles.",
+ "faits": [
+  {
+   "t": "16 ans d'ancienneté",
+   "icone": "horloge"
+  },
+  {
+   "t": "Garde-meubles et box",
+   "icone": "cle"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Particuliers",
+   "d": "Déménagement de particuliers avec des formules sur mesure.",
+   "icone": "camion"
+  },
+  {
+   "t": "Professionnels",
+   "d": "Déménagement professionnel et transfert de bureaux.",
+   "icone": "personnes"
+  },
+  {
+   "t": "Mutations",
+   "d": "Déménagements de mutation et de militaires.",
+   "icone": "maison"
+  },
+  {
+   "t": "Garde-meubles",
+   "d": "Garde-meubles et location de box à Amiens.",
+   "icone": "cle"
+  },
+  {
+   "t": "Monte-charge",
+   "d": "Location de monte-charge à Amiens.",
+   "icone": "outil"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "16 ans d'ancienneté affichés",
+   "icone": "etoile"
+  },
+  {
+   "t": "Équipe permanente",
+   "icone": "horloge"
+  },
+  {
+   "t": "Devis gratuit après visite sur place",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Garde-meubles et box",
+   "icone": "personnes"
+  }
+ ],
+ "devis_note": "Vos informations servent uniquement à vous recontacter.",
+ "devis_intro": "Quelques informations suffisent pour préparer votre demande.",
+ "contact": {
+  "tel": "03 22 46 17 66",
+  "email": "asdemenagement@gmail.com",
+  "adresse": "190 rue des Romains, ZAC les Bornes du Temps 2, 80470 Saint-Sauveur",
+  "horaires": [
+   [
+    "Lundi – jeudi",
+    "8 h 30 – 18 h"
+   ],
+   [
+    "Vendredi",
+    "8 h 30 – 17 h"
+   ]
+  ]
+ },
+ "villes": [
+  "Amiens",
+  "Somme",
+  "Hauts-de-France",
+  "Toute la France"
+ ],
+ "changements_titre": "Ce que cet aperçu met en avant",
+ "site_actuel": "https://amiensservicesdemenagements.com/",
+ "cta": "Demander un devis",
+ "cta_court": "Devis",
+ "devis_titre": "Votre devis",
+ "devis_bouton": "Recevoir mon devis",
+ "devis_kicker": "Devis",
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone."
+  },
+  {
+   "t": "On fixe le volume et la date",
+   "d": "Pour préparer le jour J."
+  },
+  {
+   "t": "On déménage, vous vous installez",
+   "d": "Chargement, transport, installation."
+  }
+ ],
+ "avis": true,
+ "note": "4,7/5",
+ "note_detail": "145 avis Google",
+ "chiffres": [
+  {
+   "n": "16",
+   "t": "ans d'ancienneté"
+  },
+  {
+   "n": "145",
+   "t": "avis Google, 4,7 de moyenne"
+  }
+ ],
+ "changements": [
+  "Une demande de devis dès l'accueil",
+  "Vos services lisibles d'un coup d'œil sur téléphone",
+  "Un bouton pour appeler toujours à portée de pouce",
+  "Vos avis Google mis en avant"
+ ]
+}

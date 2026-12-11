@@ -1,0 +1,119 @@
+{
+ "slug": "les-deux-freres-la-seyne-sur-mer",
+ "mode": "apercu",
+ "nom": "Conciergerie Immobilière Les Deux Frères",
+ "nom_court": "Les Deux Frères",
+ "baseline": "Conciergerie · La Seyne-sur-Mer",
+ "ville": "La Seyne-sur-Mer",
+ "titre_page": "Conciergerie à La Seyne-sur-Mer",
+ "accent": "#1864AB",
+ "devis": "conciergerie",
+ "theme": "light",
+ "hero_etiquette": "La Seyne · Sanary · Six-Fours",
+ "titre": [
+  "Confiez votre",
+  "location,",
+  "on s'en occupe."
+ ],
+ "accroche": "Conciergerie et gestion de locations saisonnières à La Seyne-sur-Mer, Sanary, Six-Fours et Saint-Mandrier.",
+ "faits": [
+  {
+   "t": "Estimation gratuite",
+   "icone": "euro"
+  },
+  {
+   "t": "Espace propriétaire",
+   "icone": "cle"
+  }
+ ],
+ "services_titre": "Ce qu'on gère pour vous",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Gestion des annonces",
+   "d": "Création et diffusion des annonces sur Airbnb, Booking et Vrbo.",
+   "icone": "graphique"
+  },
+  {
+   "t": "Accueil voyageurs",
+   "d": "Gestion des échanges avec les voyageurs, de la réservation au séjour.",
+   "icone": "cle"
+  },
+  {
+   "t": "Ménage et entretien",
+   "d": "Ménage et entretien entre chaque réservation par une équipe dédiée.",
+   "icone": "brillant"
+  },
+  {
+   "t": "Optimisation des tarifs",
+   "d": "Ajustement des prix selon la demande et la saison.",
+   "icone": "euro"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous confier votre logement",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Estimation gratuite et détaillée",
+   "icone": "etoile"
+  },
+  {
+   "t": "Espace propriétaire pour consulter le calendrier et bloquer des dates",
+   "icone": "horloge"
+  },
+  {
+   "t": "Rapports réguliers sur l'occupation et les performances",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Honoraires en pourcentage fixe sur les locations",
+   "icone": "personnes"
+  }
+ ],
+ "devis_note": "Vos informations servent uniquement à vous recontacter.",
+ "devis_intro": "Quelques informations suffisent pour préparer votre demande.",
+ "contact": {
+  "tel": "06 77 65 12 33",
+  "email": "contact@immo-l2f.fr",
+  "adresse": "104 chemin Pes, 83500 La Seyne-sur-Mer",
+  "horaires": []
+ },
+ "villes": [
+  "La Seyne-sur-Mer",
+  "Sanary-sur-Mer",
+  "Six-Fours-les-Plages",
+  "Saint-Mandrier"
+ ],
+ "changements_titre": "Ce que cet aperçu met en avant",
+ "site_actuel": "https://immo-l2f.fr/",
+ "cta": "Parler de mon logement",
+ "cta_court": "Contact",
+ "devis_titre": "Parlez-nous de votre logement",
+ "devis_bouton": "Envoyer ma demande",
+ "devis_kicker": "Propriétaires",
+ "motif": "maisons",
+ "etapes": [
+  {
+   "t": "Vous présentez votre logement",
+   "d": "Ville, type de bien et projet."
+  },
+  {
+   "t": "On prépare la mise en location",
+   "d": "Les services dont vous avez besoin."
+  },
+  {
+   "t": "On s'occupe du quotidien",
+   "d": "Vous gardez l'œil sur votre bien."
+  }
+ ],
+ "avis": true,
+ "note": "4,9/5",
+ "note_detail": "Avis Google",
+ "chiffres": [],
+ "changements": [
+  "Une prise de contact pensée pour les propriétaires",
+  "Vos services lisibles d'un coup d'œil sur téléphone",
+  "Un bouton pour appeler toujours à portée de pouce",
+  "Vos avis Google mis en avant"
+ ]
+}

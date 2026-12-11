@@ -1,0 +1,118 @@
+{
+ "slug": "la-loge-du-bassin-ares",
+ "mode": "apercu",
+ "nom": "La Loge du Bassin",
+ "nom_court": "Loge du Bassin",
+ "baseline": "Conciergerie · Arès",
+ "ville": "Arès",
+ "titre_page": "Conciergerie à Arès",
+ "accent": "#2F7D8C",
+ "devis": "conciergerie",
+ "theme": "dark",
+ "hero_etiquette": "Bassin d'Arcachon · d'Andernos au Cap-Ferret",
+ "titre": [
+  "Confiez votre",
+  "location,",
+  "on s'en occupe."
+ ],
+ "accroche": "Gestion locative, conciergerie et intendance de maisons sur le Bassin d'Arcachon, d'Andernos au Cap-Ferret.",
+ "faits": [
+  {
+   "t": "Gestion à 20 % HT des loyers",
+   "icone": "euro"
+  },
+  {
+   "t": "Plus de dix plateformes",
+   "icone": "graphique"
+  }
+ ],
+ "services_titre": "Ce qu'on gère pour vous",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Gestion locative",
+   "d": "Annonces, réservations, accueil, ménage, comptes rendus mensuels et encaissement des loyers.",
+   "icone": "cle"
+  },
+  {
+   "t": "Intendance",
+   "d": "Passages de contrôle, jardin et piscine, courrier, petits travaux et hivernage.",
+   "icone": "maison"
+  },
+  {
+   "t": "Investissement locatif",
+   "d": "Recherche de bien, suivi de rénovation et mise en location.",
+   "icone": "brillant"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous confier votre logement",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Gestion locative à 20 % HT des loyers",
+   "icone": "etoile"
+  },
+  {
+   "t": "Diffusion sur plus de dix plateformes",
+   "icone": "horloge"
+  },
+  {
+   "t": "Compte rendu mensuel au propriétaire",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Intervention d'Andernos-les-Bains au Cap-Ferret",
+   "icone": "personnes"
+  }
+ ],
+ "devis_note": "Vos informations servent uniquement à vous recontacter.",
+ "devis_intro": "Quelques informations suffisent pour préparer votre demande.",
+ "contact": {
+  "tel": "06 81 24 84 30",
+  "email": "contact@lalogedubassin.com",
+  "adresse": "22 ter avenue de la Forêt, 33740 Arès",
+  "horaires": []
+ },
+ "villes": [
+  "Arès",
+  "Andernos-les-Bains",
+  "Lège-Cap-Ferret"
+ ],
+ "changements_titre": "Ce que cet aperçu met en avant",
+ "site_actuel": "https://www.lalogedubassin.com/fr",
+ "cta": "Parler de mon logement",
+ "cta_court": "Contact",
+ "devis_titre": "Parlez-nous de votre logement",
+ "devis_bouton": "Envoyer ma demande",
+ "devis_kicker": "Propriétaires",
+ "motif": "maisons",
+ "etapes": [
+  {
+   "t": "Vous présentez votre logement",
+   "d": "Ville, type de bien et projet."
+  },
+  {
+   "t": "On prépare la mise en location",
+   "d": "Les services dont vous avez besoin."
+  },
+  {
+   "t": "On s'occupe du quotidien",
+   "d": "Vous gardez l'œil sur votre bien."
+  }
+ ],
+ "avis": true,
+ "note": "5,0/5",
+ "note_detail": "Avis Google",
+ "chiffres": [
+  {
+   "n": "20 %",
+   "t": "HT des loyers pour la gestion locative"
+  }
+ ],
+ "changements": [
+  "Une prise de contact pensée pour les propriétaires",
+  "Vos services lisibles d'un coup d'œil sur téléphone",
+  "Un bouton pour appeler toujours à portée de pouce",
+  "Vos avis Google mis en avant"
+ ]
+}

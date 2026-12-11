@@ -1,0 +1,128 @@
+{
+ "slug": "demenagements-voinet-besancon",
+ "mode": "apercu",
+ "nom": "Aux Déménagements Voinet",
+ "nom_court": "Voinet",
+ "baseline": "Déménagement · Besançon",
+ "ville": "Besançon",
+ "titre_page": "Déménagement à Besançon",
+ "accent": "#2B8A3E",
+ "devis": "demenagement",
+ "theme": "light",
+ "hero_etiquette": "Besançon · Voray-sur-l'Ognon · depuis 1950",
+ "titre": [
+  "Déménager",
+  "à Besançon,",
+  "sereinement."
+ ],
+ "accroche": "Déménageur depuis 1950 à Besançon et Voray-sur-l'Ognon : particuliers, professionnels et garde-meubles.",
+ "faits": [
+  {
+   "t": "Depuis 1950",
+   "icone": "horloge"
+  },
+  {
+   "t": "Self-stockage 24 h/24",
+   "icone": "cle"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Particuliers",
+   "d": "Plusieurs formules de déménagement, dont sur mesure.",
+   "icone": "camion"
+  },
+  {
+   "t": "Professionnels",
+   "d": "Transferts administratifs, archives, informatique et machines-outils.",
+   "icone": "personnes"
+  },
+  {
+   "t": "Garde-meubles",
+   "d": "Box, containers, caisses mobiles et garages individuels.",
+   "icone": "cle"
+  },
+  {
+   "t": "Self-stockage",
+   "d": "Accessible 24 h/24 et 7 j/7.",
+   "icone": "cle"
+  },
+  {
+   "t": "Monte-meubles",
+   "d": "Location à l'heure, à la demi-journée ou à la journée.",
+   "icone": "outil"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Depuis 1950",
+   "icone": "etoile"
+  },
+  {
+   "t": "Sites à Besançon et Voray-sur-l'Ognon",
+   "icone": "horloge"
+  },
+  {
+   "t": "Self-stockage accessible 24 h/24",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Calculateur de volume en ligne",
+   "icone": "personnes"
+  }
+ ],
+ "devis_note": "Vos informations servent uniquement à vous recontacter.",
+ "devis_intro": "Quelques informations suffisent pour préparer votre demande.",
+ "contact": {
+  "tel": "03 81 80 38 75",
+  "email": "contact@demenagements-voinet.com",
+  "adresse": "27 rue de Châtillon, 25000 Besançon",
+  "horaires": []
+ },
+ "villes": [
+  "Besançon",
+  "Doubs",
+  "Haute-Saône",
+  "Toute la France"
+ ],
+ "changements_titre": "Ce que cet aperçu met en avant",
+ "site_actuel": "https://demenagements-voinet25.fr/",
+ "cta": "Demander un devis",
+ "cta_court": "Devis",
+ "devis_titre": "Votre devis",
+ "devis_bouton": "Recevoir mon devis",
+ "devis_kicker": "Devis",
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone."
+  },
+  {
+   "t": "On fixe le volume et la date",
+   "d": "Pour préparer le jour J."
+  },
+  {
+   "t": "On déménage, vous vous installez",
+   "d": "Chargement, transport, installation."
+  }
+ ],
+ "avis": true,
+ "note": "4,7/5",
+ "note_detail": "Avis Google",
+ "chiffres": [
+  {
+   "n": "1950",
+   "t": "année de création"
+  }
+ ],
+ "changements": [
+  "Une demande de devis dès l'accueil",
+  "Vos services lisibles d'un coup d'œil sur téléphone",
+  "Un bouton pour appeler toujours à portée de pouce",
+  "Vos avis Google mis en avant"
+ ]
+}

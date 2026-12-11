@@ -1,0 +1,130 @@
+{
+ "slug": "agence-du-quai-concarneau",
+ "mode": "apercu",
+ "nom": "Agence du Quai",
+ "nom_court": "Agence du Quai",
+ "baseline": "Agence immobilière · Concarneau",
+ "ville": "Concarneau",
+ "titre_page": "Agence immobilière à Concarneau",
+ "accent": "#1B6CA8",
+ "devis": "immobilier",
+ "theme": "light",
+ "hero_etiquette": "Concarneau · depuis 2008",
+ "titre": [
+  "Votre projet",
+  "immobilier",
+  "à Concarneau."
+ ],
+ "accroche": "Agence immobilière à Concarneau depuis 2008 : vente, location, viager et estimation, face à la Ville Close.",
+ "faits": [
+  {
+   "t": "Depuis 2008",
+   "icone": "horloge"
+  },
+  {
+   "t": "Face à la Ville Close",
+   "icone": "repere"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Vente",
+   "d": "Vente d'appartements, maisons, immeubles, terrains et locaux commerciaux.",
+   "icone": "maison"
+  },
+  {
+   "t": "Estimation",
+   "d": "Estimation de votre bien en vue d'une vente.",
+   "icone": "euro"
+  },
+  {
+   "t": "Viager",
+   "d": "Vente de biens en viager.",
+   "icone": "cle"
+  },
+  {
+   "t": "Location",
+   "d": "Location de biens immobiliers.",
+   "icone": "cle"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Agence créée en 2008 par Nicolas Vanderquand",
+   "icone": "etoile"
+  },
+  {
+   "t": "Face à la Ville Close et aux halles",
+   "icone": "horloge"
+  },
+  {
+   "t": "Accompagnement jusqu'à l'acte chez le notaire",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Réseau de partenaires locaux",
+   "icone": "personnes"
+  }
+ ],
+ "devis_note": "Vos informations servent uniquement à vous recontacter.",
+ "devis_intro": "Quelques informations suffisent pour préparer votre demande.",
+ "contact": {
+  "tel": "02 98 50 88 06",
+  "email": "contact@agenceduquai.com",
+  "adresse": "5 place Jean Jaurès, 29900 Concarneau",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "9 h 30 – 12 h 30 / 14 h – 18 h 30"
+   ],
+   [
+    "Samedi",
+    "9 h 30 – 12 h 30 / 14 h – 17 h 30"
+   ]
+  ]
+ },
+ "villes": [
+  "Concarneau",
+  "Trégunc",
+  "Melgven",
+  "Sud Finistère"
+ ],
+ "changements_titre": "Ce que cet aperçu met en avant",
+ "site_actuel": "https://www.agenceduquai.com/",
+ "cta": "Faire estimer mon bien",
+ "cta_court": "Estimation",
+ "devis_titre": "Parlez-nous de votre projet",
+ "devis_bouton": "Envoyer ma demande",
+ "devis_kicker": "Votre projet",
+ "etapes": [
+  {
+   "t": "Vous décrivez votre projet",
+   "d": "Vendre, acheter ou louer."
+  },
+  {
+   "t": "On étudie votre bien",
+   "d": "Estimation et conseils."
+  },
+  {
+   "t": "On vous accompagne",
+   "d": "Jusqu'à la signature."
+  }
+ ],
+ "avis": false,
+ "chiffres": [
+  {
+   "n": "4,9/5",
+   "t": "d'avis clients sur Immodvisor"
+  }
+ ],
+ "changements": [
+  "Une demande d'estimation dès l'accueil",
+  "Vos services lisibles d'un coup d'œil sur téléphone",
+  "Un bouton pour appeler toujours à portée de pouce",
+  "Vos points forts mis en avant"
+ ]
+}

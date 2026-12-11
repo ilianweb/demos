@@ -1,0 +1,131 @@
+{
+ "slug": "mariette-immobilier-tregunc",
+ "mode": "apercu",
+ "nom": "Mariette Immobilier Conciergerie",
+ "nom_court": "Mariette Immo",
+ "baseline": "Agence immobilière · Trégunc",
+ "ville": "Trégunc",
+ "titre_page": "Agence immobilière à Trégunc",
+ "accent": "#0F766E",
+ "devis": "immobilier",
+ "theme": "light",
+ "hero_etiquette": "Trégunc · Concarneau · La Forêt-Fouesnant",
+ "titre": [
+  "Votre projet",
+  "immobilier",
+  "à Trégunc."
+ ],
+ "accroche": "Vente de biens et conciergerie de locations saisonnières à Trégunc, Concarneau et La Forêt-Fouesnant.",
+ "faits": [
+  {
+   "t": "Trois agences",
+   "icone": "repere"
+  },
+  {
+   "t": "Conciergerie saisonnière",
+   "icone": "cle"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Vente et achat",
+   "d": "Transaction de maisons, appartements, terrains et immeubles.",
+   "icone": "maison"
+  },
+  {
+   "t": "Estimation",
+   "d": "Estimation de biens, avec pré-estimation en ligne.",
+   "icone": "euro"
+  },
+  {
+   "t": "Locations saisonnières",
+   "d": "Conciergerie pour les locations meublées saisonnières.",
+   "icone": "cle"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Trois agences : Trégunc, Concarneau, La Forêt-Fouesnant",
+   "icone": "etoile"
+  },
+  {
+   "t": "Transaction et conciergerie saisonnière",
+   "icone": "horloge"
+  },
+  {
+   "t": "1 % des commissions de chaque vente reversé à la SNSM",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Valeurs affichées : écoute, réactivité, innovation",
+   "icone": "personnes"
+  }
+ ],
+ "devis_note": "Vos informations servent uniquement à vous recontacter.",
+ "devis_intro": "Quelques informations suffisent pour préparer votre demande.",
+ "contact": {
+  "tel": "02 98 55 60 58",
+  "email": "agence-tregunc@mariette-ic.com",
+  "adresse": "52 route de Pont-Aven, 29910 Trégunc",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "9 h 30 – 12 h 30 / 14 h – 18 h 30"
+   ],
+   [
+    "Samedi",
+    "9 h 30 – 12 h 30 / 14 h – 18 h"
+   ]
+  ]
+ },
+ "villes": [
+  "Trégunc",
+  "Concarneau",
+  "La Forêt-Fouesnant",
+  "Névez",
+  "Melgven",
+  "Pont-Aven"
+ ],
+ "changements_titre": "Ce que cet aperçu met en avant",
+ "site_actuel": "https://www.mariette-immobilier-conciergerie.com/",
+ "cta": "Faire estimer mon bien",
+ "cta_court": "Estimation",
+ "devis_titre": "Parlez-nous de votre projet",
+ "devis_bouton": "Envoyer ma demande",
+ "devis_kicker": "Votre projet",
+ "etapes": [
+  {
+   "t": "Vous décrivez votre projet",
+   "d": "Vendre, acheter ou louer."
+  },
+  {
+   "t": "On étudie votre bien",
+   "d": "Estimation et conseils."
+  },
+  {
+   "t": "On vous accompagne",
+   "d": "Jusqu'à la signature."
+  }
+ ],
+ "avis": false,
+ "chiffres": [
+  {
+   "n": "3",
+   "t": "agences"
+  },
+  {
+   "n": "4,9/5",
+   "t": "d'avis clients sur Immodvisor"
+  }
+ ],
+ "changements": [
+  "Une demande d'estimation dès l'accueil",
+  "Vos services lisibles d'un coup d'œil sur téléphone",
+  "Un bouton pour appeler toujours à portée de pouce",
+  "Vos points forts mis en avant"
+ ]
+}

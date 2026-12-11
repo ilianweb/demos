@@ -1,0 +1,121 @@
+{
+ "slug": "ev-conciergerie-vannes",
+ "mode": "apercu",
+ "nom": "EV Conciergerie",
+ "nom_court": "EV Conciergerie",
+ "baseline": "Conciergerie · Vannes",
+ "ville": "Vannes",
+ "titre_page": "Conciergerie à Vannes",
+ "accent": "#9C36B5",
+ "devis": "conciergerie",
+ "theme": "light",
+ "hero_etiquette": "Vannes · golfe du Morbihan",
+ "titre": [
+  "Confiez votre",
+  "location,",
+  "on s'en occupe."
+ ],
+ "accroche": "Intendance de résidences secondaires et location saisonnière dans le golfe du Morbihan et le bassin nantais.",
+ "faits": [
+  {
+   "t": "Assistance 7 j/7",
+   "icone": "horloge"
+  },
+  {
+   "t": "Résidences secondaires",
+   "icone": "maison"
+  }
+ ],
+ "services_titre": "Ce qu'on gère pour vous",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Intendance",
+   "d": "Gestion de la résidence secondaire de A à Z.",
+   "icone": "cle"
+  },
+  {
+   "t": "Location saisonnière",
+   "d": "Gestion des réservations et des locataires sur Airbnb et d'autres plateformes.",
+   "icone": "cle"
+  },
+  {
+   "t": "Ménage et linge",
+   "d": "Ménage, linge de maison et remise des clés.",
+   "icone": "brillant"
+  },
+  {
+   "t": "Coaching Airbnb",
+   "d": "Accompagnement à la création d'annonce.",
+   "icone": "graphique"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous confier votre logement",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Fondatrice : Evelyne, plus de 13 ans dans le médical et les services à la personne",
+   "icone": "etoile"
+  },
+  {
+   "t": "Gestion de la location en totalité ou en partie",
+   "icone": "horloge"
+  },
+  {
+   "t": "Surveillance de la résidence en votre absence",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Assistance 7j/7",
+   "icone": "personnes"
+  }
+ ],
+ "devis_note": "Vos informations servent uniquement à vous recontacter.",
+ "devis_intro": "Quelques informations suffisent pour préparer votre demande.",
+ "contact": {
+  "tel": "06 74 69 33 90",
+  "email": "ev.conciergerie@gmail.com",
+  "adresse": "98 boulevard de la Résistance, 56000 Vannes",
+  "horaires": []
+ },
+ "villes": [
+  "Vannes",
+  "Auray",
+  "Carnac",
+  "Séné",
+  "Saint-Gildas-de-Rhuys",
+  "Nantes"
+ ],
+ "changements_titre": "Ce que cet aperçu met en avant",
+ "site_actuel": "https://ev-conciergerie.fr/",
+ "cta": "Parler de mon logement",
+ "cta_court": "Contact",
+ "devis_titre": "Parlez-nous de votre logement",
+ "devis_bouton": "Envoyer ma demande",
+ "devis_kicker": "Propriétaires",
+ "motif": "maisons",
+ "etapes": [
+  {
+   "t": "Vous présentez votre logement",
+   "d": "Ville, type de bien et projet."
+  },
+  {
+   "t": "On prépare la mise en location",
+   "d": "Les services dont vous avez besoin."
+  },
+  {
+   "t": "On s'occupe du quotidien",
+   "d": "Vous gardez l'œil sur votre bien."
+  }
+ ],
+ "avis": true,
+ "note": "4,9/5",
+ "note_detail": "Avis Google",
+ "chiffres": [],
+ "changements": [
+  "Une prise de contact pensée pour les propriétaires",
+  "Vos services lisibles d'un coup d'œil sur téléphone",
+  "Un bouton pour appeler toujours à portée de pouce",
+  "Vos avis Google mis en avant"
+ ]
+}

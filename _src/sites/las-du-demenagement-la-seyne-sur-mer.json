@@ -1,0 +1,130 @@
+{
+ "slug": "las-du-demenagement-la-seyne-sur-mer",
+ "mode": "apercu",
+ "nom": "L'As du Déménagement",
+ "nom_court": "L'As du Dém.",
+ "baseline": "Déménagement · Toulon",
+ "ville": "Toulon",
+ "titre_page": "Déménagement à Toulon",
+ "accent": "#D9480F",
+ "devis": "demenagement",
+ "theme": "light",
+ "hero_etiquette": "La Seyne-sur-Mer · Toulon et environs",
+ "titre": [
+  "Déménager",
+  "à Toulon,",
+  "sereinement."
+ ],
+ "accroche": "Déménageur à La Seyne-sur-Mer pour Toulon et ses environs : déménagement, box de stockage et camion avec chauffeur.",
+ "faits": [
+  {
+   "t": "Box de stockage sécurisés",
+   "icone": "cle"
+  },
+  {
+   "t": "Camion avec chauffeur",
+   "icone": "camion"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Déménagement",
+   "d": "Une équipe accompagne le déménagement du début à la fin.",
+   "icone": "brillant"
+  },
+  {
+   "t": "Garde-meubles",
+   "d": "Location de box sécurisés avec surveillance 24 h/24.",
+   "icone": "cle"
+  },
+  {
+   "t": "Camion avec chauffeur",
+   "d": "Location d'un camion avec chauffeur, sans caution.",
+   "icone": "camion"
+  },
+  {
+   "t": "Visite sur place",
+   "d": "Un technicien peut venir évaluer le déménagement gratuitement.",
+   "icone": "cle"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "119 avis Google, 5 étoiles",
+   "icone": "etoile"
+  },
+  {
+   "t": "Box de stockage sécurisés",
+   "icone": "horloge"
+  },
+  {
+   "t": "Visite d'estimation gratuite",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Camion avec chauffeur sans caution",
+   "icone": "personnes"
+  }
+ ],
+ "devis_note": "Vos informations servent uniquement à vous recontacter.",
+ "devis_intro": "Quelques informations suffisent pour préparer votre demande.",
+ "contact": {
+  "tel": "07 49 66 05 61",
+  "email": "contact@lasdudemenagement.com",
+  "adresse": "865 Avenue de Bruxelles, 83500 La Seyne-sur-Mer",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "9 h – 19 h"
+   ],
+   [
+    "Samedi",
+    "9 h – 13 h"
+   ]
+  ]
+ },
+ "villes": [
+  "La Seyne-sur-Mer",
+  "Toulon et ses environs"
+ ],
+ "changements_titre": "Ce que cet aperçu met en avant",
+ "site_actuel": "https://lasdudemenagement.com/",
+ "cta": "Demander un devis",
+ "cta_court": "Devis",
+ "devis_titre": "Votre devis",
+ "devis_bouton": "Recevoir mon devis",
+ "devis_kicker": "Devis",
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone."
+  },
+  {
+   "t": "On fixe le volume et la date",
+   "d": "Pour préparer le jour J."
+  },
+  {
+   "t": "On déménage, vous vous installez",
+   "d": "Chargement, transport, installation."
+  }
+ ],
+ "avis": true,
+ "note": "5,0/5",
+ "note_detail": "119 avis Google",
+ "chiffres": [
+  {
+   "n": "119",
+   "t": "avis Google, 5,0 de moyenne"
+  }
+ ],
+ "changements": [
+  "Une demande de devis dès l'accueil",
+  "Vos services lisibles d'un coup d'œil sur téléphone",
+  "Un bouton pour appeler toujours à portée de pouce",
+  "Vos avis Google mis en avant"
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "slug": "damerose-conciergerie-reims",
+ "mode": "apercu",
+ "nom": "DameRose Conciergerie",
+ "nom_court": "DameRose",
+ "baseline": "Conciergerie · Reims",
+ "ville": "Reims",
+ "titre_page": "Conciergerie à Reims",
+ "accent": "#C2255C",
+ "devis": "conciergerie",
+ "theme": "light",
+ "hero_etiquette": "Reims",
+ "titre": [
+  "Confiez votre",
+  "location,",
+  "on s'en occupe."
+ ],
+ "accroche": "Conciergerie à Reims : annonces, accueil des voyageurs, ménage et maintenance.",
+ "faits": [
+  {
+   "t": "Accueil des voyageurs",
+   "icone": "cle"
+  },
+  {
+   "t": "Ménage et maintenance",
+   "icone": "brillant"
+  }
+ ],
+ "services_titre": "Ce qu'on gère pour vous",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Annonces",
+   "d": "Optimisation des annonces.",
+   "icone": "graphique"
+  },
+  {
+   "t": "Voyageurs",
+   "d": "Réponses aux voyageurs, accueil et suivi du séjour.",
+   "icone": "personnes"
+  },
+  {
+   "t": "Ménage et maintenance",
+   "d": "Ménage et maintenance du logement.",
+   "icone": "brillant"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous confier votre logement",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Conciergerie basée à Reims",
+   "icone": "etoile"
+  },
+  {
+   "t": "Réponses aux voyageurs et accueil",
+   "icone": "horloge"
+  },
+  {
+   "t": "Suivi du séjour",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Ménage et maintenance",
+   "icone": "personnes"
+  }
+ ],
+ "devis_note": "Vos informations servent uniquement à vous recontacter.",
+ "devis_intro": "Quelques informations suffisent pour préparer votre demande.",
+ "contact": {
+  "tel": "06 32 51 27 29",
+  "email": "dameroseconciergerie@gmail.com",
+  "adresse": "4 rue Lanson, 51100 Reims",
+  "horaires": []
+ },
+ "villes": [
+  "Reims"
+ ],
+ "changements_titre": "Ce que cet aperçu met en avant",
+ "site_actuel": "https://dameroseconciergerie.com/",
+ "cta": "Parler de mon logement",
+ "cta_court": "Contact",
+ "devis_titre": "Parlez-nous de votre logement",
+ "devis_bouton": "Envoyer ma demande",
+ "devis_kicker": "Propriétaires",
+ "motif": "maisons",
+ "etapes": [
+  {
+   "t": "Vous présentez votre logement",
+   "d": "Ville, type de bien et projet."
+  },
+  {
+   "t": "On prépare la mise en location",
+   "d": "Les services dont vous avez besoin."
+  },
+  {
+   "t": "On s'occupe du quotidien",
+   "d": "Vous gardez l'œil sur votre bien."
+  }
+ ],
+ "avis": true,
+ "note": "4,9/5",
+ "note_detail": "Avis Google",
+ "chiffres": [],
+ "changements": [
+  "Une prise de contact pensée pour les propriétaires",
+  "Vos services lisibles d'un coup d'œil sur téléphone",
+  "Un bouton pour appeler toujours à portée de pouce",
+  "Vos avis Google mis en avant"
+ ]
+}

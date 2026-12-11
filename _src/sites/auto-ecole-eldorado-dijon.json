@@ -1,0 +1,113 @@
+{
+ "slug": "auto-ecole-eldorado-dijon",
+ "mode": "apercu",
+ "nom": "Eldorado Auto-école",
+ "nom_court": "Eldorado",
+ "baseline": "Auto-école · Dijon",
+ "ville": "Dijon",
+ "titre_page": "Auto-école à Dijon",
+ "accent": "#E0A800",
+ "devis": "auto-ecole",
+ "theme": "dark",
+ "hero_etiquette": "Dijon · rue Alfred de Musset",
+ "titre": [
+  "Votre permis",
+  "à Dijon,",
+  "pas à pas."
+ ],
+ "accroche": "Auto-école à Dijon, rue Alfred de Musset : permis voiture et permis moto.",
+ "faits": [
+  {
+   "t": "Permis voiture et moto",
+   "icone": "permis"
+  },
+  {
+   "t": "Rue Alfred de Musset",
+   "icone": "repere"
+  }
+ ],
+ "services_titre": "Nos formations",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Permis B",
+   "d": "Formation à la voiture en boîte manuelle.",
+   "icone": "volant"
+  },
+  {
+   "t": "Permis moto A",
+   "d": "Formation au permis moto.",
+   "icone": "permis"
+  },
+  {
+   "t": "Permis A2",
+   "d": "Formation à la moto de puissance intermédiaire.",
+   "icone": "permis"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Auto-école située rue Alfred de Musset",
+   "icone": "etoile"
+  },
+  {
+   "t": "Formations voiture et moto",
+   "icone": "horloge"
+  },
+  {
+   "t": "Bureau ouvert l'après-midi en semaine",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Permis A et A2",
+   "icone": "personnes"
+  }
+ ],
+ "devis_note": "Vos informations servent uniquement à vous recontacter.",
+ "devis_intro": "Quelques informations suffisent pour préparer votre demande.",
+ "contact": {
+  "tel": "",
+  "email": "elto.21@hotmail.fr",
+  "adresse": "19 rue Alfred de Musset, 21000 Dijon",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "14 h – 18 h"
+   ]
+  ]
+ },
+ "villes": [
+  "Dijon"
+ ],
+ "changements_titre": "Ce que cet aperçu met en avant",
+ "cta": "Me pré-inscrire",
+ "cta_court": "Pré-inscription",
+ "devis_titre": "Votre pré-inscription",
+ "devis_bouton": "Envoyer ma demande",
+ "devis_kicker": "Pré-inscription",
+ "etapes": [
+  {
+   "t": "Vous vous pré-inscrivez",
+   "d": "Quelques champs suffisent."
+  },
+  {
+   "t": "On choisit la formule ensemble",
+   "d": "Selon votre niveau et vos disponibilités."
+  },
+  {
+   "t": "Code, conduite, permis",
+   "d": "Une étape après l'autre."
+  }
+ ],
+ "avis": true,
+ "note": "5,0/5",
+ "note_detail": "Avis Google",
+ "chiffres": [],
+ "changements": [
+  "Une pré-inscription dès l'accueil",
+  "Vos services lisibles d'un coup d'œil sur téléphone",
+  "Vos avis Google mis en avant"
+ ]
+}

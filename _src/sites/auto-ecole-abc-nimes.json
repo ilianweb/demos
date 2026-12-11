@@ -1,0 +1,140 @@
+{
+ "slug": "auto-ecole-abc-nimes",
+ "mode": "apercu",
+ "nom": "Auto-École ABC",
+ "nom_court": "AE ABC",
+ "baseline": "Auto-école · Nîmes",
+ "ville": "Nîmes",
+ "titre_page": "Auto-école à Nîmes",
+ "accent": "#E03131",
+ "devis": "auto-ecole",
+ "theme": "light",
+ "hero_etiquette": "Nîmes · deux agences",
+ "titre": [
+  "Votre permis",
+  "à Nîmes,",
+  "pas à pas."
+ ],
+ "accroche": "Auto-école à Nîmes avec deux agences et plus de 20 ans d'expérience : permis B, conduite accompagnée, stage code.",
+ "faits": [
+  {
+   "t": "Plus de 20 ans d'expérience",
+   "icone": "horloge"
+  },
+  {
+   "t": "Deux agences à Nîmes",
+   "icone": "repere"
+  }
+ ],
+ "services_titre": "Nos formations",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Permis B",
+   "d": "Boîte manuelle ou automatique.",
+   "icone": "volant"
+  },
+  {
+   "t": "Conduite accompagnée",
+   "d": "À partir de 15 ans.",
+   "icone": "personnes"
+  },
+  {
+   "t": "Conduite supervisée",
+   "d": "Conduite avec accompagnateur avant l'examen.",
+   "icone": "permis"
+  },
+  {
+   "t": "Stage code accéléré",
+   "d": "Sessions de code regroupées.",
+   "icone": "calendrier"
+  },
+  {
+   "t": "Perfectionnement",
+   "d": "Séances de perfectionnement à la conduite.",
+   "icone": "check"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Plus de 20 ans d'expérience",
+   "icone": "etoile"
+  },
+  {
+   "t": "Deux agences à Nîmes",
+   "icone": "horloge"
+  },
+  {
+   "t": "Boîte manuelle et automatique",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Permis à 1 € par jour proposé",
+   "icone": "personnes"
+  }
+ ],
+ "devis_note": "Vos informations servent uniquement à vous recontacter.",
+ "devis_intro": "Quelques informations suffisent pour préparer votre demande.",
+ "contact": {
+  "tel": "06 98 65 56 59",
+  "email": "autoecoleabc@orange.fr",
+  "adresse": "25 rue du Grand Couvent, 30000 Nîmes",
+  "horaires": [
+   [
+    "Lundi, mercredi, jeudi, vendredi",
+    "10 h – 12 h et 14 h – 18 h"
+   ],
+   [
+    "Mardi",
+    "14 h – 18 h"
+   ]
+  ]
+ },
+ "villes": [
+  "Nîmes"
+ ],
+ "changements_titre": "Ce que cet aperçu met en avant",
+ "site_actuel": "https://www.autoecoleabc.com/",
+ "cta": "Me pré-inscrire",
+ "cta_court": "Pré-inscription",
+ "devis_titre": "Votre pré-inscription",
+ "devis_bouton": "Envoyer ma demande",
+ "devis_kicker": "Pré-inscription",
+ "etapes": [
+  {
+   "t": "Vous vous pré-inscrivez",
+   "d": "Quelques champs suffisent."
+  },
+  {
+   "t": "On choisit la formule ensemble",
+   "d": "Selon votre niveau et vos disponibilités."
+  },
+  {
+   "t": "Code, conduite, permis",
+   "d": "Une étape après l'autre."
+  }
+ ],
+ "avis": false,
+ "chiffres": [
+  {
+   "n": "20+",
+   "t": "ans d'expérience"
+  },
+  {
+   "n": "2",
+   "t": "agences à Nîmes"
+  },
+  {
+   "n": "5,0/5",
+   "t": "de moyenne sur les avis en ligne"
+  }
+ ],
+ "changements": [
+  "Une pré-inscription dès l'accueil",
+  "Vos services lisibles d'un coup d'œil sur téléphone",
+  "Un bouton pour appeler toujours à portée de pouce",
+  "Vos points forts mis en avant"
+ ]
+}

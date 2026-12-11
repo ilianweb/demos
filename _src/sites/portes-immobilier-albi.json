@@ -1,0 +1,126 @@
+{
+ "slug": "portes-immobilier-albi",
+ "mode": "apercu",
+ "nom": "Cabinet Portes Immobilier",
+ "nom_court": "Portes Immo",
+ "baseline": "Agence immobilière · Albi",
+ "ville": "Albi",
+ "titre_page": "Agence immobilière à Albi",
+ "accent": "#9A3412",
+ "devis": "immobilier",
+ "theme": "light",
+ "hero_etiquette": "Albi · Castres · Toulouse",
+ "titre": [
+  "Votre projet",
+  "immobilier",
+  "à Albi."
+ ],
+ "accroche": "Agence immobilière indépendante à Albi : vente, location, gestion et commerces, avec un suivi de proximité.",
+ "faits": [
+  {
+   "t": "Agence indépendante",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Commerces aussi",
+   "icone": "maison"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Vente et achat",
+   "d": "Vente et achat de biens à Albi et dans ses environs.",
+   "icone": "maison"
+  },
+  {
+   "t": "Location et gestion",
+   "d": "Location et gestion de biens.",
+   "icone": "cle"
+  },
+  {
+   "t": "Commerces",
+   "d": "Annonces dédiées aux commerces.",
+   "icone": "cle"
+  },
+  {
+   "t": "Estimation",
+   "d": "Estimation de votre bien.",
+   "icone": "euro"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Agence indépendante et de proximité",
+   "icone": "etoile"
+  },
+  {
+   "t": "Présente sur Albi, Castres et Toulouse",
+   "icone": "horloge"
+  },
+  {
+   "t": "Partenaires : banques, assurances, notaires",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Interlocuteurs identifiés",
+   "icone": "personnes"
+  }
+ ],
+ "devis_note": "Vos informations servent uniquement à vous recontacter.",
+ "devis_intro": "Quelques informations suffisent pour préparer votre demande.",
+ "contact": {
+  "tel": "05 63 52 30 94",
+  "email": "jerome@portes-immo.com",
+  "adresse": "50 boulevard Édouard-Andrieu, 81000 Albi",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "9 h – 12 h / 14 h – 18 h 30"
+   ]
+  ]
+ },
+ "villes": [
+  "Albi",
+  "Castres",
+  "Toulouse",
+  "Saint-Juéry",
+  "Carmaux",
+  "Puygouzon",
+  "Marssac-sur-Tarn"
+ ],
+ "changements_titre": "Ce que cet aperçu met en avant",
+ "site_actuel": "https://www.portes-immo.com/",
+ "cta": "Faire estimer mon bien",
+ "cta_court": "Estimation",
+ "devis_titre": "Parlez-nous de votre projet",
+ "devis_bouton": "Envoyer ma demande",
+ "devis_kicker": "Votre projet",
+ "etapes": [
+  {
+   "t": "Vous décrivez votre projet",
+   "d": "Vendre, acheter ou louer."
+  },
+  {
+   "t": "On étudie votre bien",
+   "d": "Estimation et conseils."
+  },
+  {
+   "t": "On vous accompagne",
+   "d": "Jusqu'à la signature."
+  }
+ ],
+ "avis": true,
+ "note": "4,8/5",
+ "note_detail": "Avis Google",
+ "chiffres": [],
+ "changements": [
+  "Une demande d'estimation dès l'accueil",
+  "Vos services lisibles d'un coup d'œil sur téléphone",
+  "Un bouton pour appeler toujours à portée de pouce",
+  "Vos avis Google mis en avant"
+ ]
+}

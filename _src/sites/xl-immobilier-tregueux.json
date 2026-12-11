@@ -1,0 +1,137 @@
+{
+ "slug": "xl-immobilier-tregueux",
+ "mode": "apercu",
+ "nom": "XL Immobilier",
+ "nom_court": "XL Immobilier",
+ "baseline": "Agence immobilière · Trégueux",
+ "ville": "Trégueux",
+ "titre_page": "Agence immobilière à Trégueux",
+ "accent": "#C2410C",
+ "devis": "immobilier",
+ "theme": "light",
+ "hero_etiquette": "Trégueux · autour de Saint-Brieuc",
+ "titre": [
+  "Votre projet",
+  "immobilier",
+  "à Trégueux."
+ ],
+ "accroche": "Agence immobilière à Trégueux : vente, location et gestion autour de Saint-Brieuc, d'Erquy à Saint-Quay-Portrieux.",
+ "faits": [
+  {
+   "t": "15 ans d'expérience",
+   "icone": "horloge"
+  },
+  {
+   "t": "Adhérente FNAIM",
+   "icone": "bouclier"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Vente",
+   "d": "Maisons, appartements, immeubles de rapport et terrains à bâtir.",
+   "icone": "maison"
+  },
+  {
+   "t": "Location",
+   "d": "Location de biens immobiliers.",
+   "icone": "cle"
+  },
+  {
+   "t": "Gestion",
+   "d": "Gestion locative.",
+   "icone": "cle"
+  },
+  {
+   "t": "Estimation",
+   "d": "Estimation de votre bien en ligne.",
+   "icone": "euro"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Agence indépendante",
+   "icone": "etoile"
+  },
+  {
+   "t": "15 ans d'expérience dans l'immobilier",
+   "icone": "horloge"
+  },
+  {
+   "t": "Adhérente FNAIM",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Partenaires : artisans, notaires, courtiers, géomètres",
+   "icone": "personnes"
+  }
+ ],
+ "devis_note": "Vos informations servent uniquement à vous recontacter.",
+ "devis_intro": "Quelques informations suffisent pour préparer votre demande.",
+ "contact": {
+  "tel": "02 96 52 29 13",
+  "email": "agence@xl-immobilier.com",
+  "adresse": "24 rue de Moncontour, 22950 Trégueux",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "9 h 30 – 18 h"
+   ],
+   [
+    "Samedi",
+    "9 h – 12 h 30, après-midi sur rendez-vous"
+   ]
+  ]
+ },
+ "villes": [
+  "Saint-Brieuc",
+  "Trégueux",
+  "Plérin",
+  "Ploufragan",
+  "Lamballe",
+  "Erquy",
+  "Saint-Quay-Portrieux"
+ ],
+ "changements_titre": "Ce que cet aperçu met en avant",
+ "site_actuel": "https://www.xl-immobilier.com/",
+ "cta": "Faire estimer mon bien",
+ "cta_court": "Estimation",
+ "devis_titre": "Parlez-nous de votre projet",
+ "devis_bouton": "Envoyer ma demande",
+ "devis_kicker": "Votre projet",
+ "etapes": [
+  {
+   "t": "Vous décrivez votre projet",
+   "d": "Vendre, acheter ou louer."
+  },
+  {
+   "t": "On étudie votre bien",
+   "d": "Estimation et conseils."
+  },
+  {
+   "t": "On vous accompagne",
+   "d": "Jusqu'à la signature."
+  }
+ ],
+ "avis": false,
+ "chiffres": [
+  {
+   "n": "15",
+   "t": "ans d'expérience"
+  },
+  {
+   "n": "4,8/5",
+   "t": "d'avis clients sur Immodvisor"
+  }
+ ],
+ "changements": [
+  "Une demande d'estimation dès l'accueil",
+  "Vos services lisibles d'un coup d'œil sur téléphone",
+  "Un bouton pour appeler toujours à portée de pouce",
+  "Vos points forts mis en avant"
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "slug": "coolkeys-pia",
+ "mode": "apercu",
+ "nom": "CoolKeys Conciergerie",
+ "nom_court": "CoolKeys",
+ "baseline": "Conciergerie · Perpignan",
+ "ville": "Perpignan",
+ "titre_page": "Conciergerie à Perpignan",
+ "accent": "#F76707",
+ "devis": "conciergerie",
+ "theme": "light",
+ "hero_etiquette": "Pia · Perpignan · littoral catalan",
+ "titre": [
+  "Confiez votre",
+  "location,",
+  "on s'en occupe."
+ ],
+ "accroche": "Conciergerie pour locations courte durée basée à Pia, autour de Perpignan et du littoral catalan.",
+ "faits": [
+  {
+   "t": "Annonces Airbnb et Booking",
+   "icone": "graphique"
+  },
+  {
+   "t": "Rayon de 30 minutes",
+   "icone": "repere"
+  }
+ ],
+ "services_titre": "Ce qu'on gère pour vous",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Accueil et clés",
+   "d": "Remise des clés, accueil des voyageurs, arrivées et départs.",
+   "icone": "cle"
+  },
+  {
+   "t": "Ménage et linge",
+   "d": "Ménage professionnel et blanchisserie.",
+   "icone": "brillant"
+  },
+  {
+   "t": "Annonces et réservations",
+   "d": "Annonces Airbnb et Booking et gestion des réservations.",
+   "icone": "graphique"
+  },
+  {
+   "t": "Entretien",
+   "d": "Maintenance, rénovation et jardinage.",
+   "icone": "outil"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous confier votre logement",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Basée à Pia, dans les Pyrénées-Orientales",
+   "icone": "etoile"
+  },
+  {
+   "t": "Intervention dans un rayon de 30 minutes",
+   "icone": "horloge"
+  },
+  {
+   "t": "Annonces sur Airbnb et Booking",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Maintenance, rénovation et jardinage",
+   "icone": "personnes"
+  }
+ ],
+ "devis_note": "Vos informations servent uniquement à vous recontacter.",
+ "devis_intro": "Quelques informations suffisent pour préparer votre demande.",
+ "contact": {
+  "tel": "06 14 03 24 40",
+  "email": "coolkeys66@gmail.com",
+  "adresse": "66380 Pia",
+  "horaires": []
+ },
+ "villes": [
+  "Pia",
+  "Perpignan",
+  "Canet-en-Roussillon",
+  "Le Barcarès",
+  "Claira",
+  "Saint-Estève",
+  "Rivesaltes"
+ ],
+ "changements_titre": "Ce que cet aperçu met en avant",
+ "site_actuel": "https://www.cool-keys.com/",
+ "cta": "Parler de mon logement",
+ "cta_court": "Contact",
+ "devis_titre": "Parlez-nous de votre logement",
+ "devis_bouton": "Envoyer ma demande",
+ "devis_kicker": "Propriétaires",
+ "motif": "maisons",
+ "etapes": [
+  {
+   "t": "Vous présentez votre logement",
+   "d": "Ville, type de bien et projet."
+  },
+  {
+   "t": "On prépare la mise en location",
+   "d": "Les services dont vous avez besoin."
+  },
+  {
+   "t": "On s'occupe du quotidien",
+   "d": "Vous gardez l'œil sur votre bien."
+  }
+ ],
+ "avis": true,
+ "note": "5,0/5",
+ "note_detail": "Avis Google",
+ "chiffres": [],
+ "changements": [
+  "Une prise de contact pensée pour les propriétaires",
+  "Vos services lisibles d'un coup d'œil sur téléphone",
+  "Un bouton pour appeler toujours à portée de pouce",
+  "Vos avis Google mis en avant"
+ ]
+}

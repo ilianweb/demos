@@ -6,7 +6,7 @@
   {
    "titre": "Lot 2 · paquet 1",
    "etat": "envoye",
-   "date": "Envoyé le 09/12, relance le 12/12",
+   "date": "Envoyé le 09/12, relance le 14/12",
    "prospects": [
     {
      "nom": "Alain Gesbert Déménagements",
@@ -57,7 +57,7 @@
   {
    "titre": "Lot 2 · paquet 2",
    "etat": "envoye",
-   "date": "Envoyé le 09/12, relance le 12/12",
+   "date": "Envoyé le 09/12, relance le 14/12",
    "prospects": [
     {
      "nom": "C.S.T. Les Déménageurs de père en fils",
@@ -112,7 +112,7 @@
   {
    "titre": "Lot 2 · paquet 3",
    "etat": "envoye",
-   "date": "Envoyé le 09/12, relance le 12/12",
+   "date": "Envoyé le 09/12, relance le 14/12",
    "prospects": [
     {
      "nom": "Sejourneur",
@@ -133,10 +133,6 @@
     {
      "nom": "Eximia Conciergerie Premium",
      "slug": "eximia-conciergerie"
-    },
-    {
-     "nom": "ZeRochelle",
-     "slug": "zerochelle"
     },
     {
      "nom": "Cabinet Jousse-Péan",
@@ -183,7 +179,7 @@
   {
    "titre": "Lot 1",
    "etat": "envoye",
-   "date": "Envoyé le 09/12, relance le 12/12",
+   "date": "Envoyé le 09/12, relance le 14/12",
    "prospects": [
     {
      "nom": "La Fourmi Rose",
@@ -279,11 +275,11 @@
      "slug": "bnbefree-lille"
     }
    ],
-   "date": "Envoyé le 10/12, relance le 13/12"
+   "date": "Envoyé le 10/12, relance le 15/12"
   },
   {
    "titre": "Lot 4 · 10/12",
-   "etat": "a_envoyer",
+   "etat": "envoye",
    "prospects": [
     {
      "nom": "Les Clés d'Alfred",
@@ -309,11 +305,12 @@
      "nom": "Hôtes en Nord",
      "slug": "hotes-en-nord-lille"
     }
-   ]
+   ],
+   "date": "Envoyé le 10/12, relance le 15/12"
   },
   {
    "titre": "Lot 5 · 10/12",
-   "etat": "a_envoyer",
+   "etat": "envoye",
    "prospects": [
     {
      "nom": "LM Sud Conciergerie",
@@ -338,6 +335,121 @@
     {
      "nom": "Nice Holyday",
      "slug": "nice-holyday-nice"
+    }
+   ],
+   "date": "Envoyé le 10/12, relance le 15/12"
+  },
+  {
+   "titre": "Lot 6 · 11/12",
+   "etat": "a_envoyer",
+   "prospects": [
+    {
+     "nom": "L'As du Déménagement",
+     "slug": "las-du-demenagement-la-seyne-sur-mer"
+    },
+    {
+     "nom": "Déménagements Mallet",
+     "slug": "demenagements-mallet-orleans"
+    },
+    {
+     "nom": "Amiens Services Déménagements",
+     "slug": "amiens-services-demenagements-saint-sauveur"
+    },
+    {
+     "nom": "Déménagements Dupra",
+     "slug": "demenagements-dupra-blere"
+    },
+    {
+     "nom": "Déménagement Delacquis Contini",
+     "slug": "delacquis-contini-valence"
+    },
+    {
+     "nom": "A. Bertholom Déménagements",
+     "slug": "bertholom-demenagements-quimper"
+    },
+    {
+     "nom": "Aux Déménagements Voinet",
+     "slug": "demenagements-voinet-besancon"
+    },
+    {
+     "nom": "Déménagements Bulle",
+     "slug": "demenagements-bulle-la-veze"
+    },
+    {
+     "nom": "Eldorado Auto-école",
+     "slug": "auto-ecole-eldorado-dijon"
+    },
+    {
+     "nom": "Auto-école Zetom",
+     "slug": "auto-ecole-zetom-metz"
+    },
+    {
+     "nom": "École de conduite En Route",
+     "slug": "en-route-poitiers"
+    },
+    {
+     "nom": "Auto-École ABC",
+     "slug": "auto-ecole-abc-nimes"
+    },
+    {
+     "nom": "Auto-École Bienvenue",
+     "slug": "auto-ecole-bienvenue-amiens"
+    },
+    {
+     "nom": "Happy Home Conciergerie",
+     "slug": "happy-home-hyeres"
+    },
+    {
+     "nom": "Conciergerie Immobilière Les Deux Frères",
+     "slug": "les-deux-freres-la-seyne-sur-mer"
+    },
+    {
+     "nom": "Bretagne Émeraude Conciergerie",
+     "slug": "bretagne-emeraude-conciergerie-cancale"
+    },
+    {
+     "nom": "La Loge du Bassin",
+     "slug": "la-loge-du-bassin-ares"
+    },
+    {
+     "nom": "Zen WeeKey",
+     "slug": "zen-weekey-la-baule"
+    },
+    {
+     "nom": "EV Conciergerie",
+     "slug": "ev-conciergerie-vannes"
+    },
+    {
+     "nom": "CoolKeys Conciergerie",
+     "slug": "coolkeys-pia"
+    },
+    {
+     "nom": "DameRose Conciergerie",
+     "slug": "damerose-conciergerie-reims"
+    },
+    {
+     "nom": "Agence du Quai",
+     "slug": "agence-du-quai-concarneau"
+    },
+    {
+     "nom": "Mariette Immobilier Conciergerie",
+     "slug": "mariette-immobilier-tregunc"
+    },
+    {
+     "nom": "Torrens Immobilier",
+     "slug": "torrens-immobilier-montauban"
+    },
+    {
+     "nom": "S.B.I – Saint-Brieuc Immobilier",
+     "slug": "saint-brieuc-immobilier-saint-brieuc"
+    },
+    {
+     "nom": "XL Immobilier",
+     "slug": "xl-immobilier-tregueux"
+    },
+    {
+     "nom": "Cabinet Portes Immobilier",
+     "slug": "portes-immobilier-albi"
     }
    ]
   }

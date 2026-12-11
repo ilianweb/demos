@@ -1,0 +1,108 @@
+{
+ "slug": "auto-ecole-zetom-metz",
+ "mode": "apercu",
+ "nom": "Auto-école Zetom",
+ "nom_court": "AE Zetom",
+ "baseline": "Auto-école · Metz",
+ "ville": "Metz",
+ "titre_page": "Auto-école à Metz",
+ "accent": "#7048E8",
+ "devis": "auto-ecole",
+ "theme": "light",
+ "hero_etiquette": "Metz · avenue de Strasbourg",
+ "titre": [
+  "Votre permis",
+  "à Metz,",
+  "pas à pas."
+ ],
+ "accroche": "Auto-école à Metz, avenue de Strasbourg : permis B, conduite accompagnée et conduite supervisée.",
+ "faits": [
+  {
+   "t": "Conduite accompagnée",
+   "icone": "voiture"
+  },
+  {
+   "t": "Accès PMR",
+   "icone": "check"
+  }
+ ],
+ "services_titre": "Nos formations",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Permis B",
+   "d": "Formation au permis voiture.",
+   "icone": "volant"
+  },
+  {
+   "t": "Conduite accompagnée",
+   "d": "Apprentissage anticipé de la conduite.",
+   "icone": "personnes"
+  },
+  {
+   "t": "Conduite supervisée",
+   "d": "Conduite avec accompagnateur avant l'examen.",
+   "icone": "permis"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Auto-école située avenue de Strasbourg",
+   "icone": "etoile"
+  },
+  {
+   "t": "Conduite accompagnée et supervisée",
+   "icone": "horloge"
+  },
+  {
+   "t": "Accès et stationnement pour personnes à mobilité réduite",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Formation au permis B",
+   "icone": "personnes"
+  }
+ ],
+ "devis_note": "Vos informations servent uniquement à vous recontacter.",
+ "devis_intro": "Quelques informations suffisent pour préparer votre demande.",
+ "contact": {
+  "tel": "",
+  "email": "ae-zetom@hotmail.fr",
+  "adresse": "59 avenue de Strasbourg, 57070 Metz",
+  "horaires": []
+ },
+ "villes": [
+  "Metz"
+ ],
+ "changements_titre": "Ce que cet aperçu met en avant",
+ "cta": "Me pré-inscrire",
+ "cta_court": "Pré-inscription",
+ "devis_titre": "Votre pré-inscription",
+ "devis_bouton": "Envoyer ma demande",
+ "devis_kicker": "Pré-inscription",
+ "etapes": [
+  {
+   "t": "Vous vous pré-inscrivez",
+   "d": "Quelques champs suffisent."
+  },
+  {
+   "t": "On choisit la formule ensemble",
+   "d": "Selon votre niveau et vos disponibilités."
+  },
+  {
+   "t": "Code, conduite, permis",
+   "d": "Une étape après l'autre."
+  }
+ ],
+ "avis": true,
+ "note": "5,0/5",
+ "note_detail": "Avis Google",
+ "chiffres": [],
+ "changements": [
+  "Une pré-inscription dès l'accueil",
+  "Vos services lisibles d'un coup d'œil sur téléphone",
+  "Vos avis Google mis en avant"
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "slug": "auto-ecole-bienvenue-amiens",
+ "mode": "apercu",
+ "nom": "Auto-École Bienvenue",
+ "nom_court": "AE Bienvenue",
+ "baseline": "Auto-école · Amiens",
+ "ville": "Amiens",
+ "titre_page": "Auto-école à Amiens",
+ "accent": "#099268",
+ "devis": "auto-ecole",
+ "theme": "light",
+ "hero_etiquette": "Amiens centre · depuis 1992",
+ "titre": [
+  "Votre permis",
+  "à Amiens,",
+  "pas à pas."
+ ],
+ "accroche": "Auto-école au centre d'Amiens depuis 1992 : code, permis B, conduite accompagnée et stages.",
+ "faits": [
+  {
+   "t": "Depuis 1992",
+   "icone": "horloge"
+  },
+  {
+   "t": "Près de la gare",
+   "icone": "repere"
+  }
+ ],
+ "services_titre": "Nos formations",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Code de la route",
+   "d": "Cours de code et stages de code.",
+   "icone": "calendrier"
+  },
+  {
+   "t": "Permis B",
+   "d": "Leçons de conduite individuelles.",
+   "icone": "voiture"
+  },
+  {
+   "t": "Conduite accompagnée",
+   "d": "À partir de 15 ans.",
+   "icone": "personnes"
+  },
+  {
+   "t": "Formation accélérée",
+   "d": "Formules de stage accéléré.",
+   "icone": "check"
+  },
+  {
+   "t": "Récupération de points",
+   "d": "Stages de récupération de points.",
+   "icone": "check"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Ouverte depuis 1992",
+   "icone": "etoile"
+  },
+  {
+   "t": "Enseignants diplômés d'État",
+   "icone": "horloge"
+  },
+  {
+   "t": "En centre-ville, près de la gare",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Leçons de conduite individuelles",
+   "icone": "personnes"
+  }
+ ],
+ "devis_note": "Vos informations servent uniquement à vous recontacter.",
+ "devis_intro": "Quelques informations suffisent pour préparer votre demande.",
+ "contact": {
+  "tel": "03 22 80 83 90",
+  "email": "bienvenue.gestion@orange.fr",
+  "adresse": "9 boulevard d'Alsace-Lorraine, 80000 Amiens",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "9 h 30 – 11 h 45 et 14 h – 17 h 45"
+   ],
+   [
+    "En dehors",
+    "Sur rendez-vous"
+   ]
+  ]
+ },
+ "villes": [
+  "Amiens"
+ ],
+ "changements_titre": "Ce que cet aperçu met en avant",
+ "site_actuel": "https://autoecolebienvenuejcb.fr/",
+ "cta": "Me pré-inscrire",
+ "cta_court": "Pré-inscription",
+ "devis_titre": "Votre pré-inscription",
+ "devis_bouton": "Envoyer ma demande",
+ "devis_kicker": "Pré-inscription",
+ "etapes": [
+  {
+   "t": "Vous vous pré-inscrivez",
+   "d": "Quelques champs suffisent."
+  },
+  {
+   "t": "On choisit la formule ensemble",
+   "d": "Selon votre niveau et vos disponibilités."
+  },
+  {
+   "t": "Code, conduite, permis",
+   "d": "Une étape après l'autre."
+  }
+ ],
+ "avis": true,
+ "note": "4,8/5",
+ "note_detail": "Avis Google",
+ "chiffres": [
+  {
+   "n": "1992",
+   "t": "année de création"
+  },
+  {
+   "n": "3",
+   "t": "moniteurs"
+  }
+ ],
+ "changements": [
+  "Une pré-inscription dès l'accueil",
+  "Vos services lisibles d'un coup d'œil sur téléphone",
+  "Un bouton pour appeler toujours à portée de pouce",
+  "Vos avis Google mis en avant"
+ ]
+}

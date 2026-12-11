@@ -1,0 +1,126 @@
+{
+ "slug": "happy-home-hyeres",
+ "mode": "apercu",
+ "nom": "Happy Home Conciergerie",
+ "nom_court": "Happy Home",
+ "baseline": "Conciergerie · Hyères",
+ "ville": "Hyères",
+ "titre_page": "Conciergerie à Hyères",
+ "accent": "#0C8599",
+ "devis": "conciergerie",
+ "theme": "light",
+ "hero_etiquette": "Hyères · Toulon · côte varoise",
+ "titre": [
+  "Confiez votre",
+  "location,",
+  "on s'en occupe."
+ ],
+ "accroche": "Conciergerie à Hyères : intendance de résidences secondaires et location saisonnière de villas dans le Var.",
+ "faits": [
+  {
+   "t": "Fondée en 2018",
+   "icone": "horloge"
+  },
+  {
+   "t": "Résidences secondaires",
+   "icone": "maison"
+  }
+ ],
+ "services_titre": "Ce qu'on gère pour vous",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Intendance",
+   "d": "Passages réguliers pour vérifier l'état des résidences secondaires.",
+   "icone": "cle"
+  },
+  {
+   "t": "Location saisonnière",
+   "d": "Mise en ligne des annonces, accueil des vacanciers, états des lieux et organisation des ménages.",
+   "icone": "cle"
+  },
+  {
+   "t": "Services aux locataires",
+   "d": "Chef à domicile, traiteur, petits-déjeuners, garde d'enfants ou chauffeur privé.",
+   "icone": "brillant"
+  },
+  {
+   "t": "Décoration et travaux",
+   "d": "Accompagnement en décoration et architecture intérieure avec suivi des travaux.",
+   "icone": "outil"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous confier votre logement",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Fondée en 2018 par Tiphanie Fleury",
+   "icone": "etoile"
+  },
+  {
+   "t": "15 ans d'expérience de la fondatrice en gestion d'immeubles",
+   "icone": "horloge"
+  },
+  {
+   "t": "Une architecte d'intérieur dans l'équipe",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Accueil avec kit et guide des bons plans",
+   "icone": "personnes"
+  }
+ ],
+ "devis_note": "Vos informations servent uniquement à vous recontacter.",
+ "devis_intro": "Quelques informations suffisent pour préparer votre demande.",
+ "contact": {
+  "tel": "06 64 06 74 45",
+  "email": "happyhomeconciergerie@gmail.com",
+  "adresse": "Bois de Costebelle, 45 Montée de Costebelle, Bât. B4, 83400 Hyères",
+  "horaires": []
+ },
+ "villes": [
+  "Hyères",
+  "Toulon",
+  "Carqueiranne",
+  "La Londe-les-Maures",
+  "Le Pradet",
+  "La Crau"
+ ],
+ "changements_titre": "Ce que cet aperçu met en avant",
+ "site_actuel": "https://www.happyhomeconciergerie.com/",
+ "cta": "Parler de mon logement",
+ "cta_court": "Contact",
+ "devis_titre": "Parlez-nous de votre logement",
+ "devis_bouton": "Envoyer ma demande",
+ "devis_kicker": "Propriétaires",
+ "motif": "maisons",
+ "etapes": [
+  {
+   "t": "Vous présentez votre logement",
+   "d": "Ville, type de bien et projet."
+  },
+  {
+   "t": "On prépare la mise en location",
+   "d": "Les services dont vous avez besoin."
+  },
+  {
+   "t": "On s'occupe du quotidien",
+   "d": "Vous gardez l'œil sur votre bien."
+  }
+ ],
+ "avis": true,
+ "note": "5,0/5",
+ "note_detail": "Avis Google",
+ "chiffres": [
+  {
+   "n": "15",
+   "t": "ans d'expérience de la fondatrice en gestion d'immeubles"
+  }
+ ],
+ "changements": [
+  "Une prise de contact pensée pour les propriétaires",
+  "Vos services lisibles d'un coup d'œil sur téléphone",
+  "Un bouton pour appeler toujours à portée de pouce",
+  "Vos avis Google mis en avant"
+ ]
+}

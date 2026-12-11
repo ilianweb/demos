@@ -1,0 +1,128 @@
+{
+ "slug": "bretagne-emeraude-conciergerie-cancale",
+ "mode": "apercu",
+ "nom": "Bretagne Émeraude Conciergerie",
+ "nom_court": "Émeraude",
+ "baseline": "Conciergerie · Cancale",
+ "ville": "Cancale",
+ "titre_page": "Conciergerie à Cancale",
+ "accent": "#0B7A75",
+ "devis": "conciergerie",
+ "theme": "light",
+ "hero_etiquette": "Cancale · Saint-Coulomb · Saint-Malo",
+ "titre": [
+  "Confiez votre",
+  "location,",
+  "on s'en occupe."
+ ],
+ "accroche": "Conciergerie à Cancale : gestion de locations saisonnières, entretien et surveillance à Cancale, Saint-Coulomb et Saint-Malo.",
+ "faits": [
+  {
+   "t": "Quatre formules au choix",
+   "icone": "check"
+  },
+  {
+   "t": "Basée à Cancale",
+   "icone": "repere"
+  }
+ ],
+ "services_titre": "Ce qu'on gère pour vous",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Location saisonnière",
+   "d": "Arrivées et départs des voyageurs, ménage et états des lieux.",
+   "icone": "cle"
+  },
+  {
+   "t": "Surveillance",
+   "d": "Visites de sécurité et de surveillance du bien.",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Entretien",
+   "d": "Blanchisserie, entretien du jardin et petits travaux.",
+   "icone": "outil"
+  },
+  {
+   "t": "Préparation",
+   "d": "Préparation du logement avant l'arrivée.",
+   "icone": "graphique"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous confier votre logement",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Trente années d'expérience annoncées",
+   "icone": "etoile"
+  },
+  {
+   "t": "Quatre formules au choix",
+   "icone": "horloge"
+  },
+  {
+   "t": "Collaboration avec Archipel Évasion",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Basée à Cancale",
+   "icone": "personnes"
+  }
+ ],
+ "devis_note": "Vos informations servent uniquement à vous recontacter.",
+ "devis_intro": "Quelques informations suffisent pour préparer votre demande.",
+ "contact": {
+  "tel": "06 61 27 12 59",
+  "email": "bretagne-emeraude.conciergerie@bbox.fr",
+  "adresse": "2 Impasse d'Armor, 35260 Cancale",
+  "horaires": [
+   [
+    "Horaires affichés",
+    "8 h – 19 h"
+   ]
+  ]
+ },
+ "villes": [
+  "Cancale",
+  "Saint-Coulomb",
+  "Saint-Malo"
+ ],
+ "changements_titre": "Ce que cet aperçu met en avant",
+ "site_actuel": "https://bretagne-emeraude-conciergerie.fr/",
+ "cta": "Parler de mon logement",
+ "cta_court": "Contact",
+ "devis_titre": "Parlez-nous de votre logement",
+ "devis_bouton": "Envoyer ma demande",
+ "devis_kicker": "Propriétaires",
+ "motif": "maisons",
+ "etapes": [
+  {
+   "t": "Vous présentez votre logement",
+   "d": "Ville, type de bien et projet."
+  },
+  {
+   "t": "On prépare la mise en location",
+   "d": "Les services dont vous avez besoin."
+  },
+  {
+   "t": "On s'occupe du quotidien",
+   "d": "Vous gardez l'œil sur votre bien."
+  }
+ ],
+ "avis": true,
+ "note": "5,0/5",
+ "note_detail": "Avis Google",
+ "chiffres": [
+  {
+   "n": "30",
+   "t": "années d'expérience annoncées"
+  }
+ ],
+ "changements": [
+  "Une prise de contact pensée pour les propriétaires",
+  "Vos services lisibles d'un coup d'œil sur téléphone",
+  "Un bouton pour appeler toujours à portée de pouce",
+  "Vos avis Google mis en avant"
+ ]
+}
