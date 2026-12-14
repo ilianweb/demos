@@ -1,0 +1,137 @@
+{
+ "slug": "auto-ecole-michel-metz",
+ "mode": "apercu",
+ "site_actuel": "https://www.michel-autoecole.fr/",
+ "nom": "Auto-école Michel",
+ "nom_court": "Michel",
+ "baseline": "Auto-école · Metz",
+ "ville": "Metz",
+ "titre_page": "Auto-école à Metz",
+ "accent": "#1F5FAF",
+ "devis": "auto-ecole",
+ "avis": true,
+ "hero_etiquette": "Metz · entreprise familiale",
+ "titre": [
+  "Votre permis,",
+  "en famille,",
+  "à Metz."
+ ],
+ "accroche": "Permis B, conduite accompagnée, conduite supervisée et leçons de perfectionnement, avec le code en ligne sur Easyweb.",
+ "faits": [
+  {
+   "t": "Entreprise familiale depuis 50 ans",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Code en ligne Easyweb",
+   "icone": "check"
+  }
+ ],
+ "services_titre": "Nos formations",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Permis B",
+   "d": "Des cours de 1 h à 2 h selon le planning et vos besoins.",
+   "icone": "volant"
+  },
+  {
+   "t": "Conduite accompagnée",
+   "d": "Pour gagner en expérience avant l'examen.",
+   "icone": "personnes"
+  },
+  {
+   "t": "Conduite supervisée",
+   "d": "Continuer à pratiquer avec un accompagnateur.",
+   "icone": "voiture"
+  },
+  {
+   "t": "Perfectionnement",
+   "d": "Des leçons pour reprendre confiance.",
+   "icone": "graphique"
+  },
+  {
+   "t": "Code de la route",
+   "d": "En ligne avec Easyweb, progression suivie par un moniteur.",
+   "icone": "check"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Une entreprise familiale à taille humaine",
+   "icone": "personnes"
+  },
+  {
+   "t": "Pédagogie et suivi personnalisé",
+   "icone": "check"
+  },
+  {
+   "t": "Des moniteurs professionnels et patients",
+   "icone": "horloge"
+  },
+  {
+   "t": "Des véhicules Renault Clio",
+   "icone": "voiture"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous vous pré-inscrivez",
+   "d": "Quelques champs, on vous rappelle."
+  },
+  {
+   "t": "On fait le point ensemble",
+   "d": "Votre niveau, vos disponibilités et la formule."
+  },
+  {
+   "t": "Code, conduite, examen",
+   "d": "La formation démarre, à votre rythme."
+  }
+ ],
+ "contact": {
+  "tel": "03 87 30 35 70",
+  "email": "michel.lallement3@wanadoo.fr",
+  "adresse": "13 bis, rue Nicolas Jung, 57050 Metz",
+  "horaires": [
+   [
+    "Mardi au vendredi",
+    "15 h – 19 h"
+   ],
+   [
+    "Samedi",
+    "14 h – 16 h"
+   ],
+   [
+    "Lundi",
+    "Fermé"
+   ]
+  ]
+ },
+ "changements": [
+  "Une pré-inscription dès l'accueil",
+  "Un bouton d'appel toujours à portée de pouce",
+  "Vos 50 ans d'expérience mis en avant",
+  "Vos formations lisibles d'un coup d'œil sur téléphone"
+ ],
+ "changements_titre": "Ce que propose cet aperçu",
+ "theme": "light",
+ "cta": "Me pré-inscrire",
+ "cta_court": "Pré-inscription",
+ "devis_titre": "Votre pré-inscription",
+ "avis_intro": "Les avis Google de l'auto-école, à lire avant de vous inscrire.",
+ "chiffres": [
+  {
+   "n": "50",
+   "t": "ans d'entreprise familiale"
+  },
+  {
+   "n": "5 500",
+   "t": "permis et plus"
+  }
+ ],
+ "villes": [
+  "Metz"
+ ]
+}

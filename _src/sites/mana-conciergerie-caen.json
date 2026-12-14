@@ -1,0 +1,115 @@
+{
+ "slug": "mana-conciergerie-caen",
+ "mode": "apercu",
+ "site_actuel": "https://mana-conciergerie.fr/",
+ "nom": "Mana Conciergerie",
+ "nom_court": "Mana",
+ "baseline": "Conciergerie Airbnb · Caen",
+ "ville": "Caen",
+ "titre_page": "Conciergerie Airbnb à Caen",
+ "accent": "#1D6F5F",
+ "motif": "maisons",
+ "devis": "conciergerie",
+ "initiales": "MC",
+ "avis": true,
+ "hero_etiquette": "Caen · Normandie",
+ "titre": [
+  "Votre location",
+  "gérée",
+  "de A à Z."
+ ],
+ "accroche": "Annonces, voyageurs, ménage, maintenance : de la remise des clés à la gestion des litiges.",
+ "faits": [
+  {
+   "t": "Gestion de A à Z",
+   "icone": "check"
+  },
+  {
+   "t": "Une équipe locale",
+   "icone": "repere"
+  }
+ ],
+ "services_titre": "Ce qu'on gère pour vous",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Vos annonces",
+   "d": "La gestion de vos annonces de location courte durée.",
+   "icone": "graphique"
+  },
+  {
+   "t": "Vos voyageurs",
+   "d": "L'accueil et le suivi des voyageurs.",
+   "icone": "personnes"
+  },
+  {
+   "t": "La maintenance",
+   "d": "Le logement entretenu et les problèmes traités.",
+   "icone": "outils"
+  },
+  {
+   "t": "Les clés et le ménage",
+   "d": "Du dépôt des clés au ménage.",
+   "icone": "cle"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Une équipe locale",
+   "icone": "repere"
+  },
+  {
+   "t": "Transparence",
+   "icone": "check"
+  },
+  {
+   "t": "À l'écoute des propriétaires",
+   "icone": "bulle"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Prise de contact",
+   "d": "Vous présentez votre logement."
+  },
+  {
+   "t": "Mise en location",
+   "d": "Annonce et organisation des clés."
+  },
+  {
+   "t": "Gestion des séjours",
+   "d": "Voyageurs, ménage et maintenance."
+  }
+ ],
+ "devis_titre": "Parlons de votre logement",
+ "devis_bouton": "Envoyer ma demande",
+ "cta": "Confier mon logement",
+ "cta_court": "Contact",
+ "devis_intro": "Quelques informations suffisent pour être recontacté.",
+ "contact": {
+  "tel": "07 70 36 10 56",
+  "email": "mana.conciergerie@gmail.com",
+  "adresse": "Caen"
+ },
+ "changements": [
+  "Votre note Google (4,9/5) affichée sur la page",
+  "Un formulaire court pour les propriétaires",
+  "Une demande de propriétaire directement sur l'accueil",
+  "Vos villes d'intervention visibles d'un coup d'œil"
+ ],
+ "theme": "light",
+ "note": "4,9/5",
+ "note_detail": "Avis Google",
+ "villes": [
+  "Caen",
+  "Cherbourg",
+  "Saint-Lô",
+  "Alençon",
+  "Lisieux",
+  "Vire"
+ ],
+ "avis_intro": "Une note de 4,9/5 sur Google. Lisez ce que les clients y racontent.",
+ "changements_titre": "Ce que propose cet aperçu"
+}

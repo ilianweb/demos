@@ -1,0 +1,129 @@
+{
+ "slug": "demenageurs-auvergnats-clermont-ferrand",
+ "mode": "apercu",
+ "site_actuel": "https://www.demenageurs-auvergnats.fr/",
+ "nom": "Les Déménageurs Auvergnats",
+ "nom_court": "Les Auvergnats",
+ "baseline": "Déménagement · Clermont-Ferrand",
+ "ville": "Clermont-Ferrand",
+ "titre_page": "Déménagement à Clermont-Ferrand",
+ "accent": "#F2B705",
+ "devis": "demenagement",
+ "avis": true,
+ "hero_etiquette": "Clermont-Ferrand · Puy-de-Dôme",
+ "titre": [
+  "Déménagez",
+  "l'esprit",
+  "tranquille."
+ ],
+ "accroche": "Trois formules de déménagement, location de camion avec chauffeur, vente de cartons et aide aux démarches, depuis Clermont-Ferrand.",
+ "faits": [
+  {
+   "t": "Trois formules",
+   "icone": "check"
+  },
+  {
+   "t": "Estimation gratuite",
+   "icone": "euro"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Économique, Standard, Confort",
+   "d": "Trois formules pour les particuliers.",
+   "icone": "maison"
+  },
+  {
+   "t": "Transferts",
+   "d": "Accompagnement des entreprises.",
+   "icone": "camion"
+  },
+  {
+   "t": "Camion avec chauffeur",
+   "d": "Plusieurs volumes disponibles.",
+   "icone": "voiture"
+  },
+  {
+   "t": "Démontage et remontage",
+   "d": "De vos meubles.",
+   "icone": "outil"
+  },
+  {
+   "t": "Cartons",
+   "d": "Vente d'emballages.",
+   "icone": "carton"
+  },
+  {
+   "t": "Offre militaires",
+   "d": "Une offre dédiée.",
+   "icone": "bouclier"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Estimation gratuite",
+   "icone": "euro"
+  },
+  {
+   "t": "Assurance des biens",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Aide aux démarches administratives",
+   "icone": "check"
+  },
+  {
+   "t": "Conseils sur les aides financières",
+   "icone": "bulle"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone."
+  },
+  {
+   "t": "On précise votre projet",
+   "d": "Volume, adresses, accès et date."
+  },
+  {
+   "t": "On déménage",
+   "d": "Vos affaires rejoignent leur nouvelle adresse."
+  }
+ ],
+ "contact": {
+  "tel": "06 27 52 14 04",
+  "email": "contact@demenageurs-auvergnats.fr",
+  "adresse": "27 rue Newton, 63000 Clermont-Ferrand",
+  "horaires": []
+ },
+ "changements": [
+  "Un devis directement sur l'accueil",
+  "Votre numéro à portée de pouce sur téléphone",
+  "Vos trois formules comparables d'un coup d'œil",
+  "Votre note Google visible",
+  "Une page pensée d'abord pour le mobile"
+ ],
+ "changements_titre": "Ce que propose cet aperçu",
+ "theme": "dark",
+ "cta": "Demander un devis gratuit",
+ "cta_court": "Devis gratuit",
+ "devis_titre": "Votre devis gratuit",
+ "note": "4,5/5",
+ "note_detail": "Avis Google",
+ "avis_intro": "Une note de 4,5/5 sur Google. Lisez ce que les clients y racontent.",
+ "chiffres": [
+  {
+   "n": "3",
+   "t": "formules au choix"
+  }
+ ],
+ "villes": [
+  "Clermont-Ferrand",
+  "Puy-de-Dôme"
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "slug": "tdl-et-freres-bischheim",
+ "mode": "apercu",
+ "site_actuel": "https://demenagements-tdl.fr/",
+ "nom": "TDL et Frères",
+ "nom_court": "TDL et Frères",
+ "baseline": "Déménagement · Bischheim et Alsace",
+ "ville": "Bischheim",
+ "titre_page": "Déménagement à Bischheim et Strasbourg",
+ "accent": "#1F5FBF",
+ "devis": "demenagement",
+ "avis": true,
+ "hero_etiquette": "Bischheim · Alsace et France",
+ "titre": [
+  "Votre",
+  "déménagement,",
+  "en famille."
+ ],
+ "accroche": "Entreprise familiale de déménagement à Bischheim : particuliers, entreprises, militaires et gendarmes, en Alsace et partout en France.",
+ "faits": [
+  {
+   "t": "Plus de 30 ans",
+   "icone": "horloge"
+  },
+  {
+   "t": "Entreprise familiale",
+   "icone": "personnes"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Particuliers",
+   "d": "Locaux, régionaux ou nationaux.",
+   "icone": "maison"
+  },
+  {
+   "t": "Entreprises",
+   "d": "Le déménagement de vos locaux.",
+   "icone": "camion"
+  },
+  {
+   "t": "Militaires et gendarmes",
+   "d": "Pour vos mutations.",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Objets lourds et fragiles",
+   "d": "Piano, coffre-fort, objets d'art.",
+   "icone": "carton"
+  },
+  {
+   "t": "Garde-meubles",
+   "d": "Vos biens à l'abri.",
+   "icone": "cle"
+  },
+  {
+   "t": "Débarras",
+   "d": "Débarras et déchèterie.",
+   "icone": "outil"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Une entreprise familiale",
+   "icone": "personnes"
+  },
+  {
+   "t": "Présente depuis plus de 30 ans",
+   "icone": "horloge"
+  },
+  {
+   "t": "Particuliers comme entreprises",
+   "icone": "check"
+  },
+  {
+   "t": "En Alsace et partout en France",
+   "icone": "repere"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone."
+  },
+  {
+   "t": "On précise votre projet",
+   "d": "Volume, adresses, accès et date."
+  },
+  {
+   "t": "On déménage",
+   "d": "Vos affaires rejoignent leur nouvelle adresse."
+  }
+ ],
+ "contact": {
+  "tel": "03 88 61 45 28",
+  "email": "demenagement.tdl@wanadoo.fr",
+  "adresse": "15 rue de l'Atome, 67800 Bischheim",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "8 h 30 – 12 h · 13 h 30 – 17 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Un devis directement sur l'accueil",
+  "Votre numéro à portée de pouce sur téléphone",
+  "Vos services rangés clairement",
+  "Votre note Google visible",
+  "Une page pensée d'abord pour le mobile"
+ ],
+ "changements_titre": "Ce que propose cet aperçu",
+ "theme": "light",
+ "cta": "Demander un devis",
+ "cta_court": "Devis",
+ "devis_titre": "Votre devis",
+ "note": "5,0/5",
+ "note_detail": "Avis Google",
+ "avis_intro": "Une note de 5,0/5 sur Google. Lisez ce que les clients y racontent.",
+ "chiffres": [
+  {
+   "n": "30+",
+   "t": "ans de présence"
+  }
+ ],
+ "villes": [
+  "Bischheim",
+  "Alsace",
+  "France"
+ ]
+}

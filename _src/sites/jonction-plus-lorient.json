@@ -1,0 +1,134 @@
+{
+ "slug": "jonction-plus-lorient",
+ "mode": "apercu",
+ "site_actuel": "https://www.demenagement-queven.fr/",
+ "nom": "Jonction Plus",
+ "nom_court": "Jonction Plus",
+ "baseline": "Déménagement et garde-meubles · Lorient",
+ "ville": "Lorient",
+ "titre_page": "Déménagement à Lorient",
+ "accent": "#D62F2F",
+ "devis": "demenagement",
+ "avis": true,
+ "hero_etiquette": "Lorient · Morbihan · depuis 2011",
+ "titre": [
+  "Votre",
+  "déménageur",
+  "à Lorient."
+ ],
+ "accroche": "Déménagement de particuliers et de professionnels, garde-meubles en box et location de monte-meubles avec opérateur.",
+ "faits": [
+  {
+   "t": "Depuis 2011",
+   "icone": "horloge"
+  },
+  {
+   "t": "Devis sous 48 h",
+   "icone": "calendrier"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Particuliers et professionnels",
+   "d": "Cartons, protection, démontage et remontage.",
+   "icone": "camion"
+  },
+  {
+   "t": "Objets de valeur et pianos",
+   "d": "Une manutention adaptée.",
+   "icone": "etoile"
+  },
+  {
+   "t": "Garde-meubles",
+   "d": "Box privés ou communs.",
+   "icone": "cle"
+  },
+  {
+   "t": "Monte-meubles",
+   "d": "Avec opérateur.",
+   "icone": "fleche"
+  },
+  {
+   "t": "Archivage",
+   "d": "Stockage de documents d'entreprise.",
+   "icone": "carton"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "En activité depuis 2011",
+   "icone": "horloge"
+  },
+  {
+   "t": "Devis gratuit sous 48 h",
+   "icone": "euro"
+  },
+  {
+   "t": "Jusqu'à 500 km autour de Lorient",
+   "icone": "repere"
+  },
+  {
+   "t": "Demandes de stationnement prises en charge",
+   "icone": "check"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone."
+  },
+  {
+   "t": "On précise votre projet",
+   "d": "Volume, adresses, accès et date."
+  },
+  {
+   "t": "On déménage",
+   "d": "Vos affaires rejoignent leur nouvelle adresse."
+  }
+ ],
+ "contact": {
+  "tel": "02 97 65 48 24",
+  "email": "jonctionplus@orange.fr",
+  "adresse": "9 rue Jean-Marie Le Guiff, 56100 Lorient",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "9 h – 12 h · 14 h – 18 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Un devis directement sur l'accueil",
+  "Votre numéro à portée de pouce sur téléphone",
+  "Votre entreprise présentée sur une seule page",
+  "Votre note Google visible",
+  "Une page pensée d'abord pour le mobile"
+ ],
+ "changements_titre": "Ce que propose cet aperçu",
+ "theme": "light",
+ "cta": "Demander un devis gratuit",
+ "cta_court": "Devis gratuit",
+ "devis_titre": "Votre devis gratuit",
+ "note": "4,1/5",
+ "note_detail": "Avis Google",
+ "avis_intro": "Une note de 4,1/5 sur Google. Lisez ce que les clients y racontent.",
+ "chiffres": [
+  {
+   "n": "2011",
+   "t": "année de départ"
+  },
+  {
+   "n": "48 h",
+   "t": "pour votre devis"
+  }
+ ],
+ "villes": [
+  "Lorient",
+  "Lanester",
+  "Morbihan"
+ ]
+}

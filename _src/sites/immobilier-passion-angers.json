@@ -1,0 +1,120 @@
+{
+ "slug": "immobilier-passion-angers",
+ "mode": "apercu",
+ "site_actuel": "https://www.immobilierpassion49.com/",
+ "nom": "Immobilier Passion",
+ "nom_court": "Immo Passion",
+ "baseline": "Agence immobilière · Angers",
+ "ville": "Angers",
+ "titre_page": "Agence immobilière à Angers",
+ "accent": "#8E2A5B",
+ "motif": "maisons",
+ "devis": "immobilier",
+ "initiales": "IP",
+ "avis": true,
+ "hero_etiquette": "Angers · depuis 2004",
+ "titre": [
+  "Vendre à Angers,",
+  "avec une agence",
+  "de proximité."
+ ],
+ "accroche": "Estimation, vente et accompagnement jusqu'à l'acte chez le notaire.",
+ "faits": [
+  {
+   "t": "Installée depuis 2004",
+   "icone": "horloge"
+  },
+  {
+   "t": "Visites en réalité virtuelle",
+   "icone": "maison"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Estimation",
+   "d": "La valeur de votre bien par l'agence.",
+   "icone": "graphique"
+  },
+  {
+   "t": "Vente",
+   "d": "Maisons, appartements, terrains et garages.",
+   "icone": "maison"
+  },
+  {
+   "t": "Diffusion",
+   "d": "Sur le site, en vitrine et sur les portails.",
+   "icone": "brillant"
+  },
+  {
+   "t": "Accompagnement",
+   "d": "Négociation et suivi jusqu'à l'acte chez le notaire.",
+   "icone": "check"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Une agence installée depuis 2004",
+   "icone": "horloge"
+  },
+  {
+   "t": "Visites en réalité virtuelle",
+   "icone": "maison"
+  },
+  {
+   "t": "Accompagnement jusque chez le notaire",
+   "icone": "bouclier"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Estimation",
+   "d": "Vous présentez votre bien."
+  },
+  {
+   "t": "Mise en vente",
+   "d": "Site, vitrine et portails."
+  },
+  {
+   "t": "Signature",
+   "d": "Négociation puis acte chez le notaire."
+  }
+ ],
+ "devis_titre": "Faire estimer votre bien",
+ "devis_bouton": "Demander mon estimation",
+ "cta": "Faire estimer mon bien",
+ "cta_court": "Estimation",
+ "devis_intro": "Quelques informations suffisent pour être recontacté.",
+ "contact": {
+  "tel": "02 41 18 18 70",
+  "email": "contact@immobilierpassion49.com",
+  "adresse": "62 boulevard Foch, 49100 Angers",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "9 h – 12 h · 14 h – 19 h"
+   ],
+   [
+    "Samedi",
+    "Sur rendez-vous"
+   ]
+  ]
+ },
+ "changements": [
+  "Votre note Google (4,9/5) visible dès l'accueil",
+  "Vos services présentés clairement",
+  "Une estimation demandée directement sur l'accueil",
+  "Une page claire sur téléphone"
+ ],
+ "theme": "light",
+ "note": "4,9/5",
+ "note_detail": "Avis Google",
+ "villes": [
+  "Angers"
+ ],
+ "avis_intro": "Une note de 4,9/5 sur Google. Lisez ce que les clients y racontent.",
+ "changements_titre": "Ce que propose cet aperçu"
+}

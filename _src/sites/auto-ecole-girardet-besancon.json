@@ -1,0 +1,128 @@
+{
+ "slug": "auto-ecole-girardet-besancon",
+ "mode": "apercu",
+ "site_actuel": "https://sites.google.com/view/auto-ecole-girardet",
+ "nom": "Auto-École Girardet",
+ "nom_court": "Girardet",
+ "baseline": "Auto-école · Besançon",
+ "ville": "Besançon",
+ "titre_page": "Auto-école à Besançon",
+ "accent": "#B3261E",
+ "devis": "auto-ecole",
+ "avis": true,
+ "hero_etiquette": "Rue Battant · Besançon",
+ "titre": [
+  "Auto, moto,",
+  "remorque :",
+  "à Besançon."
+ ],
+ "accroche": "Permis voiture manuelle ou automatique, conduite accompagnée et supervisée, moto et scooter, remorque et B96, code en ligne et formations post-permis.",
+ "faits": [
+  {
+   "t": "Piste moto",
+   "icone": "repere"
+  },
+  {
+   "t": "Voiture, moto, remorque",
+   "icone": "permis"
+  }
+ ],
+ "services_titre": "Nos formations",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Permis voiture",
+   "d": "Boîte manuelle, avec code en ligne.",
+   "icone": "volant"
+  },
+  {
+   "t": "Boîte automatique",
+   "d": "La formation au permis sur véhicule automatique.",
+   "icone": "voiture"
+  },
+  {
+   "t": "AAC et conduite supervisée",
+   "d": "Pour gagner en expérience.",
+   "icone": "personnes"
+  },
+  {
+   "t": "Moto et scooter",
+   "d": "Avec une piste moto.",
+   "icone": "permis"
+  },
+  {
+   "t": "Remorque et B96",
+   "d": "La formation au permis remorque.",
+   "icone": "carton"
+  },
+  {
+   "t": "Post-permis",
+   "d": "Les formations après le permis.",
+   "icone": "calendrier"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Voiture, moto et remorque au même endroit",
+   "icone": "check"
+  },
+  {
+   "t": "Plusieurs modes de financement",
+   "icone": "euro"
+  },
+  {
+   "t": "Formations pour entreprises et associations",
+   "icone": "personnes"
+  },
+  {
+   "t": "Une piste moto",
+   "icone": "repere"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous vous pré-inscrivez",
+   "d": "Quelques champs, on vous rappelle."
+  },
+  {
+   "t": "On fait le point ensemble",
+   "d": "Votre niveau, vos disponibilités et la formule."
+  },
+  {
+   "t": "Code, conduite, examen",
+   "d": "La formation démarre, à votre rythme."
+  }
+ ],
+ "contact": {
+  "tel": "03 81 82 14 81",
+  "email": "auto-ecole.girardet@live.fr",
+  "adresse": "105 rue Battant, 25000 Besançon",
+  "horaires": [
+   [
+    "Lundi au vendredi",
+    "10 h – 12 h · 14 h – 18 h"
+   ],
+   [
+    "Samedi",
+    "10 h – 12 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Une pré-inscription directement sur l'accueil",
+  "Toutes vos formations sur une seule page",
+  "Un bouton d'appel toujours visible",
+  "Une présentation pensée pour le téléphone"
+ ],
+ "changements_titre": "Ce que propose cet aperçu",
+ "theme": "light",
+ "cta": "Me pré-inscrire",
+ "cta_court": "Pré-inscription",
+ "devis_titre": "Votre pré-inscription",
+ "avis_intro": "Les avis Google de l'auto-école, à lire avant de vous inscrire.",
+ "villes": [
+  "Besançon"
+ ]
+}

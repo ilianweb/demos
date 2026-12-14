@@ -1,0 +1,127 @@
+{
+ "slug": "tdps-lanester",
+ "mode": "apercu",
+ "site_actuel": "https://www.demenagement-lorient-tdps.com/",
+ "nom": "TDPS Déménagement",
+ "nom_court": "TDPS",
+ "baseline": "Déménagement et garde-meubles · Lorient",
+ "ville": "Lanester",
+ "titre_page": "Déménagement à Lanester et Lorient",
+ "accent": "#5BC0EB",
+ "devis": "demenagement",
+ "avis": true,
+ "hero_etiquette": "Lanester · près de Lorient · depuis 2003",
+ "titre": [
+  "Déménager",
+  "et stocker",
+  "à Lorient."
+ ],
+ "accroche": "Déménagements de particuliers et d'entreprises, garde-meubles, installation de mobilier et livraison de cuisines, depuis Lanester.",
+ "faits": [
+  {
+   "t": "Depuis 2003",
+   "icone": "horloge"
+  },
+  {
+   "t": "Stockage sécurisé",
+   "icone": "bouclier"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Particuliers",
+   "d": "Votre déménagement de logement.",
+   "icone": "maison"
+  },
+  {
+   "t": "Entreprises",
+   "d": "Déménagement et installation de mobilier.",
+   "icone": "camion"
+  },
+  {
+   "t": "Garde-meubles",
+   "d": "Pour particuliers et professionnels.",
+   "icone": "cle"
+  },
+  {
+   "t": "Livraison de cuisines",
+   "d": "Cuisines et meubles.",
+   "icone": "carton"
+  },
+  {
+   "t": "Plateforme logistique",
+   "d": "Pour meubles et cuisines.",
+   "icone": "outil"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Créée en 2003",
+   "icone": "horloge"
+  },
+  {
+   "t": "Locaux de stockage sécurisés",
+   "icone": "cle"
+  },
+  {
+   "t": "Assurances professionnelle et marchandise transportée",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Devis gratuit",
+   "icone": "euro"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone."
+  },
+  {
+   "t": "On précise votre projet",
+   "d": "Volume, adresses, accès et date."
+  },
+  {
+   "t": "On déménage",
+   "d": "Vos affaires rejoignent leur nouvelle adresse."
+  }
+ ],
+ "contact": {
+  "tel": "06 22 17 11 50",
+  "email": "tdps@orange.fr",
+  "adresse": "PA Technellys, ZI La Montagne du Salut, Bât. C15, 56600 Lanester",
+  "horaires": []
+ },
+ "changements": [
+  "Un devis directement sur l'accueil",
+  "Votre numéro à portée de pouce sur téléphone",
+  "Vos assurances et votre stockage mis en avant",
+  "Votre note Google visible",
+  "Une page pensée d'abord pour le mobile"
+ ],
+ "changements_titre": "Ce que propose cet aperçu",
+ "theme": "dark",
+ "cta": "Demander un devis gratuit",
+ "cta_court": "Devis gratuit",
+ "devis_titre": "Votre devis gratuit",
+ "note": "4,3/5",
+ "note_detail": "Avis Google",
+ "avis_intro": "Une note de 4,3/5 sur Google. Lisez ce que les clients y racontent.",
+ "chiffres": [
+  {
+   "n": "2003",
+   "t": "année de création"
+  }
+ ],
+ "villes": [
+  "Lanester",
+  "Lorient",
+  "Morbihan",
+  "Bretagne",
+  "France"
+ ]
+}

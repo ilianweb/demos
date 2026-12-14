@@ -1,0 +1,129 @@
+{
+ "slug": "auto-ecole-smile-rennes",
+ "mode": "apercu",
+ "site_actuel": "https://www.auto-ecole-rennes.bzh/",
+ "nom": "Auto-école Smile",
+ "nom_court": "Smile",
+ "baseline": "Auto-école · Rennes",
+ "ville": "Rennes",
+ "titre_page": "Auto-école à Rennes",
+ "accent": "#C2410C",
+ "devis": "auto-ecole",
+ "avis": true,
+ "hero_etiquette": "Avenue Janvier · Rennes centre",
+ "titre": [
+  "Le permis,",
+  "avec le sourire,",
+  "à Rennes."
+ ],
+ "accroche": "Permis B, conduite accompagnée ou supervisée, permis accéléré et code de la route en salle ou en ligne.",
+ "faits": [
+  {
+   "t": "Code en salle toute la journée",
+   "icone": "horloge"
+  },
+  {
+   "t": "3 enseignants",
+   "icone": "personnes"
+  }
+ ],
+ "services_titre": "Nos formations",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Permis B",
+   "d": "Préparer le code et conduire en même temps.",
+   "icone": "volant"
+  },
+  {
+   "t": "Conduite accompagnée",
+   "d": "Une période probatoire ramenée de 3 à 2 ans.",
+   "icone": "personnes"
+  },
+  {
+   "t": "Conduite supervisée",
+   "d": "Pratiquer avec un proche titulaire du permis depuis plus de 5 ans.",
+   "icone": "voiture"
+  },
+  {
+   "t": "Permis accéléré",
+   "d": "Quand vous êtes entièrement disponible, sous conditions.",
+   "icone": "calendrier"
+  },
+  {
+   "t": "Code de la route",
+   "d": "En salle, en ligne ou en stage intensif.",
+   "icone": "check"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Des moniteurs avec plus de 10 ans d'expérience",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Ils connaissent les parcours d'examen",
+   "icone": "repere"
+  },
+  {
+   "t": "Un planning selon vos disponibilités",
+   "icone": "calendrier"
+  },
+  {
+   "t": "Des cours dès 8 h en semaine",
+   "icone": "horloge"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous vous pré-inscrivez",
+   "d": "Quelques champs, on vous rappelle."
+  },
+  {
+   "t": "On fait le point ensemble",
+   "d": "Votre niveau, vos disponibilités et la formule."
+  },
+  {
+   "t": "Code, conduite, examen",
+   "d": "La formation démarre, à votre rythme."
+  }
+ ],
+ "contact": {
+  "tel": "02 90 78 47 67",
+  "email": "smile.auto.ecole@gmail.com",
+  "adresse": "7 avenue Jean Janvier, 35000 Rennes",
+  "horaires": [
+   [
+    "Lundi au jeudi",
+    "13 h 30 – 18 h"
+   ],
+   [
+    "Vendredi",
+    "13 h 30 – 17 h"
+   ],
+   [
+    "Samedi et dimanche",
+    "Fermé"
+   ]
+  ]
+ },
+ "changements": [
+  "Une pré-inscription dès l'accueil",
+  "Vos formations résumées en un écran",
+  "Votre note Google visible tout de suite",
+  "Un bouton d'appel toujours à portée de pouce"
+ ],
+ "changements_titre": "Ce que propose cet aperçu",
+ "theme": "light",
+ "cta": "Me pré-inscrire",
+ "cta_court": "Pré-inscription",
+ "devis_titre": "Votre pré-inscription",
+ "note": "4,9/5",
+ "note_detail": "avis Google",
+ "avis_intro": "Les avis Google de l'auto-école, à lire avant de vous inscrire.",
+ "villes": [
+  "Rennes"
+ ]
+}

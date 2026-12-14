@@ -1,0 +1,121 @@
+{
+ "slug": "gheno-demenagement-annecy",
+ "mode": "apercu",
+ "site_actuel": "https://www.demenagement-annecy-gheno.fr/",
+ "nom": "Gheno 74",
+ "nom_court": "Gheno",
+ "baseline": "Déménagement et garde-meubles · Annecy",
+ "ville": "Annecy",
+ "titre_page": "Déménagement et garde-meubles à Annecy",
+ "accent": "#4DA3FF",
+ "devis": "demenagement",
+ "avis": true,
+ "hero_etiquette": "Annecy · rue de la Gare",
+ "titre": [
+  "D'Annecy",
+  "à la Suisse,",
+  "sereinement."
+ ],
+ "accroche": "Déménagements de particuliers, transferts d'entreprise, garde-meubles et déménagements vers la Suisse et l'international.",
+ "faits": [
+  {
+   "t": "Plus de 50 ans d'expérience",
+   "icone": "horloge"
+  },
+  {
+   "t": "Suisse et international",
+   "icone": "repere"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Particuliers",
+   "d": "Votre déménagement de logement.",
+   "icone": "maison"
+  },
+  {
+   "t": "Transfert d'entreprise",
+   "d": "Vos locaux professionnels.",
+   "icone": "camion"
+  },
+  {
+   "t": "Garde-meubles",
+   "d": "Stockage et box.",
+   "icone": "cle"
+  },
+  {
+   "t": "Suisse et international",
+   "d": "Au départ d'Annecy.",
+   "icone": "fleche"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Plus de 50 ans d'expérience",
+   "icone": "horloge"
+  },
+  {
+   "t": "Particuliers et entreprises",
+   "icone": "personnes"
+  },
+  {
+   "t": "Garde-meubles et box",
+   "icone": "cle"
+  },
+  {
+   "t": "Déménagements vers la Suisse",
+   "icone": "repere"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone."
+  },
+  {
+   "t": "On précise votre projet",
+   "d": "Volume, adresses, accès et date."
+  },
+  {
+   "t": "On déménage",
+   "d": "Vos affaires rejoignent leur nouvelle adresse."
+  }
+ ],
+ "contact": {
+  "tel": "04 50 45 21 77",
+  "email": "gheno.annecy@gmail.com",
+  "adresse": "15 bis rue de la Gare, 74000 Annecy",
+  "horaires": []
+ },
+ "changements": [
+  "Un devis directement sur l'accueil",
+  "Votre numéro à portée de pouce sur téléphone",
+  "La Suisse et le garde-meubles visibles dès l'accueil",
+  "Votre note Google visible",
+  "Une page pensée d'abord pour le mobile"
+ ],
+ "changements_titre": "Ce que propose cet aperçu",
+ "theme": "dark",
+ "cta": "Demander un devis",
+ "cta_court": "Devis",
+ "devis_titre": "Votre devis",
+ "note": "4,6/5",
+ "note_detail": "Avis Google",
+ "avis_intro": "Une note de 4,6/5 sur Google. Lisez ce que les clients y racontent.",
+ "chiffres": [
+  {
+   "n": "50+",
+   "t": "ans d'expérience"
+  }
+ ],
+ "villes": [
+  "Annecy",
+  "Haute-Savoie",
+  "Suisse",
+  "International"
+ ]
+}

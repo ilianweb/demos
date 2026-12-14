@@ -1,0 +1,125 @@
+{
+ "slug": "auto-ecole-des-arcades-la-rochelle",
+ "mode": "apercu",
+ "site_actuel": "http://www.desarcades.fr/",
+ "nom": "Auto École des Arcades",
+ "nom_court": "Les Arcades",
+ "baseline": "Auto-école · La Rochelle",
+ "ville": "La Rochelle",
+ "titre_page": "Auto-école à La Rochelle",
+ "accent": "#1D4E89",
+ "devis": "auto-ecole",
+ "avis": true,
+ "hero_etiquette": "Centre-ville · près des lycées",
+ "titre": [
+  "Votre permis,",
+  "notre priorité,",
+  "à La Rochelle."
+ ],
+ "accroche": "Permis B, conduite accompagnée et supervisée, transfert de dossier et perfectionnement, en plein centre de La Rochelle.",
+ "faits": [
+  {
+   "t": "À proximité des lycées",
+   "icone": "repere"
+  },
+  {
+   "t": "Conduite du mardi au samedi",
+   "icone": "calendrier"
+  }
+ ],
+ "services_titre": "Nos formations",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Permis B",
+   "d": "La formation à la conduite, avec sérieux.",
+   "icone": "volant"
+  },
+  {
+   "t": "Conduite accompagnée",
+   "d": "La formule AAC.",
+   "icone": "personnes"
+  },
+  {
+   "t": "Conduite supervisée",
+   "d": "Pratiquer avec un accompagnateur.",
+   "icone": "voiture"
+  },
+  {
+   "t": "Transfert B ou AAC",
+   "d": "Poursuivre votre formation chez nous.",
+   "icone": "fleche"
+  },
+  {
+   "t": "Perfectionnement",
+   "d": "Des heures pour reprendre confiance.",
+   "icone": "graphique"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "En plein centre de La Rochelle",
+   "icone": "repere"
+  },
+  {
+   "t": "Compétences professionnelles et sérieux",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Corine à la conduite, Chloé au bureau",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous vous pré-inscrivez",
+   "d": "Quelques champs, on vous rappelle."
+  },
+  {
+   "t": "On fait le point ensemble",
+   "d": "Votre niveau, vos disponibilités et la formule."
+  },
+  {
+   "t": "Code, conduite, examen",
+   "d": "La formation démarre, à votre rythme."
+  }
+ ],
+ "contact": {
+  "tel": "05 46 27 37 40",
+  "email": "desarcades17@gmail.com",
+  "adresse": "20 rue Albert 1er, 17000 La Rochelle",
+  "horaires": [
+   [
+    "Mardi, jeudi, vendredi",
+    "14 h – 19 h"
+   ],
+   [
+    "Mercredi",
+    "9 h – 12 h · 14 h – 19 h"
+   ],
+   [
+    "Samedi",
+    "9 h – 12 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Un site lisible sur téléphone",
+  "Une pré-inscription dès l'accueil",
+  "Un bouton d'appel toujours à portée de pouce",
+  "Votre note Google visible tout de suite"
+ ],
+ "changements_titre": "Ce que propose cet aperçu",
+ "theme": "light",
+ "cta": "Me pré-inscrire",
+ "cta_court": "Pré-inscription",
+ "devis_titre": "Votre pré-inscription",
+ "note": "4,3/5",
+ "note_detail": "avis Google",
+ "avis_intro": "Les avis Google de l'auto-école, à lire avant de vous inscrire.",
+ "villes": [
+  "La Rochelle"
+ ]
+}

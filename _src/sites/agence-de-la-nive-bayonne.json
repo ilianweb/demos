@@ -1,0 +1,119 @@
+{
+ "slug": "agence-de-la-nive-bayonne",
+ "mode": "apercu",
+ "site_actuel": "https://www.immobiliere-nive.com/",
+ "nom": "Agence Immobilière de la Nive",
+ "nom_court": "Agence de la Nive",
+ "baseline": "Agence immobilière · Bayonne",
+ "ville": "Bayonne",
+ "titre_page": "Agence immobilière à Bayonne",
+ "accent": "#A32D2D",
+ "motif": "maisons",
+ "devis": "immobilier",
+ "initiales": "AN",
+ "avis": true,
+ "hero_etiquette": "Bayonne · Anglet · Biarritz",
+ "titre": [
+  "Votre projet",
+  "immobilier",
+  "à Bayonne."
+ ],
+ "accroche": "Vente, achat, location et estimation gratuite, à Bayonne et environ 30 km autour.",
+ "faits": [
+  {
+   "t": "Plus de 30 ans d'expérience",
+   "icone": "horloge"
+  },
+  {
+   "t": "Estimation gratuite",
+   "icone": "graphique"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Estimation",
+   "d": "Gratuite et réalisée sur place par l'agence.",
+   "icone": "graphique"
+  },
+  {
+   "t": "Vente",
+   "d": "De l'estimation à la signature chez le notaire.",
+   "icone": "maison"
+  },
+  {
+   "t": "Achat",
+   "d": "Les biens de l'agence à Bayonne et autour.",
+   "icone": "check"
+  },
+  {
+   "t": "Location",
+   "d": "La location avec l'agence.",
+   "icone": "cle"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Plus de 30 ans d'expérience",
+   "icone": "horloge"
+  },
+  {
+   "t": "Accès au fichier AMEPI",
+   "icone": "personnes"
+  },
+  {
+   "t": "Estimation confidentielle",
+   "icone": "bouclier"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Estimation sur place",
+   "d": "Gratuite, selon le marché et votre bien."
+  },
+  {
+   "t": "Mise en vente",
+   "d": "Publicité et fichier AMEPI."
+  },
+  {
+   "t": "Jusqu'à la signature",
+   "d": "Suivi administratif jusque chez le notaire."
+  }
+ ],
+ "devis_titre": "Faire estimer votre bien",
+ "devis_bouton": "Demander mon estimation",
+ "cta": "Faire estimer mon bien",
+ "cta_court": "Estimation",
+ "devis_intro": "Quelques informations suffisent pour être recontacté.",
+ "contact": {
+  "tel": "05 59 46 40 80",
+  "email": "agencedelanive@wanadoo.fr",
+  "adresse": "11 quai Amiral Jaureguiberry, Bayonne",
+  "horaires": [
+   [
+    "Lundi – samedi",
+    "9 h – 12 h · 14 h – 18 h 30"
+   ]
+  ]
+ },
+ "changements": [
+  "Votre note Google (5/5) visible dès l'accueil",
+  "Une estimation demandée en quelques champs",
+  "Vos horaires et votre téléphone accessibles d'un geste",
+  "Une page courte, pensée pour le téléphone"
+ ],
+ "theme": "light",
+ "note": "5/5",
+ "note_detail": "Avis Google",
+ "villes": [
+  "Bayonne",
+  "Anglet",
+  "Biarritz",
+  "Arcangues"
+ ],
+ "avis_intro": "Une note de 5/5 sur Google. Lisez ce que les clients y racontent.",
+ "changements_titre": "Ce que propose cet aperçu"
+}

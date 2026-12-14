@@ -1,0 +1,112 @@
+{
+ "slug": "a-la-hauteur-royan",
+ "mode": "apercu",
+ "site_actuel": "https://www.conciergerie-alahauteur.com/",
+ "nom": "Conciergerie A la Hauteur",
+ "nom_court": "A la Hauteur",
+ "baseline": "Conciergerie · Royan",
+ "ville": "Royan",
+ "titre_page": "Conciergerie à Royan",
+ "accent": "#1F6FB2",
+ "motif": "maisons",
+ "devis": "conciergerie",
+ "initiales": "AH",
+ "avis": true,
+ "hero_etiquette": "Royan · Pays Royannais",
+ "titre": [
+  "Votre location",
+  "à Royan,",
+  "suivie de près."
+ ],
+ "accroche": "Annonce, arrivées et départs, ménage, linge : la conciergerie s'occupe de votre location sur la côte royannaise.",
+ "faits": [
+  {
+   "t": "Maisons et appartements",
+   "icone": "maison"
+  },
+  {
+   "t": "Location de linge de lit",
+   "icone": "lit"
+  }
+ ],
+ "services_titre": "Les formules",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "À la carte +",
+   "d": "Prise en main du bien, annonces, check-in et check-out, ménage, extérieurs, location de linge.",
+   "icone": "maison"
+  },
+  {
+   "t": "Forfait +",
+   "d": "Mise en ligne de l'annonce, planning, arrivées et départs, rapport par mail, livret d'accueil.",
+   "icone": "calendrier"
+  },
+  {
+   "t": "Option +",
+   "d": "Lits faits, interventions d'urgence, photos professionnelles, surveillance des artisans.",
+   "icone": "brillant"
+  },
+  {
+   "t": "Ponctuel +",
+   "d": "Visite et contrôle du bien, aération, compteurs, plantes, courrier.",
+   "icone": "cle"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Une conciergerie installée à Royan",
+   "icone": "repere"
+  },
+  {
+   "t": "Quatre formules selon vos besoins",
+   "icone": "check"
+  },
+  {
+   "t": "Un rapport par mail à chaque séjour avec Forfait +",
+   "icone": "mail"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous nous contactez",
+   "d": "Par téléphone, e-mail ou formulaire."
+  },
+  {
+   "t": "Prise en main du bien",
+   "d": "On choisit la formule adaptée."
+  },
+  {
+   "t": "Vos séjours sont suivis",
+   "d": "Arrivées, départs, ménage et linge."
+  }
+ ],
+ "devis_titre": "Parlons de votre logement",
+ "devis_bouton": "Envoyer ma demande",
+ "cta": "Confier mon logement",
+ "cta_court": "Contact",
+ "devis_intro": "Quelques informations suffisent pour être recontacté.",
+ "contact": {
+  "tel": "06 70 50 96 24",
+  "email": "alhauteur17@gmail.com",
+  "adresse": "5 rue Didier Daurat, 17200 Royan"
+ },
+ "changements": [
+  "Votre note Google (4,9/5) visible dès l'accueil",
+  "Vos quatre formules comparables sur une seule page",
+  "Une demande de propriétaire directement sur l'accueil",
+  "Appel en un geste depuis un téléphone"
+ ],
+ "theme": "light",
+ "note": "4,9/5",
+ "note_detail": "Avis Google",
+ "villes": [
+  "Royan",
+  "Pays Royannais",
+  "La Tremblade"
+ ],
+ "avis_intro": "Une note de 4,9/5 sur Google. Lisez ce que les clients y racontent.",
+ "changements_titre": "Ce que propose cet aperçu"
+}

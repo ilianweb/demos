@@ -1,0 +1,141 @@
+{
+ "slug": "demenagements-grenier-gainneville",
+ "mode": "apercu",
+ "site_actuel": "https://www.demenagements-grenier.fr/",
+ "nom": "Déménagements Grenier",
+ "nom_court": "Grenier",
+ "baseline": "Déménagement et garde-meubles · Le Havre",
+ "ville": "Gainneville",
+ "titre_page": "Déménagement et garde-meubles près du Havre",
+ "accent": "#C8102E",
+ "devis": "demenagement",
+ "avis": true,
+ "hero_etiquette": "Gainneville · près du Havre",
+ "titre": [
+  "Déménager,",
+  "stocker,",
+  "souffler."
+ ],
+ "accroche": "Déménagements de particuliers et d'entreprises, en Seine-Maritime, en France et à l'international, avec garde-meubles près du Havre.",
+ "faits": [
+  {
+   "t": "Plus de 50 ans",
+   "icone": "horloge"
+  },
+  {
+   "t": "Devis sous 72 h",
+   "icone": "calendrier"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Particuliers",
+   "d": "Quatre formules, d'Éco à Grand Confort.",
+   "icone": "maison"
+  },
+  {
+   "t": "Entreprises",
+   "d": "Le déménagement de vos locaux.",
+   "icone": "camion"
+  },
+  {
+   "t": "Garde-meubles et box",
+   "d": "Pour stocker entre deux adresses.",
+   "icone": "cle"
+  },
+  {
+   "t": "Monte-meubles",
+   "d": "Location jusqu'à 30 m de hauteur.",
+   "icone": "fleche"
+  },
+  {
+   "t": "Camion avec chauffeur",
+   "d": "Chauffeur inclus dans la location.",
+   "icone": "voiture"
+  },
+  {
+   "t": "Fournitures",
+   "d": "Cartons et matériel.",
+   "icone": "carton"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Plus de 50 ans d'activité",
+   "icone": "horloge"
+  },
+  {
+   "t": "Membre de la Chambre Syndicale du Déménagement",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Véhicules géolocalisés",
+   "icone": "repere"
+  },
+  {
+   "t": "Devis gratuit sous 72 h",
+   "icone": "check"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone."
+  },
+  {
+   "t": "On précise votre projet",
+   "d": "Volume, adresses, accès et date."
+  },
+  {
+   "t": "On déménage",
+   "d": "Vos affaires rejoignent leur nouvelle adresse."
+  }
+ ],
+ "contact": {
+  "tel": "02 35 54 70 34",
+  "email": "devis@demenagements-grenier.com",
+  "adresse": "2 la Côte des Châtaigniers, ZA de la Briqueterie, 76700 Gainneville",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "9 h – 12 h 15 · 13 h 45 – 17 h 30"
+   ]
+  ]
+ },
+ "changements": [
+  "Un devis directement sur l'accueil",
+  "Votre numéro à portée de pouce sur téléphone",
+  "Vos formules présentées en un coup d'œil",
+  "Votre note Google visible",
+  "Une page pensée d'abord pour le mobile"
+ ],
+ "changements_titre": "Ce que propose cet aperçu",
+ "theme": "light",
+ "cta": "Demander un devis gratuit",
+ "cta_court": "Devis gratuit",
+ "devis_titre": "Votre devis gratuit",
+ "note": "4,6/5",
+ "note_detail": "Avis Google",
+ "avis_intro": "Une note de 4,6/5 sur Google. Lisez ce que les clients y racontent.",
+ "chiffres": [
+  {
+   "n": "50+",
+   "t": "ans d'activité"
+  },
+  {
+   "n": "72 h",
+   "t": "pour votre devis"
+  }
+ ],
+ "villes": [
+  "Le Havre",
+  "Gainneville",
+  "Seine-Maritime",
+  "France",
+  "International"
+ ]
+}

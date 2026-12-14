@@ -1,0 +1,110 @@
+{
+ "slug": "dijon-bourgogne-immobilier-dijon",
+ "mode": "apercu",
+ "site_actuel": "https://dijon-bourgogne-immobilier.com/",
+ "nom": "Dijon Bourgogne Immobilier",
+ "nom_court": "DBI",
+ "baseline": "Agence immobilière · Dijon",
+ "ville": "Dijon",
+ "titre_page": "Agence immobilière à Dijon",
+ "accent": "#7A1F2B",
+ "motif": "maisons",
+ "devis": "immobilier",
+ "initiales": "DBI",
+ "avis": true,
+ "hero_etiquette": "Dijon et son agglomération",
+ "titre": [
+  "Vendre ou louer",
+  "à Dijon,",
+  "bien accompagné."
+ ],
+ "accroche": "Vente, location et estimation dans l'agglomération dijonnaise, avec un suivi du début à la fin.",
+ "faits": [
+  {
+   "t": "Membre FNAIM",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Estimation de votre bien",
+   "icone": "graphique"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Estimation",
+   "d": "La valeur de votre bien par l'agence.",
+   "icone": "graphique"
+  },
+  {
+   "t": "Vente",
+   "d": "Dossier, visites, offres et compromis.",
+   "icone": "maison"
+  },
+  {
+   "t": "Location",
+   "d": "La location dans l'agglomération dijonnaise.",
+   "icone": "cle"
+  },
+  {
+   "t": "Dossier et financement",
+   "d": "Diagnostics, documents administratifs et juridiques, financement.",
+   "icone": "check"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Membre de la FNAIM",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Membre de la Bourse Immobilière 21 (AMEPI)",
+   "icone": "personnes"
+  },
+  {
+   "t": "Un service personnalisé du début à la fin",
+   "icone": "check"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Estimation",
+   "d": "Vous présentez votre projet."
+  },
+  {
+   "t": "Dossier et visites",
+   "d": "Diagnostics, documents, visites."
+  },
+  {
+   "t": "Compromis",
+   "d": "Étude des offres et rédaction de l'avant-contrat."
+  }
+ ],
+ "devis_titre": "Faire estimer votre bien",
+ "devis_bouton": "Demander mon estimation",
+ "cta": "Faire estimer mon bien",
+ "cta_court": "Estimation",
+ "devis_intro": "Quelques informations suffisent pour être recontacté.",
+ "contact": {
+  "tel": "03 80 45 38 25",
+  "email": "dbi@dbi-immobilier.fr",
+  "adresse": "52 avenue du Drapeau, 21000 Dijon"
+ },
+ "changements": [
+  "Votre note Google (4,9/5) visible dès l'accueil",
+  "Une estimation demandée directement sur l'accueil",
+  "Votre e-mail et votre téléphone cliquables",
+  "Une page rapide, pensée pour le téléphone"
+ ],
+ "theme": "light",
+ "note": "4,9/5",
+ "note_detail": "Avis Google",
+ "villes": [
+  "Dijon"
+ ],
+ "avis_intro": "Une note de 4,9/5 sur Google. Lisez ce que les clients y racontent.",
+ "changements_titre": "Ce que propose cet aperçu"
+}

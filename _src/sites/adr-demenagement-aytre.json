@@ -1,0 +1,128 @@
+{
+ "slug": "adr-demenagement-aytre",
+ "mode": "apercu",
+ "site_actuel": "https://www.adr-demenagement.fr/",
+ "nom": "A.D.R Déménagement",
+ "nom_court": "A.D.R",
+ "baseline": "Déménagement et garde-meuble · La Rochelle",
+ "ville": "Aytré",
+ "titre_page": "Déménagement à Aytré et La Rochelle",
+ "accent": "#E8630A",
+ "devis": "demenagement",
+ "avis": true,
+ "hero_etiquette": "Aytré · à moins de 10 minutes de La Rochelle",
+ "titre": [
+  "Déménagez",
+  "à votre",
+  "mesure."
+ ],
+ "accroche": "Déménagements sur mesure pour particuliers et professionnels, depuis Aytré vers tout le Poitou-Charentes et la France.",
+ "faits": [
+  {
+   "t": "Quatre formules",
+   "icone": "check"
+  },
+  {
+   "t": "Basé à Aytré",
+   "icone": "repere"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Prestige, Complet, Eco, Standard",
+   "d": "Quatre formules selon votre besoin.",
+   "icone": "etoile"
+  },
+  {
+   "t": "Particuliers",
+   "d": "Partout en France.",
+   "icone": "maison"
+  },
+  {
+   "t": "Professionnels",
+   "d": "Le déménagement de votre société.",
+   "icone": "camion"
+  },
+  {
+   "t": "Garde-meuble",
+   "d": "À La Rochelle et environs.",
+   "icone": "cle"
+  },
+  {
+   "t": "Transport de piano",
+   "d": "En Charente-Maritime.",
+   "icone": "outil"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Déménagement sur mesure",
+   "icone": "check"
+  },
+  {
+   "t": "Matériel mis à votre disposition",
+   "icone": "carton"
+  },
+  {
+   "t": "Particuliers et professionnels",
+   "icone": "personnes"
+  },
+  {
+   "t": "Tout le Poitou-Charentes",
+   "icone": "repere"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone."
+  },
+  {
+   "t": "On précise votre projet",
+   "d": "Volume, adresses, accès et date."
+  },
+  {
+   "t": "On déménage",
+   "d": "Vos affaires rejoignent leur nouvelle adresse."
+  }
+ ],
+ "contact": {
+  "tel": "05 46 56 67 78",
+  "email": "a.d.r.demenagement@gmail.com",
+  "adresse": "20 rue Léonard de Vinci, ZAC de Belle Aire Nord, 17440 Aytré",
+  "horaires": []
+ },
+ "changements": [
+  "Un devis directement sur l'accueil",
+  "Votre numéro à portée de pouce sur téléphone",
+  "Vos quatre formules comparables d'un coup d'œil",
+  "Votre note Google visible",
+  "Une page pensée d'abord pour le mobile"
+ ],
+ "changements_titre": "Ce que propose cet aperçu",
+ "theme": "light",
+ "cta": "Demander un devis",
+ "cta_court": "Devis",
+ "devis_titre": "Votre devis",
+ "note": "4,9/5",
+ "note_detail": "Avis Google",
+ "avis_intro": "Une note de 4,9/5 sur Google. Lisez ce que les clients y racontent.",
+ "chiffres": [
+  {
+   "n": "4",
+   "t": "formules au choix"
+  }
+ ],
+ "villes": [
+  "La Rochelle",
+  "Aytré",
+  "Rochefort",
+  "Royan",
+  "Saintes",
+  "Niort"
+ ]
+}

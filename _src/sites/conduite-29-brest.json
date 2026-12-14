@@ -1,0 +1,129 @@
+{
+ "slug": "conduite-29-brest",
+ "mode": "apercu",
+ "site_actuel": "https://conduite29.fr/",
+ "nom": "Conduite 29",
+ "nom_court": "Conduite 29",
+ "baseline": "Auto-moto-école · Brest",
+ "ville": "Brest",
+ "titre_page": "Auto-moto-école à Brest",
+ "accent": "#0B6FB8",
+ "devis": "auto-ecole",
+ "avis": true,
+ "hero_etiquette": "7 rue de Siam · Brest",
+ "titre": [
+  "Auto et moto,",
+  "en plein",
+  "centre de Brest."
+ ],
+ "accroche": "Permis B, conduite accompagnée ou supervisée, 125 cm³, permis A1, A2, A et passerelle A2 vers A.",
+ "faits": [
+  {
+   "t": "Fondée en 1988",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Permis à 1 € par jour",
+   "icone": "euro"
+  }
+ ],
+ "services_titre": "Nos formations",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Permis auto (B)",
+   "d": "Avec évaluation de départ, boîte manuelle ou automatique.",
+   "icone": "volant"
+  },
+  {
+   "t": "Conduite accompagnée et supervisée",
+   "d": "Pour gagner en expérience.",
+   "icone": "personnes"
+  },
+  {
+   "t": "Moto A1, A2 et A",
+   "d": "Formation deux-roues.",
+   "icone": "permis"
+  },
+  {
+   "t": "125 cm³",
+   "d": "La formation de 7 heures.",
+   "icone": "fleche"
+  },
+  {
+   "t": "Code de la route",
+   "d": "Livre, accès en ligne et cours en salle avec un enseignant.",
+   "icone": "check"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Des voitures Peugeot 208, manuelles et automatique",
+   "icone": "voiture"
+  },
+  {
+   "t": "Des motos Honda, Kawasaki et Triumph",
+   "icone": "permis"
+  },
+  {
+   "t": "Un suivi pédagogique en salle de code",
+   "icone": "check"
+  },
+  {
+   "t": "Bus et tramway à proximité",
+   "icone": "repere"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous vous pré-inscrivez",
+   "d": "Quelques champs, on vous rappelle."
+  },
+  {
+   "t": "On fait le point ensemble",
+   "d": "Votre niveau, vos disponibilités et la formule."
+  },
+  {
+   "t": "Code, conduite, examen",
+   "d": "La formation démarre, à votre rythme."
+  }
+ ],
+ "contact": {
+  "tel": "02 98 80 66 70",
+  "email": "conduite29@orange.fr",
+  "adresse": "7 rue de Siam, 29200 Brest",
+  "horaires": [
+   [
+    "Lundi",
+    "14 h – 19 h"
+   ],
+   [
+    "Mardi au vendredi",
+    "10 h – 12 h · 14 h – 19 h"
+   ],
+   [
+    "Samedi",
+    "10 h – 13 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Une pré-inscription dès l'accueil",
+  "Auto et moto lisibles d'un coup d'œil",
+  "Votre note Google visible tout de suite",
+  "Un bouton d'appel toujours à portée de pouce"
+ ],
+ "changements_titre": "Ce que propose cet aperçu",
+ "theme": "light",
+ "cta": "Me pré-inscrire",
+ "cta_court": "Pré-inscription",
+ "devis_titre": "Votre pré-inscription",
+ "note": "4,5/5",
+ "note_detail": "avis Google",
+ "avis_intro": "Les avis Google de l'auto-école, à lire avant de vous inscrire.",
+ "villes": [
+  "Brest"
+ ]
+}

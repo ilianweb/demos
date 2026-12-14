@@ -1,0 +1,118 @@
+{
+ "slug": "mont-blanc-conciergerie-saint-gervais",
+ "mode": "apercu",
+ "site_actuel": "https://mont-blanc-conciergerie.com/",
+ "nom": "Mont Blanc Conciergerie",
+ "nom_court": "Mont Blanc",
+ "baseline": "Conciergerie · Saint-Gervais",
+ "ville": "Saint-Gervais-les-Bains",
+ "titre_page": "Conciergerie à Saint-Gervais-les-Bains",
+ "accent": "#2B5F8A",
+ "motif": "maisons",
+ "devis": "conciergerie",
+ "initiales": "MB",
+ "avis": true,
+ "hero_etiquette": "Saint-Gervais · Megève · Chamonix · Les Houches",
+ "titre": [
+  "Laissez-nous",
+  "vos clés",
+  "au Mont-Blanc."
+ ],
+ "accroche": "Annonce, prix, voyageurs, ménage et linge : votre location en montagne gérée sur place.",
+ "faits": [
+  {
+   "t": "Basée à Saint-Gervais",
+   "icone": "repere"
+  },
+  {
+   "t": "Airbnb, Booking et autres",
+   "icone": "calendrier"
+  }
+ ],
+ "services_titre": "Ce qu'on gère pour vous",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Annonce et photos",
+   "d": "Création et optimisation de l'annonce, photographie professionnelle.",
+   "icone": "brillant"
+  },
+  {
+   "t": "Ménage et linge",
+   "d": "Nettoyage du logement et gestion du linge.",
+   "icone": "lit"
+  },
+  {
+   "t": "Voyageurs",
+   "d": "La communication avec vos voyageurs.",
+   "icone": "personnes"
+  },
+  {
+   "t": "Prix et diffusion",
+   "d": "Optimisation des prix, diffusion sur Airbnb, Booking et d'autres plateformes.",
+   "icone": "graphique"
+  },
+  {
+   "t": "Maintenance",
+   "d": "Le suivi technique du logement.",
+   "icone": "outils"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Une adresse à Saint-Gervais-les-Bains",
+   "icone": "repere"
+  },
+  {
+   "t": "Présence dans la vallée et à Megève",
+   "icone": "voiture"
+  },
+  {
+   "t": "Une gestion du logement de l'annonce à l'entretien",
+   "icone": "check"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous nous contactez",
+   "d": "Et vous présentez votre logement."
+  },
+  {
+   "t": "Mise en ligne",
+   "d": "Photos, annonce et prix."
+  },
+  {
+   "t": "Séjours gérés",
+   "d": "Voyageurs, ménage, linge et maintenance."
+  }
+ ],
+ "devis_titre": "Parlons de votre logement",
+ "devis_bouton": "Envoyer ma demande",
+ "cta": "Confier mon logement",
+ "cta_court": "Contact",
+ "devis_intro": "Quelques informations suffisent pour être recontacté.",
+ "contact": {
+  "tel": "06 42 28 50 61",
+  "email": "montblanc.conciergerie@gmail.com",
+  "adresse": "Chemin du Genepi, 74170 Saint-Gervais-les-Bains"
+ },
+ "changements": [
+  "Votre note Google (4,5/5) visible sur la page",
+  "Vos quatre communes annoncées dès le haut de page",
+  "Des textes courts et clairs",
+  "Une demande de propriétaire directement sur l'accueil"
+ ],
+ "theme": "light",
+ "note": "4,5/5",
+ "note_detail": "Avis Google",
+ "villes": [
+  "Saint-Gervais-les-Bains",
+  "Megève",
+  "Chamonix",
+  "Les Houches"
+ ],
+ "avis_intro": "Une note de 4,5/5 sur Google. Lisez ce que les clients y racontent.",
+ "changements_titre": "Ce que propose cet aperçu"
+}

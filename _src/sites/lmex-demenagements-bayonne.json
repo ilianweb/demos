@@ -1,0 +1,143 @@
+{
+ "slug": "lmex-demenagements-bayonne",
+ "mode": "apercu",
+ "site_actuel": "https://demenagements-lmex.fr/",
+ "nom": "L.M.Ex Déménagements",
+ "nom_court": "L.M.Ex",
+ "baseline": "Déménagement et garde-meubles · Bayonne",
+ "ville": "Bayonne",
+ "titre_page": "Déménagement à Bayonne, Anglet et Biarritz",
+ "accent": "#B5121B",
+ "devis": "demenagement",
+ "avis": true,
+ "hero_etiquette": "Bayonne · Anglet · Biarritz · depuis 1996",
+ "titre": [
+  "Votre",
+  "déménageur",
+  "au Pays Basque."
+ ],
+ "accroche": "Déménagements toutes distances pour particuliers et professionnels, mutations de gendarmes et militaires, garde-meubles.",
+ "faits": [
+  {
+   "t": "Depuis 1996",
+   "icone": "horloge"
+  },
+  {
+   "t": "Aucune sous-traitance",
+   "icone": "check"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Particuliers",
+   "d": "Toutes distances.",
+   "icone": "maison"
+  },
+  {
+   "t": "Professionnels",
+   "d": "Toutes distances.",
+   "icone": "camion"
+  },
+  {
+   "t": "Gendarmes et militaires",
+   "d": "Pour vos mutations.",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Objets rares",
+   "d": "Transports spécifiques.",
+   "icone": "etoile"
+  },
+  {
+   "t": "Garde-meubles",
+   "d": "Vos affaires à l'abri.",
+   "icone": "cle"
+  },
+  {
+   "t": "Monte-meubles",
+   "d": "En location.",
+   "icone": "fleche"
+  },
+  {
+   "t": "Fournitures",
+   "d": "Vente de matériel.",
+   "icone": "carton"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "En activité depuis 1996",
+   "icone": "horloge"
+  },
+  {
+   "t": "Aucune sous-traitance",
+   "icone": "personnes"
+  },
+  {
+   "t": "Respect des délais annoncés",
+   "icone": "calendrier"
+  },
+  {
+   "t": "Adhérent à la chambre syndicale du déménagement",
+   "icone": "bouclier"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone."
+  },
+  {
+   "t": "On précise votre projet",
+   "d": "Volume, adresses, accès et date."
+  },
+  {
+   "t": "On déménage",
+   "d": "Vos affaires rejoignent leur nouvelle adresse."
+  }
+ ],
+ "contact": {
+  "tel": "05 59 25 45 38",
+  "email": "lmex64@orange.fr",
+  "adresse": "18 allée Edmond Leroy, 64100 Bayonne",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "9 h – 12 h · 14 h – 18 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Un devis directement sur l'accueil",
+  "Votre numéro à portée de pouce sur téléphone",
+  "Chaque service expliqué en une ligne",
+  "Votre note Google visible",
+  "Une page pensée d'abord pour le mobile"
+ ],
+ "changements_titre": "Ce que propose cet aperçu",
+ "theme": "light",
+ "cta": "Demander un devis gratuit",
+ "cta_court": "Devis gratuit",
+ "devis_titre": "Votre devis gratuit",
+ "note": "4,9/5",
+ "note_detail": "Avis Google",
+ "avis_intro": "Une note de 4,9/5 sur Google. Lisez ce que les clients y racontent.",
+ "chiffres": [
+  {
+   "n": "1996",
+   "t": "année de départ"
+  }
+ ],
+ "villes": [
+  "Bayonne",
+  "Anglet",
+  "Biarritz",
+  "Pyrénées-Atlantiques",
+  "France",
+  "International"
+ ]
+}

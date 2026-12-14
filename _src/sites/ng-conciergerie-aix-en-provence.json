@@ -1,0 +1,119 @@
+{
+ "slug": "ng-conciergerie-aix-en-provence",
+ "mode": "apercu",
+ "site_actuel": "https://www.ng-conciergerie-pays-daix.fr/",
+ "nom": "NG Conciergerie Pays d'Aix",
+ "nom_court": "NG Conciergerie",
+ "baseline": "Conciergerie · Pays d'Aix",
+ "ville": "Aix-en-Provence",
+ "titre_page": "Conciergerie à Aix-en-Provence",
+ "accent": "#9A5B1E",
+ "motif": "maisons",
+ "devis": "conciergerie",
+ "initiales": "NG",
+ "avis": true,
+ "hero_etiquette": "30 km autour d'Aix-en-Provence",
+ "titre": [
+  "Votre location",
+  "en Pays d'Aix,",
+  "sans souci."
+ ],
+ "accroche": "Gestion complète ou services à la carte pour les propriétaires autour d'Aix-en-Provence.",
+ "faits": [
+  {
+   "t": "Gestion complète de 17 à 22 % + ménage",
+   "icone": "euro"
+  },
+  {
+   "t": "7 j/7, de 8 h à 19 h",
+   "icone": "horloge"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Gestion complète",
+   "d": "Photos, annonce, réponses aux demandes, arrivées et départs, ménage après chaque séjour.",
+   "icone": "maison"
+  },
+  {
+   "t": "À la carte",
+   "d": "Ménages, check-in et check-out, photos, aide à l'annonce, sur devis.",
+   "icone": "check"
+  },
+  {
+   "t": "Entretien et jardin",
+   "d": "Entretien régulier, jardin et plantes.",
+   "icone": "outils"
+  },
+  {
+   "t": "Surveillance",
+   "d": "Surveillance du logement.",
+   "icone": "bouclier"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Tarif annoncé : 17 à 22 % + ménage",
+   "icone": "euro"
+  },
+  {
+   "t": "Remise des clés en main propre de préférence",
+   "icone": "cle"
+  },
+  {
+   "t": "Inspection du bien après chaque séjour",
+   "icone": "check"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Mise en annonce",
+   "d": "Avec des photos professionnelles."
+  },
+  {
+   "t": "Réservations",
+   "d": "Demandes traitées et suivi jusqu'au départ."
+  },
+  {
+   "t": "Séjour et après",
+   "d": "Accueil, remise des clés, ménage et inspection."
+  }
+ ],
+ "devis_titre": "Parlons de votre logement",
+ "devis_bouton": "Envoyer ma demande",
+ "cta": "Confier mon logement",
+ "cta_court": "Contact",
+ "devis_intro": "Quelques informations suffisent pour être recontacté.",
+ "contact": {
+  "tel": "06 58 64 72 58",
+  "email": "contact@ng-conciergerie-pays-daix.fr",
+  "adresse": "Pays d'Aix-en-Provence",
+  "horaires": [
+   [
+    "Lundi – dimanche",
+    "8 h – 19 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Votre note Google (4,8/5) visible dès l'accueil",
+  "Votre fourchette de tarif affichée dès le haut de page",
+  "Votre e-mail et votre téléphone cliquables",
+  "Une demande de propriétaire directement sur l'accueil"
+ ],
+ "theme": "light",
+ "note": "4,8/5",
+ "note_detail": "Avis Google",
+ "villes": [
+  "Aix-en-Provence",
+  "Éguilles",
+  "Venelles",
+  "Lambesc"
+ ],
+ "avis_intro": "Une note de 4,8/5 sur Google. Lisez ce que les clients y racontent.",
+ "changements_titre": "Ce que propose cet aperçu"
+}

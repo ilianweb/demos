@@ -1,0 +1,124 @@
+{
+ "slug": "alize-demenagement-saint-etienne",
+ "mode": "apercu",
+ "site_actuel": "https://www.demenagement42.com/",
+ "nom": "Alizé Déménagement",
+ "nom_court": "Alizé",
+ "baseline": "Déménagement et garde-meubles · Saint-Étienne",
+ "ville": "Saint-Étienne",
+ "titre_page": "Déménagement à Saint-Étienne",
+ "accent": "#0E7C86",
+ "devis": "demenagement",
+ "avis": true,
+ "hero_etiquette": "Saint-Étienne · Loire",
+ "titre": [
+  "Déménagez",
+  "à l'heure",
+  "qui vous va."
+ ],
+ "accroche": "Déménagements pour particuliers et entreprises dans la Loire, garde-meubles, location de monte-meubles et formules personnalisées.",
+ "faits": [
+  {
+   "t": "7 j/7, de 7 h à 22 h",
+   "icone": "horloge"
+  },
+  {
+   "t": "Formules personnalisées",
+   "icone": "check"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Particuliers",
+   "d": "Votre déménagement de logement.",
+   "icone": "maison"
+  },
+  {
+   "t": "Entreprises",
+   "d": "Vos locaux professionnels.",
+   "icone": "camion"
+  },
+  {
+   "t": "Garde-meubles",
+   "d": "Pour stocker vos affaires.",
+   "icone": "cle"
+  },
+  {
+   "t": "Monte-meubles",
+   "d": "En location.",
+   "icone": "fleche"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Ouvert 7 jours sur 7",
+   "icone": "calendrier"
+  },
+  {
+   "t": "De 7 h à 22 h",
+   "icone": "horloge"
+  },
+  {
+   "t": "Des formules personnalisées",
+   "icone": "check"
+  },
+  {
+   "t": "Particuliers et entreprises",
+   "icone": "personnes"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone."
+  },
+  {
+   "t": "On précise votre projet",
+   "d": "Volume, adresses, accès et date."
+  },
+  {
+   "t": "On déménage",
+   "d": "Vos affaires rejoignent leur nouvelle adresse."
+  }
+ ],
+ "contact": {
+  "tel": "04 77 33 47 28",
+  "email": "contact@demenagement42.com",
+  "adresse": "Saint-Étienne (42)",
+  "horaires": [
+   [
+    "7 jours sur 7",
+    "7 h – 22 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Un devis directement sur l'accueil",
+  "Votre numéro à portée de pouce sur téléphone",
+  "Vos horaires étendus mis en avant",
+  "Votre note Google visible",
+  "Une page pensée d'abord pour le mobile"
+ ],
+ "changements_titre": "Ce que propose cet aperçu",
+ "theme": "light",
+ "cta": "Demander un devis",
+ "cta_court": "Devis",
+ "devis_titre": "Votre devis",
+ "note": "4,4/5",
+ "note_detail": "Avis Google",
+ "avis_intro": "Une note de 4,4/5 sur Google. Lisez ce que les clients y racontent.",
+ "chiffres": [
+  {
+   "n": "7 j/7",
+   "t": "de 7 h à 22 h"
+  }
+ ],
+ "villes": [
+  "Saint-Étienne",
+  "Loire"
+ ]
+}

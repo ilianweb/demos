@@ -1,0 +1,116 @@
+{
+ "slug": "lulu-conciergerie-nantes",
+ "mode": "apercu",
+ "site_actuel": "https://conciergerielulu.com/",
+ "nom": "Conciergerie Lulu",
+ "nom_court": "Lulu",
+ "baseline": "Conciergerie · Nantes",
+ "ville": "Nantes",
+ "titre_page": "Conciergerie à Nantes",
+ "accent": "#A8326E",
+ "motif": "maisons",
+ "devis": "conciergerie",
+ "initiales": "CL",
+ "avis": true,
+ "hero_etiquette": "Nantes et Loire-Atlantique",
+ "titre": [
+  "Votre location",
+  "à Nantes,",
+  "clé en main."
+ ],
+ "accroche": "Annonce, prix, réservations, voyageurs, ménage et linge : une formule tout compris.",
+ "faits": [
+  {
+   "t": "20 % HT, formule tout compris",
+   "icone": "euro"
+  },
+  {
+   "t": "Voyageurs : réponse 24 h/24",
+   "icone": "horloge"
+  }
+ ],
+ "services_titre": "Tout compris",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Annonce et prix",
+   "d": "Création de l'annonce, gestion des prix et des réservations.",
+   "icone": "graphique"
+  },
+  {
+   "t": "Voyageurs",
+   "d": "Check-in, check-out et réponses 24 h/24.",
+   "icone": "bulle"
+  },
+  {
+   "t": "Ménage et linge",
+   "d": "Ménage, fourniture du linge et consommables.",
+   "icone": "lit"
+  },
+  {
+   "t": "Contrôle des nuisances",
+   "d": "Un suivi pour la tranquillité du logement.",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Home staging",
+   "d": "Décoration, peinture, meubles, petites réparations, sur devis.",
+   "icone": "outils"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Une commission annoncée : 20 % HT",
+   "icone": "euro"
+  },
+  {
+   "t": "Réponse aux voyageurs 24 h/24",
+   "icone": "horloge"
+  },
+  {
+   "t": "Nantes et la Loire-Atlantique",
+   "icone": "repere"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous nous contactez",
+   "d": "Et vous présentez votre logement."
+  },
+  {
+   "t": "Préparation",
+   "d": "Annonce, prix et home staging si besoin."
+  },
+  {
+   "t": "Séjours gérés",
+   "d": "Voyageurs, ménage et linge."
+  }
+ ],
+ "devis_titre": "Parlons de votre logement",
+ "devis_bouton": "Envoyer ma demande",
+ "cta": "Confier mon logement",
+ "cta_court": "Contact",
+ "devis_intro": "Quelques informations suffisent pour être recontacté.",
+ "contact": {
+  "tel": "06 76 89 32 43",
+  "email": "conciergerie.lulu@gmail.com",
+  "adresse": "19 rue Léon Blum, 44000 Nantes"
+ },
+ "changements": [
+  "Votre note Google (4,7/5) visible dès l'accueil",
+  "Votre formule expliquée en quelques lignes",
+  "Votre tarif visible dès le haut de page",
+  "Une demande de propriétaire directement sur l'accueil"
+ ],
+ "theme": "light",
+ "note": "4,7/5",
+ "note_detail": "Avis Google",
+ "villes": [
+  "Nantes",
+  "Loire-Atlantique"
+ ],
+ "avis_intro": "Une note de 4,7/5 sur Google. Lisez ce que les clients y racontent.",
+ "changements_titre": "Ce que propose cet aperçu"
+}

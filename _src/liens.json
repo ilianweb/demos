@@ -6,7 +6,7 @@
   {
    "titre": "Lot 2 · paquet 1",
    "etat": "envoye",
-   "date": "Envoyé le 09/12, relance le 14/12",
+   "date": "Envoyé le 09/12, relancé le 12/12",
    "prospects": [
     {
      "nom": "Alain Gesbert Déménagements",
@@ -57,7 +57,7 @@
   {
    "titre": "Lot 2 · paquet 2",
    "etat": "envoye",
-   "date": "Envoyé le 09/12, relance le 14/12",
+   "date": "Envoyé le 09/12, relancé le 12/12",
    "prospects": [
     {
      "nom": "C.S.T. Les Déménageurs de père en fils",
@@ -108,7 +108,7 @@
   {
    "titre": "Lot 2 · paquet 3",
    "etat": "envoye",
-   "date": "Envoyé le 09/12, relance le 14/12",
+   "date": "Envoyé le 09/12, relancé le 12/12",
    "prospects": [
     {
      "nom": "Sejourneur",
@@ -175,7 +175,7 @@
   {
    "titre": "Lot 1",
    "etat": "envoye",
-   "date": "Envoyé le 09/12, relance le 14/12",
+   "date": "Envoyé le 09/12, relancé le 12/12",
    "prospects": [
     {
      "nom": "La Fourmi Rose",
@@ -271,7 +271,7 @@
      "slug": "bnbefree-lille"
     }
    ],
-   "date": "Envoyé le 10/12, relance le 15/12"
+   "date": "Envoyé le 10/12, relancé le 13/12"
   },
   {
    "titre": "Lot 4 · 10/12",
@@ -302,7 +302,7 @@
      "slug": "hotes-en-nord-lille"
     }
    ],
-   "date": "Envoyé le 10/12, relance le 15/12"
+   "date": "Envoyé le 10/12, relancé le 13/12"
   },
   {
    "titre": "Lot 5 · 10/12",
@@ -333,11 +333,11 @@
      "slug": "nice-holyday-nice"
     }
    ],
-   "date": "Envoyé le 10/12, relance le 15/12"
+   "date": "Envoyé le 10/12, relancé le 13/12"
   },
   {
    "titre": "Lot 6 · 11/12",
-   "etat": "a_envoyer",
+   "etat": "envoye",
    "prospects": [
     {
      "nom": "L'As du Déménagement",
@@ -446,6 +446,117 @@
     {
      "nom": "Cabinet Portes Immobilier",
      "slug": "portes-immobilier-albi"
+    }
+   ],
+   "date": "Envoyé le 11/12"
+  },
+  {
+   "titre": "Lot 7 · 14/12",
+   "etat": "a_envoyer",
+   "prospects": [
+    {
+     "nom": "Les Déménageurs Auvergnats",
+     "slug": "demenageurs-auvergnats-clermont-ferrand"
+    },
+    {
+     "nom": "TDL et Frères",
+     "slug": "tdl-et-freres-bischheim"
+    },
+    {
+     "nom": "Déménagements Fleys et Fils",
+     "slug": "fleys-et-fils-lempdes"
+    },
+    {
+     "nom": "L.M.Ex Déménagements",
+     "slug": "lmex-demenagements-bayonne"
+    },
+    {
+     "nom": "A.D.R Déménagement",
+     "slug": "adr-demenagement-aytre"
+    },
+    {
+     "nom": "Déménagements Grenier",
+     "slug": "demenagements-grenier-gainneville"
+    },
+    {
+     "nom": "Gheno 74",
+     "slug": "gheno-demenagement-annecy"
+    },
+    {
+     "nom": "Alizé Déménagement",
+     "slug": "alize-demenagement-saint-etienne"
+    },
+    {
+     "nom": "Jonction Plus",
+     "slug": "jonction-plus-lorient"
+    },
+    {
+     "nom": "TDPS Déménagement",
+     "slug": "tdps-lanester"
+    },
+    {
+     "nom": "Auto-école Smile",
+     "slug": "auto-ecole-smile-rennes"
+    },
+    {
+     "nom": "CFR d'Avignon",
+     "slug": "cfr-avignon"
+    },
+    {
+     "nom": "Auto-école Campus",
+     "slug": "auto-ecole-campus-valence"
+    },
+    {
+     "nom": "Conduite 29",
+     "slug": "conduite-29-brest"
+    },
+    {
+     "nom": "ECR Pacaud",
+     "slug": "ecr-pacaud-la-rochelle"
+    },
+    {
+     "nom": "Auto-école Michel",
+     "slug": "auto-ecole-michel-metz"
+    },
+    {
+     "nom": "Auto École des Arcades",
+     "slug": "auto-ecole-des-arcades-la-rochelle"
+    },
+    {
+     "nom": "Auto-École Girardet",
+     "slug": "auto-ecole-girardet-besancon"
+    },
+    {
+     "nom": "Mana Conciergerie",
+     "slug": "mana-conciergerie-caen"
+    },
+    {
+     "nom": "Conciergerie A la Hauteur",
+     "slug": "a-la-hauteur-royan"
+    },
+    {
+     "nom": "NG Conciergerie Pays d'Aix",
+     "slug": "ng-conciergerie-aix-en-provence"
+    },
+    {
+     "nom": "Conciergerie Lulu",
+     "slug": "lulu-conciergerie-nantes"
+    },
+    {
+     "nom": "Mont Blanc Conciergerie",
+     "slug": "mont-blanc-conciergerie-saint-gervais"
+    },
+    {
+     "nom": "Immobilier Passion",
+     "slug": "immobilier-passion-angers"
+    },
+    {
+     "nom": "Agence Immobilière de la Nive",
+     "slug": "agence-de-la-nive-bayonne"
+    },
+    {
+     "nom": "Dijon Bourgogne Immobilier",
+     "slug": "dijon-bourgogne-immobilier-dijon"
     }
    ]
   }

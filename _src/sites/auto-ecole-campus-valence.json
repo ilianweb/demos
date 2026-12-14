@@ -1,0 +1,133 @@
+{
+ "slug": "auto-ecole-campus-valence",
+ "mode": "apercu",
+ "site_actuel": "https://www.auto-ecole-campus-valence.fr/",
+ "nom": "Auto-école Campus",
+ "nom_court": "Campus",
+ "baseline": "Auto-école · Valence",
+ "ville": "Valence",
+ "titre_page": "Auto-école à Valence",
+ "accent": "#6D28D9",
+ "devis": "auto-ecole",
+ "avis": true,
+ "hero_etiquette": "Avenue Victor Hugo · Valence",
+ "titre": [
+  "Apprenez",
+  "à conduire",
+  "à Valence."
+ ],
+ "accroche": "Permis B en boîte manuelle ou automatique, conduite accompagnée ou supervisée, code de la route et passerelle B78.",
+ "faits": [
+  {
+   "t": "Code en salle et en ligne",
+   "icone": "check"
+  },
+  {
+   "t": "Évaluation en voiture ou sur tablette",
+   "icone": "volant"
+  }
+ ],
+ "services_titre": "Nos formations",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Permis B manuel",
+   "d": "Formation traditionnelle, 20 heures de conduite.",
+   "icone": "volant",
+   "prix": "1 382 € TTC"
+  },
+  {
+   "t": "Permis B automatique",
+   "d": "Formation traditionnelle, 13 heures de conduite.",
+   "icone": "voiture",
+   "prix": "1 018 € TTC"
+  },
+  {
+   "t": "Conduite accompagnée",
+   "d": "En boîte manuelle, tarif global.",
+   "icone": "personnes",
+   "prix": "1 694 € TTC"
+  },
+  {
+   "t": "Passerelle B78 vers B",
+   "d": "7 heures pour passer à la boîte manuelle.",
+   "icone": "fleche"
+  },
+  {
+   "t": "Forfait code",
+   "d": "Inscription ANTS, code en ligne 1 an et salle en illimité.",
+   "icone": "check",
+   "prix": "110 € TTC"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Une auto-école du centre de Valence",
+   "icone": "repere"
+  },
+  {
+   "t": "Une monitrice référente qualifiée",
+   "icone": "personnes"
+  },
+  {
+   "t": "Cours de conduite du lundi au samedi",
+   "icone": "calendrier"
+  },
+  {
+   "t": "Réponse aux messages sous 48 h ouvrées",
+   "icone": "mail"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous vous pré-inscrivez",
+   "d": "Quelques champs, on vous rappelle."
+  },
+  {
+   "t": "On fait le point ensemble",
+   "d": "Votre niveau, vos disponibilités et la formule."
+  },
+  {
+   "t": "Code, conduite, examen",
+   "d": "La formation démarre, à votre rythme."
+  }
+ ],
+ "contact": {
+  "tel": "04 75 44 23 61",
+  "email": "autoecolecampusvalence@gmail.com",
+  "adresse": "49 avenue Victor Hugo, 26000 Valence",
+  "horaires": [
+   [
+    "Lundi et jeudi",
+    "15 h – 18 h"
+   ],
+   [
+    "Mardi",
+    "10 h – 12 h"
+   ],
+   [
+    "Mercredi",
+    "17 h – 19 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Vos formules et tarifs visibles en un écran",
+  "Une pré-inscription dès l'accueil",
+  "Votre note Google mise en avant",
+  "Un bouton d'appel toujours à portée de pouce"
+ ],
+ "changements_titre": "Ce que propose cet aperçu",
+ "theme": "light",
+ "cta": "Me pré-inscrire",
+ "cta_court": "Pré-inscription",
+ "devis_titre": "Votre pré-inscription",
+ "note": "4,7/5",
+ "note_detail": "avis Google",
+ "avis_intro": "Les avis Google de l'auto-école, à lire avant de vous inscrire.",
+ "villes": [
+  "Valence"
+ ]
+}

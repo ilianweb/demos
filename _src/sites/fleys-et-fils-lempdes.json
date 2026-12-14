@@ -1,0 +1,140 @@
+{
+ "slug": "fleys-et-fils-lempdes",
+ "mode": "apercu",
+ "site_actuel": "https://www.fleys-fils.fr/",
+ "nom": "Déménagements Fleys et Fils",
+ "nom_court": "Fleys et Fils",
+ "baseline": "Déménagement et garde-meubles · Clermont-Ferrand",
+ "ville": "Lempdes",
+ "titre_page": "Déménagement à Lempdes et Clermont-Ferrand",
+ "accent": "#1E7A46",
+ "devis": "demenagement",
+ "avis": true,
+ "hero_etiquette": "Lempdes · Clermont-Ferrand",
+ "titre": [
+  "La famille",
+  "qui fait",
+  "vos cartons."
+ ],
+ "accroche": "Déménagements locaux, nationaux et internationaux au départ de Lempdes, avec garde-meubles chauffé et sécurisé.",
+ "faits": [
+  {
+   "t": "Entreprise familiale",
+   "icone": "personnes"
+  },
+  {
+   "t": "Garde-meubles 2 000 m²",
+   "icone": "cle"
+  }
+ ],
+ "services_titre": "Nos services",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Particuliers",
+   "d": "Emballage, démontage, chargement, transport.",
+   "icone": "maison"
+  },
+  {
+   "t": "National et international",
+   "d": "Groupages réguliers vers la région parisienne.",
+   "icone": "camion"
+  },
+  {
+   "t": "Piano et coffre-fort",
+   "d": "Objets lourds et passage par les fenêtres.",
+   "icone": "outil"
+  },
+  {
+   "t": "Monte-meubles",
+   "d": "Pour les étages.",
+   "icone": "fleche"
+  },
+  {
+   "t": "Garde-meubles",
+   "d": "Chauffé et sécurisé.",
+   "icone": "cle"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Une entreprise familiale",
+   "icone": "personnes"
+  },
+  {
+   "t": "Une équipe de 15 personnes",
+   "icone": "check"
+  },
+  {
+   "t": "Garde-meubles chauffé et sécurisé",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Diagnostic et devis gratuits",
+   "icone": "euro"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous demandez un devis",
+   "d": "En ligne ou par téléphone."
+  },
+  {
+   "t": "On précise votre projet",
+   "d": "Volume, adresses, accès et date."
+  },
+  {
+   "t": "On déménage",
+   "d": "Vos affaires rejoignent leur nouvelle adresse."
+  }
+ ],
+ "contact": {
+  "tel": "04 73 68 12 41",
+  "email": "contact@fleys-fils.com",
+  "adresse": "9 rue Pierre Boulanger, 63370 Lempdes",
+  "horaires": [
+   [
+    "Lundi – vendredi",
+    "7 h 30 – 18 h 30"
+   ],
+   [
+    "Samedi",
+    "8 h 30 – 12 h 30"
+   ]
+  ]
+ },
+ "changements": [
+  "Un devis directement sur l'accueil",
+  "Votre numéro à portée de pouce sur téléphone",
+  "Vos atouts (équipe, garde-meubles) visibles dès l'accueil",
+  "Votre note Google visible",
+  "Une page pensée d'abord pour le mobile"
+ ],
+ "changements_titre": "Ce que propose cet aperçu",
+ "theme": "light",
+ "cta": "Demander un devis gratuit",
+ "cta_court": "Devis gratuit",
+ "devis_titre": "Votre devis gratuit",
+ "note": "4,9/5",
+ "note_detail": "Avis Google",
+ "avis_intro": "Une note de 4,9/5 sur Google. Lisez ce que les clients y racontent.",
+ "chiffres": [
+  {
+   "n": "2 000",
+   "t": "m² de garde-meubles"
+  },
+  {
+   "n": "15",
+   "t": "personnes dans l'équipe"
+  }
+ ],
+ "villes": [
+  "Clermont-Ferrand",
+  "Lempdes",
+  "Cournon-d'Auvergne",
+  "Riom",
+  "Chamalières"
+ ]
+}

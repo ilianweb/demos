@@ -1,0 +1,130 @@
+{
+ "slug": "cfr-avignon",
+ "mode": "apercu",
+ "site_actuel": "https://www.autoecole-avignon.fr/",
+ "nom": "CFR d'Avignon",
+ "nom_court": "CFR",
+ "baseline": "Auto-école · Avignon",
+ "ville": "Avignon",
+ "titre_page": "Auto-école à Avignon",
+ "accent": "#B45309",
+ "devis": "auto-ecole",
+ "avis": true,
+ "hero_etiquette": "Près de la gare routière · Avignon",
+ "titre": [
+  "Votre permis",
+  "à deux pas",
+  "des remparts."
+ ],
+ "accroche": "Permis B manuel ou automatique, conduite accompagnée et supervisée, formation passerelle, perfectionnement et code en ligne.",
+ "faits": [
+  {
+   "t": "Plus de 19 ans d'expérience",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Permis à 1 € par jour",
+   "icone": "euro"
+  }
+ ],
+ "services_titre": "Nos formations",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Permis B manuel",
+   "d": "Une formation personnalisée, à votre rythme.",
+   "icone": "volant"
+  },
+  {
+   "t": "Permis B automatique",
+   "d": "La formation sur boîte automatique.",
+   "icone": "voiture"
+  },
+  {
+   "t": "Conduite accompagnée",
+   "d": "La formule AAC.",
+   "icone": "personnes"
+  },
+  {
+   "t": "Conduite supervisée",
+   "d": "Pratiquer avec un accompagnateur.",
+   "icone": "check"
+  },
+  {
+   "t": "Passerelle",
+   "d": "La formation passerelle.",
+   "icone": "fleche"
+  },
+  {
+   "t": "Perfectionnement",
+   "d": "Une remise à niveau si vous n'avez pas conduit depuis longtemps.",
+   "icone": "graphique"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Des formations personnalisées",
+   "icone": "check"
+  },
+  {
+   "t": "Des facilités de paiement",
+   "icone": "euro"
+  },
+  {
+   "t": "Leçons du lundi au samedi, de 8 h à 19 h",
+   "icone": "horloge"
+  },
+  {
+   "t": "À 300 m de la gare routière",
+   "icone": "repere"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous vous pré-inscrivez",
+   "d": "Quelques champs, on vous rappelle."
+  },
+  {
+   "t": "On fait le point ensemble",
+   "d": "Votre niveau, vos disponibilités et la formule."
+  },
+  {
+   "t": "Code, conduite, examen",
+   "d": "La formation démarre, à votre rythme."
+  }
+ ],
+ "contact": {
+  "tel": "04 90 82 04 14",
+  "email": "cfreuropa@gmail.com",
+  "adresse": "27 bis avenue Monclar, 84000 Avignon",
+  "horaires": [
+   [
+    "Bureau, lundi au vendredi",
+    "14 h – 18 h"
+   ],
+   [
+    "Leçons, lundi au samedi",
+    "8 h – 19 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Une pré-inscription directement sur l'accueil",
+  "Une présentation pensée pour le téléphone",
+  "Votre note Google visible tout de suite",
+  "Un bouton d'appel toujours à portée de pouce"
+ ],
+ "changements_titre": "Ce que propose cet aperçu",
+ "theme": "light",
+ "cta": "Me pré-inscrire",
+ "cta_court": "Pré-inscription",
+ "devis_titre": "Votre pré-inscription",
+ "note": "4,8/5",
+ "note_detail": "avis Google",
+ "avis_intro": "Les avis Google de l'auto-école, à lire avant de vous inscrire.",
+ "villes": [
+  "Avignon"
+ ]
+}

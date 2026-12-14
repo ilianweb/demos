@@ -1,0 +1,130 @@
+{
+ "slug": "ecr-pacaud-la-rochelle",
+ "mode": "apercu",
+ "site_actuel": "https://ecr-pacaud.com/",
+ "nom": "ECR Pacaud",
+ "nom_court": "ECR Pacaud",
+ "baseline": "Auto-école · La Rochelle",
+ "ville": "La Rochelle",
+ "titre_page": "Auto-école à La Rochelle",
+ "accent": "#14663F",
+ "devis": "auto-ecole",
+ "avis": true,
+ "hero_etiquette": "Avenue Edmond Grasset · La Rochelle",
+ "titre": [
+  "Apprendre",
+  "à conduire",
+  "depuis 1980."
+ ],
+ "accroche": "Permis B manuel ou automatique, conduite accompagnée ou supervisée, code de la route et permis à 1 € par jour.",
+ "faits": [
+  {
+   "t": "Depuis 1980",
+   "icone": "bouclier"
+  },
+  {
+   "t": "Permis à 1 € par jour",
+   "icone": "euro"
+  }
+ ],
+ "services_titre": "Nos formations",
+ "services_intro": "",
+ "services": [
+  {
+   "t": "Permis B",
+   "d": "La formation voiture en boîte manuelle.",
+   "icone": "volant"
+  },
+  {
+   "t": "Boîte automatique",
+   "d": "Le permis B sur véhicule automatique.",
+   "icone": "voiture"
+  },
+  {
+   "t": "Conduite accompagnée et supervisée",
+   "d": "Pour gagner en expérience.",
+   "icone": "personnes"
+  },
+  {
+   "t": "Code de la route",
+   "d": "Forfait code valable 6 mois.",
+   "icone": "check",
+   "prix": "170 €"
+  },
+  {
+   "t": "Évaluation de départ",
+   "d": "Pour situer votre niveau avant de commencer.",
+   "icone": "graphique"
+  }
+ ],
+ "engagements_titre": "Pourquoi nous choisir",
+ "engagements_intro": "",
+ "engagements": [
+  {
+   "t": "Une auto-école rochelaise depuis 1980",
+   "icone": "repere"
+  },
+  {
+   "t": "Un financement sans frais possible",
+   "icone": "euro"
+  },
+  {
+   "t": "Une évaluation de départ avant de commencer",
+   "icone": "check"
+  },
+  {
+   "t": "Plusieurs formules à votre service",
+   "icone": "calendrier"
+  }
+ ],
+ "etapes": [
+  {
+   "t": "Vous vous pré-inscrivez",
+   "d": "Quelques champs, on vous rappelle."
+  },
+  {
+   "t": "On fait le point ensemble",
+   "d": "Votre niveau, vos disponibilités et la formule."
+  },
+  {
+   "t": "Code, conduite, examen",
+   "d": "La formation démarre, à votre rythme."
+  }
+ ],
+ "contact": {
+  "tel": "05 46 42 46 08",
+  "email": "yves.pacaud@bbox.fr",
+  "adresse": "125 bis avenue Edmond Grasset, 17000 La Rochelle",
+  "horaires": [
+   [
+    "Lundi",
+    "14 h – 16 h"
+   ],
+   [
+    "Mardi au vendredi",
+    "14 h – 18 h"
+   ],
+   [
+    "Samedi",
+    "10 h – 12 h"
+   ]
+  ]
+ },
+ "changements": [
+  "Une pré-inscription directement sur l'accueil",
+  "Vos formations réunies sur une seule page",
+  "Votre note Google visible tout de suite",
+  "Un bouton d'appel toujours à portée de pouce"
+ ],
+ "changements_titre": "Ce que propose cet aperçu",
+ "theme": "light",
+ "cta": "Me pré-inscrire",
+ "cta_court": "Pré-inscription",
+ "devis_titre": "Votre pré-inscription",
+ "note": "4,5/5",
+ "note_detail": "avis Google",
+ "avis_intro": "Les avis Google de l'auto-école, à lire avant de vous inscrire.",
+ "villes": [
+  "La Rochelle"
+ ]
+}
