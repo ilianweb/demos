@@ -38,7 +38,7 @@ Question de contrôle pour chaque découverte : **comment la transformer en acti
 
 ## 3. Les 10 domaines surveillés
 
-- **A. Technologies et innovations** — IA, robotique, automatisation, logiciels, open source, biotech, infrastructures numériques, science commercialisable.
+- **A. Technologies et innovations** — IA, robotique, automatisation, logiciels, open source, biotech, infrastructures numériques, science commercialisable. **Les nouveautés IA (modèles, fonctionnalités, API, open source) sont vérifiées à chaque cycle** : pour chacune, quelle activité devient possible ou 10 fois moins chère ?
 - **B. Besoins des consommateurs** — frustrations, problèmes non résolus, services trop chers, besoins mal satisfaits, nouveaux comportements d'achat.
 - **C. Startups et nouveaux produits** — lancements, nouveaux logiciels/services/produits, entreprises émergentes, nouveaux modèles.
 - **D. Mouvements entrepreneuriaux et financiers** — créations, levées, acquisitions, incubateurs, nouvelles catégories.

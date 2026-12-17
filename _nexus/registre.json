@@ -4,7 +4,8 @@
   "prochain_id": 9,
   "budget": {
     "recherches_par_cycle": 12,
-    "dossiers_complets_par_cycle": 2
+    "dossiers_complets_par_cycle": 2,
+    "recherches_veille_ia_par_cycle": 3
   },
   "opportunites": [
     {

@@ -22,11 +22,16 @@ branche `claude/affectionate-dirac-jt1p8k`, et il est exclu du site déployé (`
 4. Candidat retenu → id suivant, statut `Détectée`, puis dossier complet → `Analysée` / `À consulter`.
 5. Opportunités existantes : n'actualiser que si un signal nouveau le justifie ; noter le changement
    dans `historique` du registre.
-6. Écrire le rapport du jour, committer, pousser.
+6. Écrire le rapport du jour (avec une ligne « Nouveautés IA » seulement s'il y a une nouveauté exploitable), committer, pousser.
 
 ## Budget de recherche (configurable)
 
 - Cycle quotidien : **12 recherches web maximum**, **2 nouveaux dossiers complets maximum**.
+- **Veille IA obligatoire : 3 des 12 recherches** à chaque cycle, réservées aux nouveautés IA :
+  1. annonces des laboratoires (OpenAI, Anthropic, Google, Meta, Mistral, labos chinois) : nouveaux modèles, fonctionnalités, API, baisses de prix ;
+  2. outils pour développeurs et plateformes (agents, voix, vision, nouveaux app stores, programmes partenaires) ;
+  3. open source en forte progression (GitHub, Hugging Face).
+  Test obligatoire pour chaque nouveauté : « Quelle activité devient possible, ou 10 fois moins chère, grâce à ça, et qui ne l'exploite pas encore en France ? » Réponse vide → écartée (et notée dans `pistes_ecartees`).
 - Au-delà : les candidats restent en `Détectée` dans la file d'attente du registre.
 - Rotation des domaines : chaque cycle couvre au moins 3 domaines différents, dont un hors numérique.
 
