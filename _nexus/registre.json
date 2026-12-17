@@ -1,8 +1,11 @@
 {
   "version": 1,
   "derniere_mise_a_jour": "2026-12-17",
-  "prochain_id": 8,
-  "budget": { "recherches_par_cycle": 12, "dossiers_complets_par_cycle": 2 },
+  "prochain_id": 9,
+  "budget": {
+    "recherches_par_cycle": 12,
+    "dossiers_complets_par_cycle": 2
+  },
   "opportunites": [
     {
       "id": "NX-0001",
@@ -19,7 +22,12 @@
         "https://www.brightlocal.com/research/local-consumer-review-survey/",
         "https://digitiz.fr/agences-geo/"
       ],
-      "historique": [{ "date": "2026-12-17", "evenement": "Détectée et analysée (cycle initial)" }]
+      "historique": [
+        {
+          "date": "2026-12-17",
+          "evenement": "Détectée et analysée (cycle initial)"
+        }
+      ]
     },
     {
       "id": "NX-0002",
@@ -37,7 +45,12 @@
         "https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE17744.pdf",
         "https://www.slate.fr/societe/facturation-electronique-pourquoi-des-milliers-d-entreprises-ne-sont-pas-pretes-pour-la-reforme"
       ],
-      "historique": [{ "date": "2026-12-17", "evenement": "Détectée et analysée (cycle initial)" }]
+      "historique": [
+        {
+          "date": "2026-12-17",
+          "evenement": "Détectée et analysée (cycle initial)"
+        }
+      ]
     },
     {
       "id": "NX-0003",
@@ -54,7 +67,12 @@
         "https://itbrief.news/story/newo-raises-usd-25m-to-scale-ai-reception-platform",
         "https://www.lafabriquedunet.fr/logiciels/tech/standard-telephonique/standard-telephonique-ia"
       ],
-      "historique": [{ "date": "2026-12-17", "evenement": "Détectée et analysée (cycle initial)" }]
+      "historique": [
+        {
+          "date": "2026-12-17",
+          "evenement": "Détectée et analysée (cycle initial)"
+        }
+      ]
     },
     {
       "id": "NX-0004",
@@ -71,7 +89,12 @@
         "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/professionnels-vos-produits-et-services-doivent-etre-conformes-la-directive-accessibilite",
         "https://cm.twobirds.com/en/insights/2026/france/accessibilit-numrique--ce-qui-change-pour-les-sites-e-commerce-depuis-juin-2025"
       ],
-      "historique": [{ "date": "2026-12-17", "evenement": "Détectée et analysée (cycle initial)" }]
+      "historique": [
+        {
+          "date": "2026-12-17",
+          "evenement": "Détectée et analysée (cycle initial)"
+        }
+      ]
     },
     {
       "id": "NX-0005",
@@ -89,7 +112,12 @@
         "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-06/ER1377_Proches_aidants.pdf",
         "https://www.iledefrance.ars.sante.fr/avis-dappel-candidatures-pour-la-mise-en-oeuvre-de-prestations-de-suppleance-domicile-de-longue"
       ],
-      "historique": [{ "date": "2026-12-17", "evenement": "Détectée et analysée (cycle initial)" }]
+      "historique": [
+        {
+          "date": "2026-12-17",
+          "evenement": "Détectée et analysée (cycle initial)"
+        }
+      ]
     },
     {
       "id": "NX-0006",
@@ -98,14 +126,26 @@
       "derniere_actualisation": "2026-12-17",
       "statut": "En surveillance",
       "score": null,
-      "note": "Non noté : l'Assemblée a voté le 17/11/2026 la suppression du calendrier F-2028 / E-2034 (projet de loi Relance logement) ; CMP en attente. Si confirmé, le moteur de la demande disparaît. Réévaluer après publication du texte définitif.",
+      "note": "CMP du 02/12/2026 en échec : aucune loi promulguée, règles DPE inchangées (G interdit depuis 2025, F en 2028, E en 2034). D'après l'entourage du ministre (non officiel), un consensus portait sur le rétablissement de la version initiale de l'article 6 (calendrier maintenu). Nouvelle lecture non encore inscrite début décembre. Si le calendrier F-2028 est maintenu, l'opportunité redevient analysable.",
       "marche": "France",
       "dossier": null,
       "sources": [
         "https://www.franceinfo.fr/politique/l-assemblee-nationale-adopte-en-premiere-lecture-le-projet-de-loi-de-relance-du-logement_8298255.html",
-        "https://www.pap.fr/actualites/interdiction-de-louer-cest-fini-les-passoires-thermiques-de-retour-sur-le-marche/a32630"
+        "https://www.pap.fr/actualites/interdiction-de-louer-cest-fini-les-passoires-thermiques-de-retour-sur-le-marche/a32630",
+        "https://www.dalloz-actualite.fr/flash/projet-de-loi-relance-logement-trebuche-en-commission-mixte-paritaire",
+        "https://www.senat.fr/leg/pjl26-228.html",
+        "https://kohenavocats.fr/2026/12/03/relance-logement-echec-commission-mixte-paritaire-suite-projet-loi/"
       ],
-      "historique": [{ "date": "2026-12-17", "evenement": "Détectée ; mise en surveillance (incertitude législative)" }]
+      "historique": [
+        {
+          "date": "2026-12-17",
+          "evenement": "Détectée ; mise en surveillance (incertitude législative)"
+        },
+        {
+          "date": "2026-12-17",
+          "evenement": "Actualisation : échec de la CMP (02/12), calendrier DPE inchangé à ce jour ; signal favorable au maintien de F-2028"
+        }
+      ]
     },
     {
       "id": "NX-0007",
@@ -121,7 +161,51 @@
         "https://cambrian.jafar.com/",
         "https://truewick.app/blog/what-y-combinator-funds-2026"
       ],
-      "historique": [{ "date": "2026-12-17", "evenement": "Détectée ; en file d'attente d'analyse" }]
+      "historique": [
+        {
+          "date": "2026-12-17",
+          "evenement": "Détectée ; en file d'attente d'analyse"
+        }
+      ]
+    },
+    {
+      "id": "NX-0008",
+      "nom": "Mise en conformité des petites plateformes de mise en relation au précompte des cotisations (2027)",
+      "decouverte": "2026-12-17",
+      "derniere_actualisation": "2026-12-17",
+      "statut": "Détectée",
+      "score": null,
+      "note": "Les plateformes de mise en relation devront calculer, prélever et reverser les cotisations de leurs micro-entrepreneurs (généralisation prévue au 01/01/2027, 7-8 plateformes pilotes). Preuves insuffisantes pour un dossier : nombre de plateformes concernées inconnu, pas de documentation technique Urssaf trouvée, généralisation suspendue au vote de la LFSS selon une source. À vérifier : LFSS 2027 votée, doc partenaires Urssaf.",
+      "marche": "France",
+      "dossier": null,
+      "sources": [
+        "https://bpifrance-creation.fr/entrepreneur/actualites/micro-entrepreneurs-prelevement-a-source-plateformes",
+        "https://www.weblex.fr/weblex-actualite/operateurs-de-plateforme-la-phase-pilote-du-precompte-se-precise",
+        "https://www.jechange.fr/banques/news/micro-entrepreneurs-plateformes-precompte-cotisations-2027-200-millions"
+      ],
+      "historique": [
+        {
+          "date": "2026-12-17",
+          "evenement": "Détectée (cycle quotidien) ; en file d'attente, preuves à compléter"
+        }
+      ]
+    }
+  ],
+  "pistes_ecartees": [
+    {
+      "date": "2026-12-17",
+      "piste": "Entreprise de couverture / réseau de couvreurs",
+      "raison": "Marché décrit comme atone en 2026 (FFTB), pénurie réelle mais recrutement en baisse ; pas de levier entrepreneurial distinctif."
+    },
+    {
+      "date": "2026-12-17",
+      "piste": "Services de traçabilité d'origine pour la restauration collective (loi d'urgence agricole)",
+      "raison": "Obligations et dates d'application encore floues ; télédéclaration encadrée par arrêté ; pas de besoin payant identifié."
+    },
+    {
+      "date": "2026-12-17",
+      "piste": "Import en Europe de services grand public japonais/coréens",
+      "raison": "Aucun cas concret identifié ce cycle."
     }
   ]
 }
