@@ -1,8 +1,8 @@
 # NX-0003 · Agent vocal IA spécialisé par métier, installé et intégré
 
-- Découverte : 17/12/2026 · Dernière actualisation : 17/12/2026
+- Découverte : 17/12/2026 · Dernière actualisation : 18/12/2026
 - Statut : À consulter
-- **Score NEXUS : 64/100 — à surveiller**
+- **Score NEXUS : 65/100 — à surveiller**
 - Domaines : A (IA vocale), B (appels manqués), C (startups financées), D (levées US)
 - Marché : France (modèle validé aux États-Unis)
 
@@ -98,9 +98,9 @@ Scénarios annuels : 15 clients → ~32 k€ de CA, ~15 k€ de marge ; 60 clien
 | Faible concurrence | 5/15 | Au moins 8 offres françaises entre 49 et 79 €/mois. |
 | Potentiel de rentabilité | 10/15 | Récurrent, mais marge réduite par la plateforme. |
 | Précocité | 7/15 | Le généraliste est déjà là ; seule la verticalisation reste précoce. |
-| Facilité de lancement | 7/10 | Pas de développement nécessaire, mais du support. |
+| Facilité de lancement | 8/10 | Pas de développement ; programmes partenaires en marque blanche disponibles (Newo, ElevenLabs). |
 | Solidité des preuves | 4/5 | Levées et chiffres clients publics. |
-| **Total** | **64/100** | |
+| **Total** | **65/100** | |
 
 ## Sources
 
@@ -112,3 +112,10 @@ Scénarios annuels : 15 clients → ~32 k€ de CA, ~15 k€ de marge ; 60 clien
 - Plateya, 18 outils comparés [S] : https://www.plateya.fr/blog/detail/solution-ia-standard-telephonique-18-outils-compares-2026
 - Julsa, comparatif [S] : https://www.julsa.fr/meilleur-standard-telephonique-ia-pour-entreprise-en-france-comparatif/
 - TechRadar, AI Act art. 50 : https://www.techradar.com/pro/celebrating-the-ai-act-delay-the-eu-ai-acts-chatbot-and-content-rules-apply-this-week
+
+## Actualisation du 18/12/2026
+
+- [V] Newo (17/12/2026) : serveur MCP qui permet aux partenaires de créer et gérer des agents vocaux depuis Claude ou ChatGPT, avec un programme partenaire en marque blanche → https://www.einpresswire.com/article/963243906/newo-enables-partners-to-deploy-voice-ai-agents-directly-from-claude-and-chatgpt
+- [V] ElevenLabs (novembre 2026) : marketplace d'agents vocaux et programme partenaire (plus de 550 partenaires dans 44 pays) → https://ashutoshai.com/ai-compass/2026/11/12/elevenlabs-agent-marketplace-partner-program/
+- [S] Google Gemini Transcribe (10/12/2026, 93 langues) : utile pour l'accueil multilingue des conciergeries ; prix non confirmé.
+- Effet : la stratégie « intégrateur en marque blanche » est confirmée par l'offre des plateformes. Facilité de lancement 7→8 ; score 64→65. Concurrence inchangée (les mêmes programmes ouvrent aussi la porte aux concurrents).

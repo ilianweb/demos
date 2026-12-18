@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "derniere_mise_a_jour": "2026-12-17",
-  "prochain_id": 9,
+  "derniere_mise_a_jour": "2026-12-18",
+  "prochain_id": 11,
   "budget": {
     "recherches_par_cycle": 12,
     "dossiers_complets_par_cycle": 2,
@@ -57,21 +57,27 @@
       "id": "NX-0003",
       "nom": "Agent vocal IA spécialisé par métier, installé et intégré",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-17",
+      "derniere_actualisation": "2026-12-18",
       "statut": "À consulter",
-      "score": 64,
+      "score": 65,
       "potentiel_financier": "élevé",
       "concurrence": "élevée",
       "marche": "France (modèle US)",
       "dossier": "dossiers/NX-0003-agent-vocal-ia-vertical.md",
       "sources": [
         "https://itbrief.news/story/newo-raises-usd-25m-to-scale-ai-reception-platform",
-        "https://www.lafabriquedunet.fr/logiciels/tech/standard-telephonique/standard-telephonique-ia"
+        "https://www.lafabriquedunet.fr/logiciels/tech/standard-telephonique/standard-telephonique-ia",
+        "https://www.einpresswire.com/article/963243906/newo-enables-partners-to-deploy-voice-ai-agents-directly-from-claude-and-chatgpt",
+        "https://ashutoshai.com/ai-compass/2026/11/12/elevenlabs-agent-marketplace-partner-program/"
       ],
       "historique": [
         {
           "date": "2026-12-17",
           "evenement": "Détectée et analysée (cycle initial)"
+        },
+        {
+          "date": "2026-12-18",
+          "evenement": "Actualisation (veille IA) : programmes partenaires en marque blanche confirmés (Newo, serveur MCP et marque blanche, 17/12 ; ElevenLabs, marketplace et 550+ partenaires, nov. 2026). Facilité de lancement 7→8, score 64→65."
         }
       ]
     },
@@ -124,10 +130,10 @@
       "id": "NX-0006",
       "nom": "Accompagnement des bailleurs de logements classés F (DPE 2028)",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-17",
+      "derniere_actualisation": "2026-12-18",
       "statut": "En surveillance",
       "score": null,
-      "note": "CMP du 02/12/2026 en échec : aucune loi promulguée, règles DPE inchangées (G interdit depuis 2025, F en 2028, E en 2034). D'après l'entourage du ministre (non officiel), un consensus portait sur le rétablissement de la version initiale de l'article 6 (calendrier maintenu). Nouvelle lecture non encore inscrite début décembre. Si le calendrier F-2028 est maintenu, l'opportunité redevient analysable.",
+      "note": "Nouvelle lecture à l'Assemblée depuis le 15/12/2026, puis Sénat et lecture définitive (adoption plutôt début 2027). Infos contradictoires : la commission a réintroduit l'interdiction progressive avec assouplissement (LCP), mais le ministre aurait proposé de supprimer l'article contesté pour éviter un second rejet (AFP). Règles actuelles (loi Climat et résilience) toujours en vigueur.",
       "marche": "France",
       "dossier": null,
       "sources": [
@@ -135,7 +141,9 @@
         "https://www.pap.fr/actualites/interdiction-de-louer-cest-fini-les-passoires-thermiques-de-retour-sur-le-marche/a32630",
         "https://www.dalloz-actualite.fr/flash/projet-de-loi-relance-logement-trebuche-en-commission-mixte-paritaire",
         "https://www.senat.fr/leg/pjl26-228.html",
-        "https://kohenavocats.fr/2026/12/03/relance-logement-echec-commission-mixte-paritaire-suite-projet-loi/"
+        "https://kohenavocats.fr/2026/12/03/relance-logement-echec-commission-mixte-paritaire-suite-projet-loi/",
+        "https://selectra.info/energie/actualites/marche/passoires-thermiques-location-deputes-15-decembre",
+        "https://connaissancedesenergies.org/afp/le-projet-de-loi-logement-revient-a-lassemblee-pour-une-nouvelle-lecture-261215"
       ],
       "historique": [
         {
@@ -145,6 +153,10 @@
         {
           "date": "2026-12-17",
           "evenement": "Actualisation : échec de la CMP (02/12), calendrier DPE inchangé à ce jour ; signal favorable au maintien de F-2028"
+        },
+        {
+          "date": "2026-12-18",
+          "evenement": "Actualisation : nouvelle lecture en cours, sort du calendrier F-2028 toujours incertain"
         }
       ]
     },
@@ -173,7 +185,7 @@
       "id": "NX-0008",
       "nom": "Mise en conformité des petites plateformes de mise en relation au précompte des cotisations (2027)",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-17",
+      "derniere_actualisation": "2026-12-18",
       "statut": "Détectée",
       "score": null,
       "note": "Les plateformes de mise en relation devront calculer, prélever et reverser les cotisations de leurs micro-entrepreneurs (généralisation prévue au 01/01/2027, 7-8 plateformes pilotes). Preuves insuffisantes pour un dossier : nombre de plateformes concernées inconnu, pas de documentation technique Urssaf trouvée, généralisation suspendue au vote de la LFSS selon une source. À vérifier : LFSS 2027 votée, doc partenaires Urssaf.",
@@ -188,6 +200,53 @@
         {
           "date": "2026-12-17",
           "evenement": "Détectée (cycle quotidien) ; en file d'attente, preuves à compléter"
+        },
+        {
+          "date": "2026-12-18",
+          "evenement": "Vérification : aucune confirmation officielle trouvée ; la généralisation au 01/01/2027 reposerait sur la LFSS 2026 déjà votée (source cabinet). Reste en file d'attente."
+        }
+      ]
+    },
+    {
+      "id": "NX-0009",
+      "nom": "Conformité NIS2 pour PME et ETI, outillée par des tests de sécurité IA",
+      "decouverte": "2026-12-18",
+      "derniere_actualisation": "2026-12-18",
+      "statut": "À consulter",
+      "score": 67,
+      "potentiel_financier": "élevé",
+      "concurrence": "élevée",
+      "marche": "France",
+      "dossier": "dossiers/NX-0009-nis2-pme-tests-ia.md",
+      "sources": [
+        "https://www.banquedesterritoires.fr/cybersecurite-le-parlement-enfin-adopte-le-projet-de-loi",
+        "https://www.yeswehack.com/news/yeswehack-agentic-pentest"
+      ],
+      "historique": [
+        {
+          "date": "2026-12-18",
+          "evenement": "Détectée et analysée (adoption définitive de la loi Résilience le 15/12 + agents IA de test d'intrusion)"
+        }
+      ]
+    },
+    {
+      "id": "NX-0010",
+      "nom": "Mise en conformité loi Le Meur pour loueurs de meublés de tourisme et conciergeries",
+      "decouverte": "2026-12-18",
+      "derniere_actualisation": "2026-12-18",
+      "statut": "Détectée",
+      "score": null,
+      "note": "Enregistrement national des meublés de tourisme (téléservice annoncé au T4 2026 selon Service Public, dates contradictoires ailleurs), critère DPE minimal, pouvoirs renforcés des maires, interdictions possibles en copropriété validées par le Conseil constitutionnel. Lien direct avec les conciergeries du fichier de l'agence. Preuves à compléter : date effective de l'enregistrement, impact réel sur les conciergeries, consentement à payer.",
+      "marche": "France",
+      "dossier": null,
+      "sources": [
+        "https://www.service-public.gouv.fr/particuliers/actualites/A18880?lang=fr",
+        "https://www.agn-avocats.fr/blog/immobilier/loi-le-meur-et-meubles-de-tourisme-enregistrement-mai-2026/"
+      ],
+      "historique": [
+        {
+          "date": "2026-12-18",
+          "evenement": "Détectée ; en file d'attente"
         }
       ]
     }
@@ -207,6 +266,26 @@
       "date": "2026-12-17",
       "piste": "Import en Europe de services grand public japonais/coréens",
       "raison": "Aucun cas concret identifié ce cycle."
+    },
+    {
+      "date": "2026-12-18",
+      "piste": "GPT-6.3 Astra (OpenAI) et nouveaux modèles phares de décembre",
+      "raison": "Annonces non vérifiées sur des sources officielles ; amélioration générale sans activité nouvelle identifiable à ce stade."
+    },
+    {
+      "date": "2026-12-18",
+      "piste": "Gemini Transcribe (Google, 93 langues)",
+      "raison": "Rattachée à NX-0003 (accueil multilingue des conciergeries), pas une opportunité distincte ; prix non confirmé."
+    },
+    {
+      "date": "2026-12-18",
+      "piste": "Montage vidéo IA open source (hyperframes) pour contenus de TPE",
+      "raison": "Marché de la vidéo IA pour petites entreprises déjà très encombré ; pas d'avantage durable."
+    },
+    {
+      "date": "2026-12-18",
+      "piste": "Agents d'attaque open source (Decepticon) et pentest agentique",
+      "raison": "Rattachés à NX-0009 comme levier de coût, pas une opportunité distincte."
     }
   ]
 }
