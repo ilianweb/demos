@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "derniere_mise_a_jour": "2026-12-18",
-  "prochain_id": 11,
+  "derniere_mise_a_jour": "2026-12-19",
+  "prochain_id": 12,
   "budget": {
     "recherches_par_cycle": 12,
     "dossiers_complets_par_cycle": 2,
@@ -57,7 +57,7 @@
       "id": "NX-0003",
       "nom": "Agent vocal IA spécialisé par métier, installé et intégré",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-18",
+      "derniere_actualisation": "2026-12-19",
       "statut": "À consulter",
       "score": 65,
       "potentiel_financier": "élevé",
@@ -78,6 +78,10 @@
         {
           "date": "2026-12-18",
           "evenement": "Actualisation (veille IA) : programmes partenaires en marque blanche confirmés (Newo, serveur MCP et marque blanche, 17/12 ; ElevenLabs, marketplace et 550+ partenaires, nov. 2026). Facilité de lancement 7→8, score 64→65."
+        },
+        {
+          "date": "2026-12-19",
+          "evenement": "Veille IA (non vérifiée) : API voix temps réel plus riches et moins chères (OpenAI GPT-Live-1.2, Meta Muse Realtime Voice 200+ voix, modèles ouverts Qwen4 à bas prix). Coût de revient en baisse pour tous, concurrence comprise : score inchangé."
         }
       ]
     },
@@ -130,10 +134,10 @@
       "id": "NX-0006",
       "nom": "Accompagnement des bailleurs de logements classés F (DPE 2028)",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-18",
+      "derniere_actualisation": "2026-12-19",
       "statut": "En surveillance",
       "score": null,
-      "note": "Nouvelle lecture à l'Assemblée depuis le 15/12/2026, puis Sénat et lecture définitive (adoption plutôt début 2027). Infos contradictoires : la commission a réintroduit l'interdiction progressive avec assouplissement (LCP), mais le ministre aurait proposé de supprimer l'article contesté pour éviter un second rejet (AFP). Règles actuelles (loi Climat et résilience) toujours en vigueur.",
+      "note": "Adopté en nouvelle lecture à l'Assemblée le 16/12/2026 : l'interdiction progressive de louer les passoires est réintroduite, avec des dérogations (« six portes de sortie », notamment pour les propriétaires qui s'engagent à faire des travaux) ; une source (Actu-Environnement) parle au contraire de suppression de l'article. Sénat à partir du 13/01/2027, adoption définitive espérée fin janvier. Rédiger le dossier complet dès le texte définitif.",
       "marche": "France",
       "dossier": null,
       "sources": [
@@ -143,7 +147,9 @@
         "https://www.senat.fr/leg/pjl26-228.html",
         "https://kohenavocats.fr/2026/12/03/relance-logement-echec-commission-mixte-paritaire-suite-projet-loi/",
         "https://selectra.info/energie/actualites/marche/passoires-thermiques-location-deputes-15-decembre",
-        "https://connaissancedesenergies.org/afp/le-projet-de-loi-logement-revient-a-lassemblee-pour-une-nouvelle-lecture-261215"
+        "https://connaissancedesenergies.org/afp/le-projet-de-loi-logement-revient-a-lassemblee-pour-une-nouvelle-lecture-261215",
+        "https://www.les-energies-renouvelables.eu/article/actualites/reglementations/passoires-thermiques-interdiction-louer-derogations-2965/",
+        "https://www.maire-info.com/imprimer2.php?param=31408"
       ],
       "historique": [
         {
@@ -157,6 +163,10 @@
         {
           "date": "2026-12-18",
           "evenement": "Actualisation : nouvelle lecture en cours, sort du calendrier F-2028 toujours incertain"
+        },
+        {
+          "date": "2026-12-19",
+          "evenement": "Changement important : nouvelle lecture adoptée le 16/12, interdiction F-2028 a priori maintenue avec dérogations ; risque de disparition de la demande réduit"
         }
       ]
     },
@@ -233,20 +243,49 @@
       "id": "NX-0010",
       "nom": "Mise en conformité loi Le Meur pour loueurs de meublés de tourisme et conciergeries",
       "decouverte": "2026-12-18",
-      "derniere_actualisation": "2026-12-18",
-      "statut": "Détectée",
-      "score": null,
-      "note": "Enregistrement national des meublés de tourisme (téléservice annoncé au T4 2026 selon Service Public, dates contradictoires ailleurs), critère DPE minimal, pouvoirs renforcés des maires, interdictions possibles en copropriété validées par le Conseil constitutionnel. Lien direct avec les conciergeries du fichier de l'agence. Preuves à compléter : date effective de l'enregistrement, impact réel sur les conciergeries, consentement à payer.",
+      "derniere_actualisation": "2026-12-19",
+      "statut": "À consulter",
+      "score": 62,
       "marche": "France",
-      "dossier": null,
+      "dossier": "dossiers/NX-0010-conformite-le-meur.md",
       "sources": [
         "https://www.service-public.gouv.fr/particuliers/actualites/A18880?lang=fr",
-        "https://www.agn-avocats.fr/blog/immobilier/loi-le-meur-et-meubles-de-tourisme-enregistrement-mai-2026/"
+        "https://www.agn-avocats.fr/blog/immobilier/loi-le-meur-et-meubles-de-tourisme-enregistrement-mai-2026/",
+        "https://questions.assemblee-nationale.fr/q17/17-19818QE.htm",
+        "https://www.pap.fr/actualites/lmnp-2026-la-reforme-fiscale-qui-va-bouleverser-la-location-touristique-non-classee/a29769",
+        "https://www.xerfi.com/blog/Conciergeries-Airbnb-un-marche-en-plein-essor-bouscule-par-la-loi-Le-Meur_2321"
       ],
       "historique": [
         {
           "date": "2026-12-18",
           "evenement": "Détectée ; en file d'attente"
+        },
+        {
+          "date": "2026-12-19",
+          "evenement": "Analysée : dossier complet, score 62 (angle classement + marque blanche conciergeries)"
+        }
+      ],
+      "potentiel_financier": "moyen",
+      "concurrence": "faible à moyenne"
+    },
+    {
+      "id": "NX-0011",
+      "nom": "Assistance vidéo IA de premier niveau pour le SAV (installateurs, fabricants, chauffagistes)",
+      "decouverte": "2026-12-19",
+      "derniere_actualisation": "2026-12-19",
+      "statut": "Détectée",
+      "score": null,
+      "note": "Test veille IA : les API temps réel qui voient la caméra du client (GPT-Live-1.2 selon un digest non vérifié) rendent possible un SAV où l'IA guide le client par vidéo avant de déplacer un technicien. Existant : assistance vidéo avec technicien humain (TeamViewer Assist AR, Salesforce Visual Remote Assistant). Aucun acteur IA-first trouvé en France. Preuves à compléter : vérification des API, demande des installateurs, coût d'un déplacement évité.",
+      "marche": "France",
+      "dossier": null,
+      "sources": [
+        "https://dev.to/magnus_ferm/dev-news-digest-18-dec-2026-1800-266l",
+        "https://www.teamviewer.com/fr/products/tensor/solutions/ar-assistance"
+      ],
+      "historique": [
+        {
+          "date": "2026-12-19",
+          "evenement": "Détectée (veille IA) ; en file d'attente"
         }
       ]
     }
@@ -286,6 +325,26 @@
       "date": "2026-12-18",
       "piste": "Agents d'attaque open source (Decepticon) et pentest agentique",
       "raison": "Rattachés à NX-0009 comme levier de coût, pas une opportunité distincte."
+    },
+    {
+      "date": "2026-12-19",
+      "piste": "Agent IA qui pilote les applications du téléphone (MementoAI Click, Corée)",
+      "raison": "Fonction grand public sans activité de service identifiable en France à ce stade."
+    },
+    {
+      "date": "2026-12-19",
+      "piste": "Gemini Helium, Qwen4 et baisses de prix des modèles légers",
+      "raison": "Baisse de coût générale, pas d'activité nouvelle ; rattachée à NX-0003 comme levier de coût."
+    },
+    {
+      "date": "2026-12-19",
+      "piste": "Open source IA du jour",
+      "raison": "Pas de relevé daté du 18/12 trouvé ; à reprendre au prochain cycle (OSS Insight / GitHub Trending)."
+    },
+    {
+      "date": "2026-12-19",
+      "piste": "Restauration en difficulté (reprise, restructuration de concepts)",
+      "raison": "Secteur en tension (faillites +7 %), mais aucun besoin payable précis identifié ce cycle."
     }
   ]
 }
