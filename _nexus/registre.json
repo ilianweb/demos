@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "derniere_mise_a_jour": "2026-12-19",
+  "derniere_mise_a_jour": "2026-12-20",
   "prochain_id": 12,
   "budget": {
     "recherches_par_cycle": 12,
@@ -195,7 +195,7 @@
       "id": "NX-0008",
       "nom": "Mise en conformité des petites plateformes de mise en relation au précompte des cotisations (2027)",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-18",
+      "derniere_actualisation": "2026-12-20",
       "statut": "Détectée",
       "score": null,
       "note": "Les plateformes de mise en relation devront calculer, prélever et reverser les cotisations de leurs micro-entrepreneurs (généralisation prévue au 01/01/2027, 7-8 plateformes pilotes). Preuves insuffisantes pour un dossier : nombre de plateformes concernées inconnu, pas de documentation technique Urssaf trouvée, généralisation suspendue au vote de la LFSS selon une source. À vérifier : LFSS 2027 votée, doc partenaires Urssaf.",
@@ -214,6 +214,10 @@
         {
           "date": "2026-12-18",
           "evenement": "Vérification : aucune confirmation officielle trouvée ; la généralisation au 01/01/2027 reposerait sur la LFSS 2026 déjà votée (source cabinet). Reste en file d'attente."
+        },
+        {
+          "date": "2026-12-20",
+          "evenement": "Une source (avocat) indique que l'Urssaf confirme l'échéance du 01/01/2027 (décret 2026-488 du 10/06/2026). Généralisation probable ; marché toujours non chiffré. Reste en file d'attente."
         }
       ]
     },
@@ -272,22 +276,28 @@
       "id": "NX-0011",
       "nom": "Assistance vidéo IA de premier niveau pour le SAV (installateurs, fabricants, chauffagistes)",
       "decouverte": "2026-12-19",
-      "derniere_actualisation": "2026-12-19",
-      "statut": "Détectée",
-      "score": null,
-      "note": "Test veille IA : les API temps réel qui voient la caméra du client (GPT-Live-1.2 selon un digest non vérifié) rendent possible un SAV où l'IA guide le client par vidéo avant de déplacer un technicien. Existant : assistance vidéo avec technicien humain (TeamViewer Assist AR, Salesforce Visual Remote Assistant). Aucun acteur IA-first trouvé en France. Preuves à compléter : vérification des API, demande des installateurs, coût d'un déplacement évité.",
+      "derniere_actualisation": "2026-12-20",
+      "statut": "À consulter",
+      "score": 68,
       "marche": "France",
-      "dossier": null,
+      "dossier": "dossiers/NX-0011-sav-video-ia.md",
       "sources": [
-        "https://dev.to/magnus_ferm/dev-news-digest-18-dec-2026-1800-266l",
-        "https://www.teamviewer.com/fr/products/tensor/solutions/ar-assistance"
+        "https://developers.openai.com/api/docs/models/gpt-live-1.2",
+        "https://selectra.info/telecom/actualites/marche/sav-reparation-sans-piece-gestes-avant-panne",
+        "https://selectra.info/energie/actualites/marche/pompe-a-chaleur-panne-entretien-ademe"
       ],
       "historique": [
         {
           "date": "2026-12-19",
           "evenement": "Détectée (veille IA) ; en file d'attente"
+        },
+        {
+          "date": "2026-12-20",
+          "evenement": "Analysée : API vidéo temps réel vérifiée sur la documentation OpenAI (0,07 $/min) ; dossier complet, score 68"
         }
-      ]
+      ],
+      "potentiel_financier": "élevé",
+      "concurrence": "moyenne"
     }
   ],
   "pistes_ecartees": [
@@ -345,6 +355,26 @@
       "date": "2026-12-19",
       "piste": "Restauration en difficulté (reprise, restructuration de concepts)",
       "raison": "Secteur en tension (faillites +7 %), mais aucun besoin payable précis identifié ce cycle."
+    },
+    {
+      "date": "2026-12-20",
+      "piste": "Modèle ouvert Meta Muse Glimmer 1.5 (30 Md de paramètres, tourne sur un ordinateur) : IA locale pour professions soumises au secret",
+      "raison": "Faisable, mais aucune demande documentée ce cycle ; annonce non vérifiée sur source officielle. À réexaminer si un signal de demande apparaît."
+    },
+    {
+      "date": "2026-12-20",
+      "piste": "Emergent (agent vidéo publicitaire pour petites entreprises)",
+      "raison": "Marché de la vidéo IA déjà encombré (voir piste écartée du 18/12)."
+    },
+    {
+      "date": "2026-12-20",
+      "piste": "Nouvelles missions des pharmaciens et infirmiers (tension artérielle, dépistage, accès direct)",
+      "raison": "Missions réservées aux professionnels de santé ; aucun service payant tiers identifié."
+    },
+    {
+      "date": "2026-12-20",
+      "piste": "Open source IA du jour (2e cycle sans relevé daté)",
+      "raison": "Méthode de recherche à changer : interroger OSS Insight ou GitHub Trending par leur nom au prochain cycle."
     }
   ]
 }
