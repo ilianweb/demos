@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "derniere_mise_a_jour": "2026-12-20",
-  "prochain_id": 12,
+  "derniere_mise_a_jour": "2026-12-21",
+  "prochain_id": 13,
   "budget": {
     "recherches_par_cycle": 12,
     "dossiers_complets_par_cycle": 2,
@@ -12,7 +12,7 @@
       "id": "NX-0001",
       "nom": "Visibilité IA locale pour TPE (GEO local)",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-17",
+      "derniere_actualisation": "2026-12-21",
       "statut": "À consulter",
       "score": 73,
       "potentiel_financier": "moyen",
@@ -27,6 +27,10 @@
         {
           "date": "2026-12-17",
           "evenement": "Détectée et analysée (cycle initial)"
+        },
+        {
+          "date": "2026-12-21",
+          "evenement": "Signal (veille IA) : OpenAI recentre ChatGPT sur la découverte de produits, l'achat se finalisant sur le site du marchand ; la visibilité dans les réponses IA reste l'enjeu principal. Score inchangé."
         }
       ]
     },
@@ -247,7 +251,7 @@
       "id": "NX-0010",
       "nom": "Mise en conformité loi Le Meur pour loueurs de meublés de tourisme et conciergeries",
       "decouverte": "2026-12-18",
-      "derniere_actualisation": "2026-12-19",
+      "derniere_actualisation": "2026-12-21",
       "statut": "À consulter",
       "score": 62,
       "marche": "France",
@@ -257,7 +261,8 @@
         "https://www.agn-avocats.fr/blog/immobilier/loi-le-meur-et-meubles-de-tourisme-enregistrement-mai-2026/",
         "https://questions.assemblee-nationale.fr/q17/17-19818QE.htm",
         "https://www.pap.fr/actualites/lmnp-2026-la-reforme-fiscale-qui-va-bouleverser-la-location-touristique-non-classee/a29769",
-        "https://www.xerfi.com/blog/Conciergeries-Airbnb-un-marche-en-plein-essor-bouscule-par-la-loi-Le-Meur_2321"
+        "https://www.xerfi.com/blog/Conciergeries-Airbnb-un-marche-en-plein-essor-bouscule-par-la-loi-Le-Meur_2321",
+        "https://hello.pricelabs.co/fr/blog/numero-enregistrement-meuble-tourisme-obligatoire/"
       ],
       "historique": [
         {
@@ -267,6 +272,10 @@
         {
           "date": "2026-12-19",
           "evenement": "Analysée : dossier complet, score 62 (angle classement + marque blanche conciergeries)"
+        },
+        {
+          "date": "2026-12-21",
+          "evenement": "Téléservice national repoussé au 1er trimestre 2027 (page DGE mise à jour le 26/11/2026, citée par PriceLabs ; bêta ouverte aux communes). Lancement commercial à caler sur cette date ; score inchangé."
         }
       ],
       "potentiel_financier": "moyen",
@@ -298,6 +307,28 @@
       ],
       "potentiel_financier": "élevé",
       "concurrence": "moyenne"
+    },
+    {
+      "id": "NX-0012",
+      "nom": "Reprise de TPE par des « repreneurs-entrepreneurs » : outils et accompagnement inspirés du modèle américain d'acquisition entrepreneuriale",
+      "decouverte": "2026-12-21",
+      "derniere_actualisation": "2026-12-21",
+      "statut": "Détectée",
+      "score": null,
+      "note": "~500 000 entreprises à céder en 10 ans (ministère, Banque de France) ; Bpifrance Le Lab : 370 000 à transmettre d'ici 2030 dont 310 000 TPE, mais seulement ~130 000 effectivement transmises. Plan « Objectif reprises » (avril 2026), rapport Grégoire (oct. 2026, 26 propositions). Aux États-Unis, l'acquisition de petites entreprises par des particuliers est un mouvement structuré (search funds, prêts dédiés, places de marché). À vérifier : offre française existante (CRA, Bourse de la transmission Bpifrance, plateformes privées), angle précis, consentement à payer.",
+      "marche": "France (modèle US)",
+      "dossier": null,
+      "sources": [
+        "https://www.economie.gouv.fr/actualites/objectif-reprises-un-plan-daction-pour-faciliter-la-transmission-reprise-des-entreprises",
+        "https://tpeactu.fr/2026/10/23/transmission-tpe-pme-rapport-olivia-gregoire-26-propositions/",
+        "https://www.economiematin.fr/transmission-pme-500000-cessions-potentielles-observatoire-financement-20261028"
+      ],
+      "historique": [
+        {
+          "date": "2026-12-21",
+          "evenement": "Détectée ; en file d'attente"
+        }
+      ]
     }
   ],
   "pistes_ecartees": [
@@ -375,6 +406,26 @@
       "date": "2026-12-20",
       "piste": "Open source IA du jour (2e cycle sans relevé daté)",
       "raison": "Méthode de recherche à changer : interroger OSS Insight ou GitHub Trending par leur nom au prochain cycle."
+    },
+    {
+      "date": "2026-12-21",
+      "piste": "Rendre les e-commerçants français « achetables » par les agents IA (protocoles UCP/ACP)",
+      "raison": "Paiement dans ChatGPT abandonné par OpenAI en 2026 ; UCP réservé aux États-Unis, sans date pour l'Europe ; WooCommerce prévoit de l'intégrer nativement. À réexaminer à l'annonce d'un lancement européen."
+    },
+    {
+      "date": "2026-12-21",
+      "piste": "DeepSeek V4.1-Flash (agents, usage de l'ordinateur, poids ouverts MIT)",
+      "raison": "Baisse de coût générale des agents, sans activité nouvelle identifiable."
+    },
+    {
+      "date": "2026-12-21",
+      "piste": "Adaptation des logements des seniors (MaPrimeAdapt')",
+      "raison": "~36 700 logements adaptés en 2025, marché existant et occupé par les artisans et les accompagnateurs ; pas d'angle nouveau identifié."
+    },
+    {
+      "date": "2026-12-21",
+      "piste": "GitHub Trending en accès direct",
+      "raison": "Bloqué par l'environnement (accès GitHub limité au dépôt). Utiliser trendshift.io et les relevés tiers via la recherche web."
     }
   ]
 }
