@@ -12,8 +12,8 @@
       "id": "NX-0001",
       "nom": "Visibilité IA locale pour TPE (GEO local)",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-21",
-      "statut": "À consulter",
+      "derniere_actualisation": "2026-12-22",
+      "statut": "Sélectionnée par l'utilisateur",
       "score": 73,
       "potentiel_financier": "moyen",
       "concurrence": "moyenne",
@@ -31,8 +31,13 @@
         {
           "date": "2026-12-21",
           "evenement": "Signal (veille IA) : OpenAI recentre ChatGPT sur la découverte de produits, l'achat se finalisant sur le site du marchand ; la visibilité dans les réponses IA reste l'enjeu principal. Score inchangé."
+        },
+        {
+          "date": "2026-12-22",
+          "evenement": "Sélectionnée par l'utilisateur. Plan d'action et modèle d'audit déménageurs rédigés (plans/NX-0001/). Premier métier : déménageurs (33 dans le fichier de prospects)."
         }
-      ]
+      ],
+      "plan": "plans/NX-0001/"
     },
     {
       "id": "NX-0002",

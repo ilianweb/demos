@@ -10,6 +10,7 @@ branche `claude/affectionate-dirac-jt1p8k`, et il est exclu du site déployé (`
 | `SYSTEM_PROMPT.md` | Identité et règles de NEXUS (prompt maître). |
 | `registre.json` | Registre de toutes les opportunités : id, nom, dates, statut, score, sources, chemin du dossier. Source de vérité. |
 | `dossiers/NX-XXXX-*.md` | Dossiers complets (sections A à H + score détaillé). |
+| `plans/NX-XXXX/` | Plans d'action et outils des opportunités sélectionnées par l'utilisateur. |
 | `rapports/AAAA-MM-JJ.md` | Rapports quotidiens (Espace B). |
 | `profil.md` | Moyens de l'utilisateur, pour adapter les stratégies d'exploitation. |
 | `sources.md` | Sources réellement accessibles et limites. |
