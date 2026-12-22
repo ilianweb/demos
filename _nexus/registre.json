@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "derniere_mise_a_jour": "2026-12-21",
+  "derniere_mise_a_jour": "2026-12-22",
   "prochain_id": 13,
   "budget": {
     "recherches_par_cycle": 12,
@@ -138,7 +138,7 @@
       "id": "NX-0006",
       "nom": "Accompagnement des bailleurs de logements classés F (DPE 2028)",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-19",
+      "derniere_actualisation": "2026-12-22",
       "statut": "En surveillance",
       "score": null,
       "note": "Adopté en nouvelle lecture à l'Assemblée le 16/12/2026 : l'interdiction progressive de louer les passoires est réintroduite, avec des dérogations (« six portes de sortie », notamment pour les propriétaires qui s'engagent à faire des travaux) ; une source (Actu-Environnement) parle au contraire de suppression de l'article. Sénat à partir du 13/01/2027, adoption définitive espérée fin janvier. Rédiger le dossier complet dès le texte définitif.",
@@ -171,6 +171,10 @@
         {
           "date": "2026-12-19",
           "evenement": "Changement important : nouvelle lecture adoptée le 16/12, interdiction F-2028 a priori maintenue avec dérogations ; risque de disparition de la demande réduit"
+        },
+        {
+          "date": "2026-12-22",
+          "evenement": "Vérification : aucun nouvel élément avant l'examen au Sénat (13/01/2027)."
         }
       ]
     },
@@ -310,25 +314,37 @@
     },
     {
       "id": "NX-0012",
-      "nom": "Reprise de TPE par des « repreneurs-entrepreneurs » : outils et accompagnement inspirés du modèle américain d'acquisition entrepreneuriale",
+      "nom": "Préparer les TPE à être vendues : dossier de cession assisté par IA et mise à niveau avant la vente",
       "decouverte": "2026-12-21",
-      "derniere_actualisation": "2026-12-21",
-      "statut": "Détectée",
-      "score": null,
+      "derniere_actualisation": "2026-12-22",
+      "statut": "À consulter",
+      "score": 61,
       "note": "~500 000 entreprises à céder en 10 ans (ministère, Banque de France) ; Bpifrance Le Lab : 370 000 à transmettre d'ici 2030 dont 310 000 TPE, mais seulement ~130 000 effectivement transmises. Plan « Objectif reprises » (avril 2026), rapport Grégoire (oct. 2026, 26 propositions). Aux États-Unis, l'acquisition de petites entreprises par des particuliers est un mouvement structuré (search funds, prêts dédiés, places de marché). À vérifier : offre française existante (CRA, Bourse de la transmission Bpifrance, plateformes privées), angle précis, consentement à payer.",
       "marche": "France (modèle US)",
-      "dossier": null,
+      "dossier": "dossiers/NX-0012-preparation-cession-tpe.md",
       "sources": [
         "https://www.economie.gouv.fr/actualites/objectif-reprises-un-plan-daction-pour-faciliter-la-transmission-reprise-des-entreprises",
         "https://tpeactu.fr/2026/10/23/transmission-tpe-pme-rapport-olivia-gregoire-26-propositions/",
-        "https://www.economiematin.fr/transmission-pme-500000-cessions-potentielles-observatoire-financement-20261028"
+        "https://www.economiematin.fr/transmission-pme-500000-cessions-potentielles-observatoire-financement-20261028",
+        "https://www.artisanat.fr/system/files/medias/file/2026/01/20260109_LB_Transmission_reprise_VF.pdf",
+        "https://bpifrance-creation.fr/encyclopedie/reprendre-entreprise-etapes/trouver-entreprise-a-reprendre/bourses-dopportunites",
+        "https://www.lejournaldesentreprises.com/article/370-000-pme-transmettre-dici-2030-la-course-aux-repreneurs-saccelere-2147327",
+        "https://www.lejournaldesentreprises.com/breve/transmission-dentreprise-le-vrai-defi-dans-les-tpe-cest-de-trouver-le-bon-repreneur-2146873",
+        "https://www.cfnews.net/Acces-libre/Le-search-fund-un-modele-novateur-de-MBI-smid-cap-448080",
+        "https://techcrunch.com/2024/09/12/offdeal-wants-to-help-small-businesses-find-big-exits-with-ai-agents"
       ],
       "historique": [
         {
           "date": "2026-12-21",
           "evenement": "Détectée ; en file d'attente"
+        },
+        {
+          "date": "2026-12-22",
+          "evenement": "Analysée : dossier complet, score 61. Angle retenu : préparation commerciale et numérique avant la vente (la mise en relation est saturée : Bourse Bpifrance, Cession PME, CRA, CCI/CMA). Risque loi Hoguet sur l'intermédiation à vérifier."
         }
-      ]
+      ],
+      "potentiel_financier": "moyen",
+      "concurrence": "moyenne à forte (faible sur la préparation)"
     }
   ],
   "pistes_ecartees": [
@@ -426,6 +442,31 @@
       "date": "2026-12-21",
       "piste": "GitHub Trending en accès direct",
       "raison": "Bloqué par l'environnement (accès GitHub limité au dépôt). Utiliser trendshift.io et les relevés tiers via la recherche web."
+    },
+    {
+      "date": "2026-12-22",
+      "piste": "Annonces des laboratoires IA (semaine du 15 au 22/12)",
+      "raison": "Aucune annonce datée du 22/12 ; sources agrégatrices contradictoires (GPT-6.3 Astra, Helium déjà notés). Rien de nouveau à exploiter."
+    },
+    {
+      "date": "2026-12-22",
+      "piste": "Outils développeurs et plateformes d'agents (décembre 2026)",
+      "raison": "Dernier élément daté : suite bureautique « agent-first » d'AWS (03/12). Pas d'activité nouvelle pour une TPE française."
+    },
+    {
+      "date": "2026-12-22",
+      "piste": "Open source IA en progression (Trendshift, OSS Insight)",
+      "raison": "Classements de décembre non accessibles par la recherche (derniers relevés hebdomadaires : 16-22/11) ; signal : compétences d'agents pour le design d'interface. Rien d'exploitable."
+    },
+    {
+      "date": "2026-12-22",
+      "piste": "Pénurie de main-d'œuvre dans l'artisanat et le BTP",
+      "raison": "Problème connu et structurel, sans chiffre récent ni angle de service nouveau ; déjà couvert indirectement par NX-0011 (moins de déplacements)."
+    },
+    {
+      "date": "2026-12-22",
+      "piste": "Levées de fonds des startups françaises (semaines 49-50)",
+      "raison": "Montants seulement (dont quantique sur silicium) ; aucun secteur nouveau transposable aux moyens de l'utilisateur."
     }
   ]
 }
