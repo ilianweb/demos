@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "derniere_mise_a_jour": "2026-12-22",
-  "prochain_id": 13,
+  "derniere_mise_a_jour": "2026-12-23",
+  "prochain_id": 14,
   "budget": {
     "recherches_par_cycle": 12,
     "dossiers_complets_par_cycle": 2,
@@ -12,16 +12,19 @@
       "id": "NX-0001",
       "nom": "Visibilité IA locale pour TPE (GEO local)",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-22",
+      "derniere_actualisation": "2026-12-23",
       "statut": "Sélectionnée par l'utilisateur",
-      "score": 73,
+      "score": 74,
       "potentiel_financier": "moyen",
       "concurrence": "moyenne",
       "marche": "France (modèle US)",
       "dossier": "dossiers/NX-0001-visibilite-ia-locale.md",
       "sources": [
         "https://www.brightlocal.com/research/local-consumer-review-survey/",
-        "https://digitiz.fr/agences-geo/"
+        "https://digitiz.fr/agences-geo/",
+        "https://www.cbnews.fr/node/104557",
+        "https://siecledigital.fr/2026/05/28/etude-les-francais-se-tournent-massivement-vers-lia-pour-effectuer-leurs-recherches-en-ligne/",
+        "https://lareclame.fr/yext-etude-theriseofaisearcharchetypes-320249"
       ],
       "historique": [
         {
@@ -35,6 +38,10 @@
         {
           "date": "2026-12-22",
           "evenement": "Sélectionnée par l'utilisateur. Plan d'action et modèle d'audit déménageurs rédigés (plans/NX-0001/). Premier métier : déménageurs (33 dans le fichier de prospects)."
+        },
+        {
+          "date": "2026-12-23",
+          "evenement": "Premières données françaises (Havas oct. 2026 : 77 % utilisent l'IA générative ; ~50 % chaque semaine pour chercher ; Yext 2025 [S] : 78 % ont cherché un service à proximité via ChatGPT). Solidité des preuves 2 → 3 ; score 73 → 74."
         }
       ],
       "plan": "plans/NX-0001/"
@@ -43,7 +50,7 @@
       "id": "NX-0002",
       "nom": "Facture électronique clé en main pour TPE et artisans",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-17",
+      "derniere_actualisation": "2026-12-23",
       "statut": "À consulter",
       "score": 68,
       "potentiel_financier": "moyen",
@@ -53,12 +60,18 @@
       "echeance_cle": "2027-09-01",
       "sources": [
         "https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE17744.pdf",
-        "https://www.slate.fr/societe/facturation-electronique-pourquoi-des-milliers-d-entreprises-ne-sont-pas-pretes-pour-la-reforme"
+        "https://www.slate.fr/societe/facturation-electronique-pourquoi-des-milliers-d-entreprises-ne-sont-pas-pretes-pour-la-reforme",
+        "https://tpeactu.fr/2026/12/09/tva-2027-fin-regime-simplifie-declarations-paiement/",
+        "https://www.lyon-metropole.cci.fr/actualite/le-regime-simplifie-tva-quels-changements-au-1er-janvier-2027"
       ],
       "historique": [
         {
           "date": "2026-12-17",
           "evenement": "Détectée et analysée (cycle initial)"
+        },
+        {
+          "date": "2026-12-23",
+          "evenement": "Argument complémentaire : fin du régime simplifié de TVA au 01/01/2027 (CA3 trimestrielle) et nouveau code APE. Piste de pack « conformité 2027 ». Score inchangé."
         }
       ]
     },
@@ -143,7 +156,7 @@
       "id": "NX-0006",
       "nom": "Accompagnement des bailleurs de logements classés F (DPE 2028)",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-22",
+      "derniere_actualisation": "2026-12-23",
       "statut": "En surveillance",
       "score": null,
       "note": "Adopté en nouvelle lecture à l'Assemblée le 16/12/2026 : l'interdiction progressive de louer les passoires est réintroduite, avec des dérogations (« six portes de sortie », notamment pour les propriétaires qui s'engagent à faire des travaux) ; une source (Actu-Environnement) parle au contraire de suppression de l'article. Sénat à partir du 13/01/2027, adoption définitive espérée fin janvier. Rédiger le dossier complet dès le texte définitif.",
@@ -180,6 +193,10 @@
         {
           "date": "2026-12-22",
           "evenement": "Vérification : aucun nouvel élément avant l'examen au Sénat (13/01/2027)."
+        },
+        {
+          "date": "2026-12-23",
+          "evenement": "Vérification : dernier événement = nouvelle lecture à l'AN le 16/12 ; rien de nouveau. Prochaine étape : Sénat, 13/01/2027."
         }
       ]
     },
@@ -208,7 +225,7 @@
       "id": "NX-0008",
       "nom": "Mise en conformité des petites plateformes de mise en relation au précompte des cotisations (2027)",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-20",
+      "derniere_actualisation": "2026-12-23",
       "statut": "Détectée",
       "score": null,
       "note": "Les plateformes de mise en relation devront calculer, prélever et reverser les cotisations de leurs micro-entrepreneurs (généralisation prévue au 01/01/2027, 7-8 plateformes pilotes). Preuves insuffisantes pour un dossier : nombre de plateformes concernées inconnu, pas de documentation technique Urssaf trouvée, généralisation suspendue au vote de la LFSS selon une source. À vérifier : LFSS 2027 votée, doc partenaires Urssaf.",
@@ -217,6 +234,7 @@
       "sources": [
         "https://bpifrance-creation.fr/entrepreneur/actualites/micro-entrepreneurs-prelevement-a-source-plateformes",
         "https://www.weblex.fr/weblex-actualite/operateurs-de-plateforme-la-phase-pilote-du-precompte-se-precise",
+        "https://www.jechange.fr/banques/news/micro-entrepreneurs-plateformes-precompte-cotisations-2027-200-millions",
         "https://www.jechange.fr/banques/news/micro-entrepreneurs-plateformes-precompte-cotisations-2027-200-millions"
       ],
       "historique": [
@@ -231,6 +249,10 @@
         {
           "date": "2026-12-20",
           "evenement": "Une source (avocat) indique que l'Urssaf confirme l'échéance du 01/01/2027 (décret 2026-488 du 10/06/2026). Généralisation probable ; marché toujours non chiffré. Reste en file d'attente."
+        },
+        {
+          "date": "2026-12-23",
+          "evenement": "Échéance du 01/01/2027 présentée comme acquise par plusieurs guides (base : LFSS 2024 art. 6, décret 2026-488), mais une source la dit suspendue au vote de la LFSS 2027 ; texte final non retrouvé. Les grandes plateformes (Uber Eats, Wecasa) sont déjà dans la phase pilote. Reste en file d'attente : vérifier le JO début janvier."
         }
       ]
     },
@@ -294,7 +316,7 @@
       "id": "NX-0011",
       "nom": "Assistance vidéo IA de premier niveau pour le SAV (installateurs, fabricants, chauffagistes)",
       "decouverte": "2026-12-19",
-      "derniere_actualisation": "2026-12-20",
+      "derniere_actualisation": "2026-12-23",
       "statut": "À consulter",
       "score": 68,
       "marche": "France",
@@ -312,6 +334,10 @@
         {
           "date": "2026-12-20",
           "evenement": "Analysée : API vidéo temps réel vérifiée sur la documentation OpenAI (0,07 $/min) ; dossier complet, score 68"
+        },
+        {
+          "date": "2026-12-23",
+          "evenement": "Signal faible : l'annuaire YC (catégorie home services) contient une startup d'« employés IA » pour les réparateurs d'appareils (promotion non confirmée). Score inchangé."
         }
       ],
       "potentiel_financier": "élevé",
@@ -350,6 +376,31 @@
       ],
       "potentiel_financier": "moyen",
       "concurrence": "moyenne à forte (faible sur la préparation)"
+    },
+    {
+      "id": "NX-0013",
+      "nom": "Mise en conformité des PME à la nouvelle filière REP des emballages professionnels (01/01/2027)",
+      "decouverte": "2026-12-23",
+      "derniere_actualisation": "2026-12-23",
+      "statut": "Détectée",
+      "score": null,
+      "note": "Démarrage opérationnel reporté au 01/01/2027 ; 3 éco-organismes agréés (Twiice/Valobat, Citeo Pro/Ecomaison, Léko Pro). Les « producteurs » (fabricants, importateurs, distributeurs qui mettent sur le marché des emballages pro) doivent adhérer et déclarer ; exemption annoncée pour les micro-entreprises qui achètent leurs emballages en France (à vérifier). Ambiguïté de date relevée par un cabinet d'avocats. À vérifier : nombre d'entreprises concernées, outils des éco-organismes, consultants déjà présents.",
+      "marche": "France",
+      "dossier": null,
+      "potentiel_financier": null,
+      "concurrence": null,
+      "sources": [
+        "https://www.banquedesterritoires.fr/emballages-professionnels-le-demarrage-de-la-filiere-rep-officiellement-reporte-au-1er-janvier-2027",
+        "https://www.ffbatiment.fr/actualites-batiment/actualite/rep-emballages-professionnels-report-1er-janvier-2027",
+        "https://www.ecologie.gouv.fr/emballages-professionnels",
+        "https://projetcelsius.com/blog/rep-emballages-professionnels-2027/"
+      ],
+      "historique": [
+        {
+          "date": "2026-12-23",
+          "evenement": "Détectée ; en file d'attente"
+        }
+      ]
     }
   ],
   "pistes_ecartees": [
@@ -472,6 +523,26 @@
       "date": "2026-12-22",
       "piste": "Levées de fonds des startups françaises (semaines 49-50)",
       "raison": "Montants seulement (dont quantique sur silicium) ; aucun secteur nouveau transposable aux moyens de l'utilisateur."
+    },
+    {
+      "date": "2026-12-23",
+      "piste": "Mistral 5 Flash et Nano (poids ouverts, 17/12, avec Nvidia ; noms à confirmer)",
+      "raison": "Modèles européens moins chers à héberger, mais aucune activité nouvelle : l'intégration de Mistral pour clients sensibles existe déjà."
+    },
+    {
+      "date": "2026-12-23",
+      "piste": "Ling 3.2 Flash (inclusionAI), DR Tulu 2 (agent de recherche ouvert, Ai2)",
+      "raison": "Source unique traduite automatiquement ; pas d'usage TPE identifiable."
+    },
+    {
+      "date": "2026-12-23",
+      "piste": "Place de marché d'applications ChatGPT (entreprises, sept. 2026)",
+      "raison": "Pas d'annonce nouvelle en décembre ; monétisation limitée aux liens sortants. Pertinent seulement en complément de NX-0001."
+    },
+    {
+      "date": "2026-12-23",
+      "piste": "Fin du régime simplifié de TVA (01/01/2027) comme opportunité autonome",
+      "raison": "Occupée par les experts-comptables et les logiciels (Indy, Abby, Tiime) ; rattachée à NX-0002 comme argument."
     }
   ]
 }

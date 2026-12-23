@@ -1,8 +1,8 @@
 # NX-0001 · Visibilité IA locale pour TPE (« GEO local »)
 
-- Découverte : 17/12/2026 · Dernière actualisation : 17/12/2026
-- Statut : À consulter
-- **Score NEXUS : 73/100 — très intéressante**
+- Découverte : 17/12/2026 · Dernière actualisation : 23/12/2026
+- Statut : Sélectionnée par l'utilisateur (22/12/2026) · plan : `plans/NX-0001/`
+- **Score NEXUS : 74/100 — très intéressante** (73 → 74 le 23/12)
 - Domaines : A (IA), B (nouveau comportement d'achat), J (agences SEO classiques mal positionnées)
 - Marché : France (modèle observé aux États-Unis)
 
@@ -107,8 +107,18 @@ Taux de résiliation supposé : 3–5 %/mois. À valider sur les 10 premiers cli
 | Potentiel de rentabilité | 11/15 | Récurrent, forte marge brute, mais petit ticket. |
 | Précocité | 11/15 | Thème déjà médiatisé, segment TPE encore vierge. |
 | Facilité de lancement | 8/10 | Peu de capital, compétences déjà présentes. |
-| Solidité des preuves | 2/5 | Données surtout US et souvent issues de vendeurs. |
-| **Total** | **73/100** | |
+| Solidité des preuves | 3/5 | Données US + premières données françaises (usage général de l'IA, Havas 2026 ; recherche locale, Yext 2025 [S]). |
+| **Total** | **74/100** | |
+
+## Actualisation du 23/12/2026
+
+Premières données françaises (la principale faiblesse du dossier était l'absence de chiffres pour la France) :
+- [V] 77 % des Français déclarent utiliser l'IA générative en octobre 2026, contre 59 % en avril 2025 (étude Havas Market, relayée par [CB News](https://www.cbnews.fr/node/104557)).
+- [V] Environ 50 % l'utilisent chaque semaine pour leurs recherches, mais 85 % utilisent encore un moteur classique chaque jour ([Siècle Digital, mai 2026](https://siecledigital.fr/2026/05/28/etude-les-francais-se-tournent-massivement-vers-lia-pour-effectuer-leurs-recherches-en-ligne/) ; [YouGov 2026](https://yougov.com/fr-fr/reports/55111-fr-websearch-ai-report-2026)).
+- [S] 78 % des Français interrogés auraient déjà utilisé ChatGPT pour trouver un produit ou un service à proximité (étude Yext, mars-avril 2025, [La Réclame](https://lareclame.fr/yext-etude-theriseofaisearcharchetypes-320249)). Yext vend des outils de présence locale : chiffre à prendre comme un indice.
+- [V] 81 % des Français pensent que les IA diffusent parfois de fausses informations ([Que Choisir](https://quechoisir.org/actualite-intelligence-artificielle-les-francais-l-adoptent-sans-vraiment-lui-faire-confiance-n179832/)) : cela renforce l'intérêt de vérifier ce que les IA disent de l'entreprise (questions 18 à 20 de l'audit).
+
+Aucun sondage 2026 ne porte précisément sur la recherche d'artisans par l'IA en France. Solidité des preuves : 2 → 3. Score : 73 → 74.
 
 ## Sources
 

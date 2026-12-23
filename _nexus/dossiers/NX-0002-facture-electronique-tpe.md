@@ -1,6 +1,6 @@
 # NX-0002 · Mise en place « clé en main » de la facture électronique pour TPE et artisans
 
-- Découverte : 17/12/2026 · Dernière actualisation : 17/12/2026
+- Découverte : 17/12/2026 · Dernière actualisation : 23/12/2026
 - Statut : À consulter
 - **Score NEXUS : 68/100 — à surveiller (haut de fourchette)**
 - Domaines : F (réglementation), G (artisanat, BTP, commerce), J (accompagnement actuel insuffisant)
@@ -108,6 +108,15 @@ Revenus récurrents après 2027 : faibles sauf commissions plateforme ou offre l
 | Facilité de lancement | 9/10 | Quasiment aucun capital. |
 | Solidité des preuves | 3/5 | Sources officielles et parlementaires, chiffres d'adoption en partie privés. |
 | **Total** | **68/100** | |
+
+## Actualisation du 23/12/2026
+
+Deuxième argument de vente pour le même client, à la même période :
+- [V] **Fin du régime simplifié de TVA au 1er janvier 2027** : les entreprises concernées passent à une déclaration CA3 trimestrielle (mensuelle au-delà de 1 M€ de chiffre d'affaires), à la place des deux acomptes et de la déclaration annuelle ([CCI Lyon](https://www.lyon-metropole.cci.fr/actualite/le-regime-simplifie-tva-quels-changements-au-1er-janvier-2027) ; [TPE Actu, 09/12/2026](https://tpeactu.fr/2026/12/09/tva-2027-fin-regime-simplifie-declarations-paiement/)).
+- [V] Nouveau code APE (nomenclature NAF 2025) attribué à toutes les entreprises au 1er janvier 2027 ([info.gouv.fr](https://www.info.gouv.fr/actualite/entreprises-un-nouveau-code-ape)).
+- [H] Un pack « conformité 2027 » (facture électronique + rythme TVA trimestriel + mentions de facture à jour) se vend mieux qu'une facture électronique seule. Il faut s'appuyer sur l'expert-comptable du client pour la TVA, sans faire de tenue comptable.
+
+Score inchangé (68) : l'argument est réel, mais la concurrence des logiciels et des cabinets comptables reste la même.
 
 ## Sources
 
