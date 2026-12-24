@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "derniere_mise_a_jour": "2026-12-23",
+  "derniere_mise_a_jour": "2026-12-24",
   "prochain_id": 14,
   "budget": {
     "recherches_par_cycle": 12,
@@ -156,7 +156,7 @@
       "id": "NX-0006",
       "nom": "Accompagnement des bailleurs de logements classés F (DPE 2028)",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-23",
+      "derniere_actualisation": "2026-12-24",
       "statut": "En surveillance",
       "score": null,
       "note": "Adopté en nouvelle lecture à l'Assemblée le 16/12/2026 : l'interdiction progressive de louer les passoires est réintroduite, avec des dérogations (« six portes de sortie », notamment pour les propriétaires qui s'engagent à faire des travaux) ; une source (Actu-Environnement) parle au contraire de suppression de l'article. Sénat à partir du 13/01/2027, adoption définitive espérée fin janvier. Rédiger le dossier complet dès le texte définitif.",
@@ -197,6 +197,10 @@
         {
           "date": "2026-12-23",
           "evenement": "Vérification : dernier événement = nouvelle lecture à l'AN le 16/12 ; rien de nouveau. Prochaine étape : Sénat, 13/01/2027."
+        },
+        {
+          "date": "2026-12-24",
+          "evenement": "Pas de nouvelle recherche dédiée : aucun événement attendu avant le Sénat (13/01/2027)."
         }
       ]
     },
@@ -204,7 +208,7 @@
       "id": "NX-0007",
       "nom": "Services autour des drones et de la défense duale en Europe",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-17",
+      "derniere_actualisation": "2026-12-24",
       "statut": "Détectée",
       "score": null,
       "note": "Signal : industrie/hardware à ~23-25 % des derniers batchs YC, défense et drones autonomes en forte hausse (analyses tierces). Capitalistique. Analyse complète en file d'attente.",
@@ -212,12 +216,18 @@
       "dossier": null,
       "sources": [
         "https://cambrian.jafar.com/",
-        "https://truewick.app/blog/what-y-combinator-funds-2026"
+        "https://truewick.app/blog/what-y-combinator-funds-2026",
+        "https://www.boursorama.com/bourse/actualites-amp/en-france-les-partenariats-entre-groupes-automobiles-et-dronistes-se-multiplient-c716b5526f7b062647a7d1f948408c62",
+        "https://www.senat.fr/rap/r25-861/r25-861-syn.pdf"
       ],
       "historique": [
         {
           "date": "2026-12-17",
           "evenement": "Détectée ; en file d'attente d'analyse"
+        },
+        {
+          "date": "2026-12-24",
+          "evenement": "Éléments : au moins 6 partenariats défense-automobile en 2026 (Reuters via Boursorama) ; le Sénat souligne le défi de la formation des télépilotes ; appels d'offres DGA avec lots de formation et de maintenance. Angle pour une petite structure encore à trouver ; loin des moyens actuels de l'utilisateur. Reste en file d'attente."
         }
       ]
     },
@@ -225,7 +235,7 @@
       "id": "NX-0008",
       "nom": "Mise en conformité des petites plateformes de mise en relation au précompte des cotisations (2027)",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-23",
+      "derniere_actualisation": "2026-12-24",
       "statut": "Détectée",
       "score": null,
       "note": "Les plateformes de mise en relation devront calculer, prélever et reverser les cotisations de leurs micro-entrepreneurs (généralisation prévue au 01/01/2027, 7-8 plateformes pilotes). Preuves insuffisantes pour un dossier : nombre de plateformes concernées inconnu, pas de documentation technique Urssaf trouvée, généralisation suspendue au vote de la LFSS selon une source. À vérifier : LFSS 2027 votée, doc partenaires Urssaf.",
@@ -253,6 +263,10 @@
         {
           "date": "2026-12-23",
           "evenement": "Échéance du 01/01/2027 présentée comme acquise par plusieurs guides (base : LFSS 2024 art. 6, décret 2026-488), mais une source la dit suspendue au vote de la LFSS 2027 ; texte final non retrouvé. Les grandes plateformes (Uber Eats, Wecasa) sont déjà dans la phase pilote. Reste en file d'attente : vérifier le JO début janvier."
+        },
+        {
+          "date": "2026-12-24",
+          "evenement": "LFSS 2027 : procédure au stade de la nouvelle lecture / CMP selon le Sénat ; aucune promulgation trouvée au 24/12. Vérifier le JO début janvier."
         }
       ]
     },
@@ -316,7 +330,7 @@
       "id": "NX-0011",
       "nom": "Assistance vidéo IA de premier niveau pour le SAV (installateurs, fabricants, chauffagistes)",
       "decouverte": "2026-12-19",
-      "derniere_actualisation": "2026-12-23",
+      "derniere_actualisation": "2026-12-24",
       "statut": "À consulter",
       "score": 68,
       "marche": "France",
@@ -324,7 +338,8 @@
       "sources": [
         "https://developers.openai.com/api/docs/models/gpt-live-1.2",
         "https://selectra.info/telecom/actualites/marche/sav-reparation-sans-piece-gestes-avant-panne",
-        "https://selectra.info/energie/actualites/marche/pompe-a-chaleur-panne-entretien-ademe"
+        "https://selectra.info/energie/actualites/marche/pompe-a-chaleur-panne-entretien-ademe",
+        "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes"
       ],
       "historique": [
         {
@@ -338,6 +353,10 @@
         {
           "date": "2026-12-23",
           "evenement": "Signal faible : l'annuaire YC (catégorie home services) contient une startup d'« employés IA » pour les réparateurs d'appareils (promotion non confirmée). Score inchangé."
+        },
+        {
+          "date": "2026-12-24",
+          "evenement": "Veille IA : Google liste Gemini Live 1 (conversations audio et vidéo en temps réel) dans ses notes de version (16/12). Deuxième fournisseur de vidéo en direct par API après OpenAI : moins de dépendance à un seul fournisseur, prix à comparer. Score inchangé."
         }
       ],
       "potentiel_financier": "élevé",
@@ -381,24 +400,31 @@
       "id": "NX-0013",
       "nom": "Mise en conformité des PME à la nouvelle filière REP des emballages professionnels (01/01/2027)",
       "decouverte": "2026-12-23",
-      "derniere_actualisation": "2026-12-23",
-      "statut": "Détectée",
-      "score": null,
+      "derniere_actualisation": "2026-12-24",
+      "statut": "À consulter",
+      "score": 58,
       "note": "Démarrage opérationnel reporté au 01/01/2027 ; 3 éco-organismes agréés (Twiice/Valobat, Citeo Pro/Ecomaison, Léko Pro). Les « producteurs » (fabricants, importateurs, distributeurs qui mettent sur le marché des emballages pro) doivent adhérer et déclarer ; exemption annoncée pour les micro-entreprises qui achètent leurs emballages en France (à vérifier). Ambiguïté de date relevée par un cabinet d'avocats. À vérifier : nombre d'entreprises concernées, outils des éco-organismes, consultants déjà présents.",
       "marche": "France",
-      "dossier": null,
-      "potentiel_financier": null,
-      "concurrence": null,
+      "dossier": "dossiers/NX-0013-rep-emballages-pro.md",
+      "potentiel_financier": "moyen",
+      "concurrence": "moyenne",
       "sources": [
         "https://www.banquedesterritoires.fr/emballages-professionnels-le-demarrage-de-la-filiere-rep-officiellement-reporte-au-1er-janvier-2027",
         "https://www.ffbatiment.fr/actualites-batiment/actualite/rep-emballages-professionnels-report-1er-janvier-2027",
         "https://www.ecologie.gouv.fr/emballages-professionnels",
-        "https://projetcelsius.com/blog/rep-emballages-professionnels-2027/"
+        "https://projetcelsius.com/blog/rep-emballages-professionnels-2027/",
+        "https://www.ecologie.gouv.fr/presse/filiere-rep-emballages-professionnels-mathieu-lefevre-annonce-mise-oeuvre-operationnelle",
+        "https://projetcelsius.com/blog/rep-emballages-professionnels-comment-se-faire-accompagner/",
+        "https://kohenavocats.fr/2026/08/18/rep-emballages-professionnels-report-1er-janvier-2027-obligation-adherer/"
       ],
       "historique": [
         {
           "date": "2026-12-23",
           "evenement": "Détectée ; en file d'attente"
+        },
+        {
+          "date": "2026-12-24",
+          "evenement": "Analysée : dossier complet, score 58. Angle : inventaire des emballages + adhésion + déclaration pour PME. Taille du marché non chiffrée ; conseils spécialisés déjà en place ; faible adéquation avec le profil actuel."
         }
       ]
     }
@@ -543,6 +569,31 @@
       "date": "2026-12-23",
       "piste": "Fin du régime simplifié de TVA (01/01/2027) comme opportunité autonome",
       "raison": "Occupée par les experts-comptables et les logiciels (Indy, Abby, Tiime) ; rattachée à NX-0002 comme argument."
+    },
+    {
+      "date": "2026-12-24",
+      "piste": "Gemini Decisions API, Gemini 4 Live, Muse Ember 1.1 via API compatible OpenAI (notes de version Google, décembre)",
+      "raison": "Pas d'activité nouvelle pour une TPE française ; Gemini Live rattaché à NX-0011 comme fournisseur alternatif."
+    },
+    {
+      "date": "2026-12-24",
+      "piste": "Nouveaux standards téléphoniques IA pour petites entreprises (800.com, AutomateNexus, RingCentral…)",
+      "raison": "Marché américain très encombré ; confirme la forte concurrence notée dans NX-0003, sans nouveauté de décembre."
+    },
+    {
+      "date": "2026-12-24",
+      "piste": "Open source IA (3e cycle sans classement de décembre)",
+      "raison": "Derniers relevés datés : novembre 2026. Rien d'exploitable."
+    },
+    {
+      "date": "2026-12-24",
+      "piste": "Ombrières photovoltaïques obligatoires sur les parkings (loi APER)",
+      "raison": "Concerne les grands parkings (>1 500 m²), marché tenu par les énergéticiens et installateurs ; reports conditionnés à des contrats déjà signés."
+    },
+    {
+      "date": "2026-12-24",
+      "piste": "Tendances des petites entreprises de services aux États-Unis en 2026",
+      "raison": "Secteurs déjà connus (rénovation, animaux, ménage, bien-être) ; aucun service nouveau transposable."
     }
   ]
 }
