@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "derniere_mise_a_jour": "2026-12-24",
+  "derniere_mise_a_jour": "2026-12-25",
   "prochain_id": 14,
   "budget": {
     "recherches_par_cycle": 12,
@@ -79,7 +79,7 @@
       "id": "NX-0003",
       "nom": "Agent vocal IA spécialisé par métier, installé et intégré",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-19",
+      "derniere_actualisation": "2026-12-25",
       "statut": "À consulter",
       "score": 65,
       "potentiel_financier": "élevé",
@@ -104,6 +104,10 @@
         {
           "date": "2026-12-19",
           "evenement": "Veille IA (non vérifiée) : API voix temps réel plus riches et moins chères (OpenAI GPT-Live-1.2, Meta Muse Realtime Voice 200+ voix, modèles ouverts Qwen4 à bas prix). Coût de revient en baisse pour tous, concurrence comprise : score inchangé."
+        },
+        {
+          "date": "2026-12-25",
+          "evenement": "Veille IA : modèles de synthèse vocale ouverts couvrant le français (NVIDIA MagpieTTS 357M, OmniVoice sous Apache 2.0). Coût de la voix encore réduit en auto-hébergement, mais ce n'est pas le frein principal (intégration, vente). Score inchangé."
         }
       ]
     },
@@ -111,7 +115,7 @@
       "id": "NX-0004",
       "nom": "Conformité accessibilité des sites e-commerce de PME",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-17",
+      "derniere_actualisation": "2026-12-25",
       "statut": "À consulter",
       "score": 62,
       "potentiel_financier": "moyen",
@@ -120,12 +124,17 @@
       "dossier": "dossiers/NX-0004-accessibilite-ecommerce.md",
       "sources": [
         "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/professionnels-vos-produits-et-services-doivent-etre-conformes-la-directive-accessibilite",
-        "https://cm.twobirds.com/en/insights/2026/france/accessibilit-numrique--ce-qui-change-pour-les-sites-e-commerce-depuis-juin-2025"
+        "https://cm.twobirds.com/en/insights/2026/france/accessibilit-numrique--ce-qui-change-pour-les-sites-e-commerce-depuis-juin-2025",
+        "https://www.deque.com/fr/blog/frances-major-court-decision-supporting-digital-accessibility-under-the-eaa/"
       ],
       "historique": [
         {
           "date": "2026-12-17",
           "evenement": "Détectée et analysée (cycle initial)"
+        },
+        {
+          "date": "2026-12-25",
+          "evenement": "Vérification : centaine de contrôles DGCCRF en 2026 et décret 2026-883 déjà pris en compte. Nouveau : un éditeur d'outils (Deque [S]) cite une décision du tribunal de Lille contre Auchan E-Commerce (« un site doit être totalement accessible ») ; à vérifier, possible deuxième décision après Carrefour. Amende : contravention de 5e classe, jusqu'à 7 500 € par infraction selon une fiche Arcom. Score inchangé (62) en attendant confirmation."
         }
       ]
     },
@@ -156,7 +165,7 @@
       "id": "NX-0006",
       "nom": "Accompagnement des bailleurs de logements classés F (DPE 2028)",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-24",
+      "derniere_actualisation": "2026-12-25",
       "statut": "En surveillance",
       "score": null,
       "note": "Adopté en nouvelle lecture à l'Assemblée le 16/12/2026 : l'interdiction progressive de louer les passoires est réintroduite, avec des dérogations (« six portes de sortie », notamment pour les propriétaires qui s'engagent à faire des travaux) ; une source (Actu-Environnement) parle au contraire de suppression de l'article. Sénat à partir du 13/01/2027, adoption définitive espérée fin janvier. Rédiger le dossier complet dès le texte définitif.",
@@ -201,6 +210,10 @@
         {
           "date": "2026-12-24",
           "evenement": "Pas de nouvelle recherche dédiée : aucun événement attendu avant le Sénat (13/01/2027)."
+        },
+        {
+          "date": "2026-12-25",
+          "evenement": "Pas de recherche dédiée : aucun événement attendu avant le Sénat (13/01/2027)."
         }
       ]
     },
@@ -235,7 +248,7 @@
       "id": "NX-0008",
       "nom": "Mise en conformité des petites plateformes de mise en relation au précompte des cotisations (2027)",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-24",
+      "derniere_actualisation": "2026-12-25",
       "statut": "Détectée",
       "score": null,
       "note": "Les plateformes de mise en relation devront calculer, prélever et reverser les cotisations de leurs micro-entrepreneurs (généralisation prévue au 01/01/2027, 7-8 plateformes pilotes). Preuves insuffisantes pour un dossier : nombre de plateformes concernées inconnu, pas de documentation technique Urssaf trouvée, généralisation suspendue au vote de la LFSS selon une source. À vérifier : LFSS 2027 votée, doc partenaires Urssaf.",
@@ -267,6 +280,10 @@
         {
           "date": "2026-12-24",
           "evenement": "LFSS 2027 : procédure au stade de la nouvelle lecture / CMP selon le Sénat ; aucune promulgation trouvée au 24/12. Vérifier le JO début janvier."
+        },
+        {
+          "date": "2026-12-25",
+          "evenement": "Pas de nouvel élément (période de fêtes) ; vérification du JO prévue début janvier."
         }
       ]
     },
@@ -594,6 +611,36 @@
       "date": "2026-12-24",
       "piste": "Tendances des petites entreprises de services aux États-Unis en 2026",
       "raison": "Secteurs déjà connus (rénovation, animaux, ménage, bien-être) ; aucun service nouveau transposable."
+    },
+    {
+      "date": "2026-12-25",
+      "piste": "Nouveaux modèles phares des laboratoires (11-21/12 : OpenAI, Anthropic, Google)",
+      "raison": "Amélioration générale des modèles, sans activité nouvelle ou 10 fois moins chère identifiable pour une TPE française."
+    },
+    {
+      "date": "2026-12-25",
+      "piste": "OpenAI Agents API / Agents SDK (agents dans le cloud, exécution en environnement isolé)",
+      "raison": "Annonces d'avril et septembre 2026, rien de nouveau en décembre ; outil de construction, pas une activité nouvelle."
+    },
+    {
+      "date": "2026-12-25",
+      "piste": "Synthèse vocale ouverte multilingue (MagpieTTS, OmniVoice, Phonon)",
+      "raison": "Baisse de coût de la voix déjà acquise ; rattachée à NX-0003 comme note."
+    },
+    {
+      "date": "2026-12-25",
+      "piste": "Défaillances d'entreprises (71 153 sur 12 mois à fin octobre 2026, +4,5 %)",
+      "raison": "Niveau élevé mais stable ; 92 % de microentreprises ; aucun service nouveau identifié (cf. piste restauration écartée le 19/12)."
+    },
+    {
+      "date": "2026-12-25",
+      "piste": "Accompagnement des revendeurs Vinted / Leboncoin face aux déclarations DAC7 (données 2026 transmises avant le 31/01/2027)",
+      "raison": "Outils déjà présents (Margeo, logiciels de micro-entreprise) ; la plupart des vendeurs ne sont pas imposables. À réexaminer si le seuil change."
+    },
+    {
+      "date": "2026-12-25",
+      "piste": "Services à la personne : avance de crédit d'impôt et avance immédiate (CMG reporté au 01/09/2027)",
+      "raison": "Changements de calendrier gérés par l'Urssaf et les impôts ; pas de service tiers à créer."
     }
   ]
 }
