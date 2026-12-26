@@ -1,8 +1,8 @@
 # NX-0004 · Mise en conformité accessibilité des sites e-commerce de PME
 
-- Découverte : 17/12/2026 · Dernière actualisation : 17/12/2026
+- Découverte : 17/12/2026 · Dernière actualisation : 26/12/2026
 - Statut : À consulter
-- **Score NEXUS : 62/100 — à surveiller**
+- **Score NEXUS : 61/100 — à surveiller** (62 → 61 le 26/12)
 - Domaines : F (réglementation UE), J (sites existants non conformes)
 - Marché : France (et UE)
 
@@ -90,13 +90,23 @@ Scénarios annuels : 8 clients → ~28 k€ ; 25 clients → ~85 k€ (~55 k€ 
 | Critère | Note | Justification |
 |---|---|---|
 | Potentiel du marché | 12/20 | Cible réduite par l'exemption micro-entreprises. |
-| Croissance de la demande | 13/20 | Contrôles et jurisprudence, mais application lente. |
+| Croissance de la demande | 12/20 | Contrôles DGCCRF, mais jurisprudence divisée (Lille contre, Caen pour ; appel à Douai). |
 | Faible concurrence | 9/15 | Spécialistes peu tournés vers la PME e-commerce ; overlays en embuscade. |
 | Potentiel de rentabilité | 10/15 | Bon ticket moyen, récurrence modérée. |
 | Précocité | 10/15 | Obligation connue des grands, encore ignorée des PME [H]. |
 | Facilité de lancement | 5/10 | Expertise à acquérir. |
 | Solidité des preuves | 3/5 | Sources officielles (DGCCRF) et décision de justice. |
-| **Total** | **62/100** | |
+| **Total** | **61/100** | |
+
+## Actualisation du 26/12/2026 (correction)
+
+Les décisions de justice vont dans des sens opposés :
+- [V] **Lille, 5 mai 2026 (référé, RG 25/01796)** : les associations ApiDV et Droit Pluriel ont été **déboutées** face à Auchan E-Commerce France. Le juge a pourtant constaté que le site n'était pas conforme. Il a appliqué le seuil de 250 M€ de chiffre d'affaires de la loi de 2005 plutôt que le Code de la consommation. Appel en cours devant la cour d'appel de Douai ([Village de la Justice](https://www.village-justice.com/articles/urgent-decision-lille-mai-2026-apidv-droit-pluriel-auchan-commerce,57342.html) ; [Handicap.fr](https://informations.handicap.fr/a-accessibilite-auchan-gagne-face-a-des-associations-39107.php)).
+- [V] **Caen, 4 juin 2026** : Carrefour France a été condamné à rendre ses services en ligne entièrement accessibles ([Handicap.fr](https://informations.handicap.fr/a-accessibilite-web-carrefour-condamne-par-la-justice-39309.php)).
+- **Conséquence pour les PME** : si la cour de Douai confirme le raisonnement de Lille, les actions des associations contre les sites de moins de 250 M€ de chiffre d'affaires perdent leur base. Il resterait alors surtout les contrôles de la DGCCRF (une centaine en 2026) et les amendes de 5e classe. La peur du procès, l'argument de vente principal auprès des PME, est donc plus faible qu'estimé.
+- Le rapport du 25/12 présentait la décision de Lille comme favorable à l'accessibilité, d'après un éditeur d'outils : c'était inexact, c'est corrigé ici.
+
+Croissance de la demande : 13 → 12. Score : 62 → 61. À revoir après la décision de Douai.
 
 ## Sources
 

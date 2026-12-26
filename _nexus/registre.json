@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "derniere_mise_a_jour": "2026-12-25",
-  "prochain_id": 14,
+  "derniere_mise_a_jour": "2026-12-26",
+  "prochain_id": 15,
   "budget": {
     "recherches_par_cycle": 12,
     "dossiers_complets_par_cycle": 2,
@@ -12,7 +12,7 @@
       "id": "NX-0001",
       "nom": "Visibilité IA locale pour TPE (GEO local)",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-23",
+      "derniere_actualisation": "2026-12-26",
       "statut": "Sélectionnée par l'utilisateur",
       "score": 74,
       "potentiel_financier": "moyen",
@@ -24,7 +24,9 @@
         "https://digitiz.fr/agences-geo/",
         "https://www.cbnews.fr/node/104557",
         "https://siecledigital.fr/2026/05/28/etude-les-francais-se-tournent-massivement-vers-lia-pour-effectuer-leurs-recherches-en-ligne/",
-        "https://lareclame.fr/yext-etude-theriseofaisearcharchetypes-320249"
+        "https://lareclame.fr/yext-etude-theriseofaisearcharchetypes-320249",
+        "https://www.searchenginejournal.com/google-is-adding-business-profile-tools-to-the-gemini-app/578824/",
+        "https://ppc.land/google-business-profile-is-now-a-data-layer-that-feeds-ai-maps-and-search/"
       ],
       "historique": [
         {
@@ -42,6 +44,10 @@
         {
           "date": "2026-12-23",
           "evenement": "Premières données françaises (Havas oct. 2026 : 77 % utilisent l'IA générative ; ~50 % chaque semaine pour chercher ; Yext 2025 [S] : 78 % ont cherché un service à proximité via ChatGPT). Solidité des preuves 2 → 3 ; score 73 → 74."
+        },
+        {
+          "date": "2026-12-26",
+          "evenement": "Gemini gère la fiche Google (depuis juin 2026) et Ask Maps fait de la fiche la principale source des réponses IA locales. Confirme le cœur de l'offre, mais une partie de la gestion devient gratuite : l'offre doit reposer sur la mesure dans les autres IA, le contenu et le suivi. Score inchangé."
         }
       ],
       "plan": "plans/NX-0001/"
@@ -79,7 +85,7 @@
       "id": "NX-0003",
       "nom": "Agent vocal IA spécialisé par métier, installé et intégré",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-25",
+      "derniere_actualisation": "2026-12-26",
       "statut": "À consulter",
       "score": 65,
       "potentiel_financier": "élevé",
@@ -108,6 +114,10 @@
         {
           "date": "2026-12-25",
           "evenement": "Veille IA : modèles de synthèse vocale ouverts couvrant le français (NVIDIA MagpieTTS 357M, OmniVoice sous Apache 2.0). Coût de la voix encore réduit en auto-hébergement, mais ce n'est pas le frein principal (intégration, vente). Score inchangé."
+        },
+        {
+          "date": "2026-12-26",
+          "evenement": "Signal : forts financements américains d'« employés IA » pour artisans (réservation, appels, back-office : Probook, Netic, Drillbit, Cactus). Confirme la catégorie ; voir NX-0014. Score inchangé."
         }
       ]
     },
@@ -115,9 +125,9 @@
       "id": "NX-0004",
       "nom": "Conformité accessibilité des sites e-commerce de PME",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-25",
+      "derniere_actualisation": "2026-12-26",
       "statut": "À consulter",
-      "score": 62,
+      "score": 61,
       "potentiel_financier": "moyen",
       "concurrence": "moyenne",
       "marche": "France / UE",
@@ -125,7 +135,10 @@
       "sources": [
         "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/professionnels-vos-produits-et-services-doivent-etre-conformes-la-directive-accessibilite",
         "https://cm.twobirds.com/en/insights/2026/france/accessibilit-numrique--ce-qui-change-pour-les-sites-e-commerce-depuis-juin-2025",
-        "https://www.deque.com/fr/blog/frances-major-court-decision-supporting-digital-accessibility-under-the-eaa/"
+        "https://www.deque.com/fr/blog/frances-major-court-decision-supporting-digital-accessibility-under-the-eaa/",
+        "https://www.village-justice.com/articles/urgent-decision-lille-mai-2026-apidv-droit-pluriel-auchan-commerce,57342.html",
+        "https://informations.handicap.fr/a-accessibilite-auchan-gagne-face-a-des-associations-39107.php",
+        "https://informations.handicap.fr/a-accessibilite-web-carrefour-condamne-par-la-justice-39309.php"
       ],
       "historique": [
         {
@@ -135,6 +148,10 @@
         {
           "date": "2026-12-25",
           "evenement": "Vérification : centaine de contrôles DGCCRF en 2026 et décret 2026-883 déjà pris en compte. Nouveau : un éditeur d'outils (Deque [S]) cite une décision du tribunal de Lille contre Auchan E-Commerce (« un site doit être totalement accessible ») ; à vérifier, possible deuxième décision après Carrefour. Amende : contravention de 5e classe, jusqu'à 7 500 € par infraction selon une fiche Arcom. Score inchangé (62) en attendant confirmation."
+        },
+        {
+          "date": "2026-12-26",
+          "evenement": "CORRECTION de la note du 25/12 : à Lille (référé du 05/05/2026), les associations ont été DÉBOUTÉES face à Auchan E-Commerce (seuil de 250 M€ de la loi de 2005 appliqué) ; appel à Douai. Caen (04/06/2026) a condamné Carrefour. Jurisprudence divisée : croissance de la demande 13 → 12 ; score 62 → 61."
         }
       ]
     },
@@ -165,7 +182,7 @@
       "id": "NX-0006",
       "nom": "Accompagnement des bailleurs de logements classés F (DPE 2028)",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-25",
+      "derniere_actualisation": "2026-12-26",
       "statut": "En surveillance",
       "score": null,
       "note": "Adopté en nouvelle lecture à l'Assemblée le 16/12/2026 : l'interdiction progressive de louer les passoires est réintroduite, avec des dérogations (« six portes de sortie », notamment pour les propriétaires qui s'engagent à faire des travaux) ; une source (Actu-Environnement) parle au contraire de suppression de l'article. Sénat à partir du 13/01/2027, adoption définitive espérée fin janvier. Rédiger le dossier complet dès le texte définitif.",
@@ -213,6 +230,10 @@
         },
         {
           "date": "2026-12-25",
+          "evenement": "Pas de recherche dédiée : aucun événement attendu avant le Sénat (13/01/2027)."
+        },
+        {
+          "date": "2026-12-26",
           "evenement": "Pas de recherche dédiée : aucun événement attendu avant le Sénat (13/01/2027)."
         }
       ]
@@ -347,7 +368,7 @@
       "id": "NX-0011",
       "nom": "Assistance vidéo IA de premier niveau pour le SAV (installateurs, fabricants, chauffagistes)",
       "decouverte": "2026-12-19",
-      "derniere_actualisation": "2026-12-24",
+      "derniere_actualisation": "2026-12-26",
       "statut": "À consulter",
       "score": 68,
       "marche": "France",
@@ -356,7 +377,9 @@
         "https://developers.openai.com/api/docs/models/gpt-live-1.2",
         "https://selectra.info/telecom/actualites/marche/sav-reparation-sans-piece-gestes-avant-panne",
         "https://selectra.info/energie/actualites/marche/pompe-a-chaleur-panne-entretien-ademe",
-        "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes"
+        "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+        "https://www.jechange.fr/energie/electricite/news/france-achete-plus-pompes-a-chaleur-que-tout-pays-europe",
+        "https://www.pmmag.com/articles/107540-probook-raises-40m-from-andreessen-horowitz-and-sequoia"
       ],
       "historique": [
         {
@@ -374,6 +397,10 @@
         {
           "date": "2026-12-24",
           "evenement": "Veille IA : Google liste Gemini Live 1 (conversations audio et vidéo en temps réel) dans ses notes de version (16/12). Deuxième fournisseur de vidéo en direct par API après OpenAI : moins de dépendance à un seul fournisseur, prix à comparer. Score inchangé."
+        },
+        {
+          "date": "2026-12-26",
+          "evenement": "Parc d'environ 7 millions de pompes à chaleur en France (EHPA) et besoin de techniciens de maintenance (AFPAC). Financements américains massifs de l'IA pour artisans (Probook 40 M$, Netic, Cactus, WorkHero), surtout en back-office. Score inchangé."
         }
       ],
       "potentiel_financier": "élevé",
@@ -442,6 +469,31 @@
         {
           "date": "2026-12-24",
           "evenement": "Analysée : dossier complet, score 58. Angle : inventaire des emballages + adhésion + déclaration pour PME. Taille du marché non chiffrée ; conseils spécialisés déjà en place ; faible adéquation avec le profil actuel."
+        }
+      ]
+    },
+    {
+      "id": "NX-0014",
+      "nom": "« Employé de bureau IA » pour artisans du bâtiment et du chauffage (devis, relances, planning, réservation)",
+      "decouverte": "2026-12-26",
+      "derniere_actualisation": "2026-12-26",
+      "statut": "Détectée",
+      "score": null,
+      "potentiel_financier": null,
+      "concurrence": null,
+      "marche": "France (modèle US)",
+      "dossier": null,
+      "note": "Aux États-Unis, financements importants en 2025-2026 : Probook (40 M$, Sequoia et a16z, juin 2026), Netic (20 M$), Cactus (7 M$, YC), WorkHero (5 M$), Drillbit (4,4 M$), UpSmith (10 M$). En France : logiciels de devis et factures pour artisans (Obat, Tolteck, Batappli, Extrabat…), dont la couche IA reste à vérifier. Recoupe en partie NX-0003 (voix) et NX-0002 (factures) : à analyser comme offre groupée ou à fusionner.",
+      "sources": [
+        "https://foxbusiness.com/technology/wharton-grad-who-used-pressure-wash-homes-raises-40m-help-plumbers-electricians-run-businesses-ai",
+        "https://www.pmmag.com/articles/107540-probook-raises-40m-from-andreessen-horowitz-and-sequoia",
+        "https://www.pmmag.com/articles/106572-netic-launches-with-20m-to-fix-the-500b-industries-that-keep-america-running",
+        "https://dealroom.co/news/172736-drillbit-raises-4-4m-to-put-ai-office-workers-inside-home-services-firms/"
+      ],
+      "historique": [
+        {
+          "date": "2026-12-26",
+          "evenement": "Détectée ; en file d'attente (vérifier l'offre française et le recoupement avec NX-0002 et NX-0003)"
         }
       ]
     }
@@ -641,6 +693,21 @@
       "date": "2026-12-25",
       "piste": "Services à la personne : avance de crédit d'impôt et avance immédiate (CMG reporté au 01/09/2027)",
       "raison": "Changements de calendrier gérés par l'Urssaf et les impôts ; pas de service tiers à créer."
+    },
+    {
+      "date": "2026-12-26",
+      "piste": "Baisses de prix des API de modèles (novembre-décembre 2026)",
+      "raison": "Baisse continue d'environ 20 % sur le haut de gamme selon une source vendeur ; rien de 10 fois moins cher pour une activité précise."
+    },
+    {
+      "date": "2026-12-26",
+      "piste": "Cadres d'agents open source très suivis (DeepSeek Harness, OpenClaw, nanobot)",
+      "raison": "Outils pour développeurs ; pas d'activité nouvelle pour une TPE française."
+    },
+    {
+      "date": "2026-12-26",
+      "piste": "Tendances de consommation 2027 (santé, sobriété, inquiétude sur l'énergie : 75 % des Français)",
+      "raison": "Tendances générales, sans service nouveau identifié ; énergie déjà couverte par les acteurs de la rénovation."
     }
   ]
 }

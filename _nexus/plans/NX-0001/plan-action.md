@@ -20,6 +20,8 @@ mesure chaque mois.
 
 Règle : aucune garantie de position. On vend une méthode et une mesure honnête.
 
+Mise à jour du 26/12 : Gemini permet désormais aux commerçants de gérer gratuitement leur fiche Google (réponses aux avis, publications, alertes). La valeur vendue doit donc être **la mesure dans ChatGPT, Perplexity et Gemini**, les contenus du site, la cohérence entre annuaires et le rapport mensuel, et non le simple entretien de la fiche.
+
 ## Calendrier
 
 ### Semaine 1 (avant le 31/12) : préparer

@@ -120,6 +120,19 @@ Premières données françaises (la principale faiblesse du dossier était l'abs
 
 Aucun sondage 2026 ne porte précisément sur la recherche d'artisans par l'IA en France. Solidité des preuves : 2 → 3. Score : 73 → 74.
 
+## Actualisation du 26/12/2026
+
+Côté Google (couverture de presse spécialisée, à confirmer sur les annonces officielles de Google) :
+- [V] Depuis juin 2026, Gemini peut gérer la fiche Google d'une entreprise : mise à jour, réponses aux avis, publications, statistiques. Il signale aussi ce qui manque, comme une question sans réponse ou des horaires de fêtes non renseignés ([Search Engine Journal](https://www.searchenginejournal.com/google-is-adding-business-profile-tools-to-the-gemini-app/578824/) ; [9to5Google](https://9to5google.com/2026/06/10/gemini-google-business-profile/)).
+- [V] « Ask Maps » (mars 2026) permet de chercher en conversant dans Google Maps. La fiche Google devient la principale source de données des réponses IA sur les entreprises locales ([PPC Land](https://ppc.land/google-business-profile-is-now-a-data-layer-that-feeds-ai-maps-and-search/)).
+- [V] Gemini détecte les faux avis et les modifications suspectes des fiches : les méthodes douteuses seront davantage sanctionnées.
+
+**Ce que ça change :**
+- **Plus** : la fiche Google, les avis et la cohérence des informations deviennent encore plus centraux. Le cœur de l'offre est confirmé.
+- **Moins** : Google donne gratuitement aux TPE une partie de la gestion de leur fiche. L'offre doit donc reposer sur ce que Google ne fait pas : **la mesure dans les autres IA** (ChatGPT, Perplexity), les contenus du site, la cohérence entre annuaires et le suivi mensuel. Elle ne doit pas se limiter à l'entretien de la fiche.
+
+Score inchangé (74).
+
 ## Sources
 
 - BrightLocal, Local Consumer Review Survey 2026 : https://www.brightlocal.com/research/local-consumer-review-survey/

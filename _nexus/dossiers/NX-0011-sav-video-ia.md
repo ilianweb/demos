@@ -1,6 +1,6 @@
 # NX-0011 · Assistance vidéo IA de premier niveau pour le SAV des installateurs (pompes à chaleur, chauffage, équipements)
 
-- Découverte : 19/12/2026 · Analyse : 20/12/2026 · Dernière actualisation : 20/12/2026
+- Découverte : 19/12/2026 · Analyse : 20/12/2026 · Dernière actualisation : 26/12/2026
 - Statut : À consulter
 - **Score NEXUS : 68/100 — à surveiller (haut de fourchette)**
 - Domaines : A (IA voix et vidéo temps réel), G (bâtiment, énergie), J (SAV défaillant), H (manque de techniciens)
@@ -104,6 +104,14 @@ Scénarios annuels : 20 clients → ~70 k€ ; 80 clients → ~280 k€ ; 1 acco
 | Facilité de lancement | 6/10 | Développement et base de connaissances à construire ; enjeux de sécurité. |
 | Solidité des preuves | 2/5 | Technologie vérifiée ; demande et consentement à payer non prouvés. |
 | **Total** | **68/100** | |
+
+## Actualisation du 26/12/2026
+
+- [V] Parc de pompes à chaleur en France : environ 7 millions d'appareils et 528 000 vendues en un an. C'est le premier marché européen (EHPA, cité par [JeChange](https://www.jechange.fr/energie/electricite/news/france-achete-plus-pompes-a-chaleur-que-tout-pays-europe)). L'AFPAC demande de former davantage la filière d'installation et de maintenance ([plan d'action AFPAC, février 2026](https://www.afpac.org/wp-content/uploads/2026/02/Plan-daction-AFPAC-Deploiement-des-Pompes-a-Chaleur-FEV.2026-1.pdf)). C'est une base installée importante pour un premier niveau de SAV à distance.
+- [V] Aux États-Unis, l'IA pour les artisans du chauffage et de la plomberie attire de gros financements : Probook a levé 40 M$ (Sequoia, a16z, juin 2026), ainsi que Netic, Cactus, WorkHero et Drillbit ([Fox Business](https://foxbusiness.com/technology/wharton-grad-who-used-pressure-wash-homes-raises-40m-help-plumbers-electricians-run-businesses-ai) ; [PM Mag](https://www.pmmag.com/articles/107540-probook-raises-40m-from-andreessen-horowitz-and-sequoia)). Ces sociétés font surtout du back-office et de la réservation, pas du diagnostic vidéo.
+- Deuxième fournisseur de vidéo en direct par API (Gemini Live, noté le 24/12).
+
+Score inchangé (68) : le marché est confirmé, mais aucune preuve directe de demande pour le diagnostic vidéo en France.
 
 ## Sources
 
