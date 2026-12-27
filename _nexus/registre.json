@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "derniere_mise_a_jour": "2026-12-26",
+  "derniere_mise_a_jour": "2026-12-27",
   "prochain_id": 15,
   "budget": {
     "recherches_par_cycle": 12,
@@ -56,7 +56,7 @@
       "id": "NX-0002",
       "nom": "Facture électronique clé en main pour TPE et artisans",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-23",
+      "derniere_actualisation": "2026-12-27",
       "statut": "À consulter",
       "score": 68,
       "potentiel_financier": "moyen",
@@ -68,7 +68,8 @@
         "https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE17744.pdf",
         "https://www.slate.fr/societe/facturation-electronique-pourquoi-des-milliers-d-entreprises-ne-sont-pas-pretes-pour-la-reforme",
         "https://tpeactu.fr/2026/12/09/tva-2027-fin-regime-simplifie-declarations-paiement/",
-        "https://www.lyon-metropole.cci.fr/actualite/le-regime-simplifie-tva-quels-changements-au-1er-janvier-2027"
+        "https://www.lyon-metropole.cci.fr/actualite/le-regime-simplifie-tva-quels-changements-au-1er-janvier-2027",
+        "https://www.capeb.fr/partenaires-commerciaux/costructornat"
       ],
       "historique": [
         {
@@ -78,6 +79,10 @@
         {
           "date": "2026-12-23",
           "evenement": "Argument complémentaire : fin du régime simplifié de TVA au 01/01/2027 (CA3 trimestrielle) et nouveau code APE. Piste de pack « conformité 2027 ». Score inchangé."
+        },
+        {
+          "date": "2026-12-27",
+          "evenement": "Concurrence : la CAPEB recommande Costructor pour la facture électronique (partenariat). NX-0014 peut s'ajouter en option (devis vocal, relances). Score inchangé."
         }
       ]
     },
@@ -85,7 +90,7 @@
       "id": "NX-0003",
       "nom": "Agent vocal IA spécialisé par métier, installé et intégré",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-26",
+      "derniere_actualisation": "2026-12-27",
       "statut": "À consulter",
       "score": 65,
       "potentiel_financier": "élevé",
@@ -118,6 +123,10 @@
         {
           "date": "2026-12-26",
           "evenement": "Signal : forts financements américains d'« employés IA » pour artisans (réservation, appels, back-office : Probook, Netic, Drillbit, Cactus). Confirme la catégorie ; voir NX-0014. Score inchangé."
+        },
+        {
+          "date": "2026-12-27",
+          "evenement": "Veille IA : Meta ouvre Muse Realtime Voice aux développeurs (17/12, voix vers voix avec délégation de tâches) ; xAI a une API d'agent vocal. Les fournisseurs de voix se multiplient, ce qui confirme que la valeur se joue sur l'intégration métier. Score inchangé."
         }
       ]
     },
@@ -182,7 +191,7 @@
       "id": "NX-0006",
       "nom": "Accompagnement des bailleurs de logements classés F (DPE 2028)",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-26",
+      "derniere_actualisation": "2026-12-27",
       "statut": "En surveillance",
       "score": null,
       "note": "Adopté en nouvelle lecture à l'Assemblée le 16/12/2026 : l'interdiction progressive de louer les passoires est réintroduite, avec des dérogations (« six portes de sortie », notamment pour les propriétaires qui s'engagent à faire des travaux) ; une source (Actu-Environnement) parle au contraire de suppression de l'article. Sénat à partir du 13/01/2027, adoption définitive espérée fin janvier. Rédiger le dossier complet dès le texte définitif.",
@@ -234,6 +243,10 @@
         },
         {
           "date": "2026-12-26",
+          "evenement": "Pas de recherche dédiée : aucun événement attendu avant le Sénat (13/01/2027)."
+        },
+        {
+          "date": "2026-12-27",
           "evenement": "Pas de recherche dédiée : aucun événement attendu avant le Sénat (13/01/2027)."
         }
       ]
@@ -476,24 +489,32 @@
       "id": "NX-0014",
       "nom": "« Employé de bureau IA » pour artisans du bâtiment et du chauffage (devis, relances, planning, réservation)",
       "decouverte": "2026-12-26",
-      "derniere_actualisation": "2026-12-26",
-      "statut": "Détectée",
-      "score": null,
-      "potentiel_financier": null,
-      "concurrence": null,
+      "derniere_actualisation": "2026-12-27",
+      "statut": "À consulter",
+      "score": 58,
+      "potentiel_financier": "moyen",
+      "concurrence": "forte (logiciel) / moyenne (service)",
       "marche": "France (modèle US)",
-      "dossier": null,
+      "dossier": "dossiers/NX-0014-employe-bureau-ia-artisans.md",
       "note": "Aux États-Unis, financements importants en 2025-2026 : Probook (40 M$, Sequoia et a16z, juin 2026), Netic (20 M$), Cactus (7 M$, YC), WorkHero (5 M$), Drillbit (4,4 M$), UpSmith (10 M$). En France : logiciels de devis et factures pour artisans (Obat, Tolteck, Batappli, Extrabat…), dont la couche IA reste à vérifier. Recoupe en partie NX-0003 (voix) et NX-0002 (factures) : à analyser comme offre groupée ou à fusionner.",
       "sources": [
         "https://foxbusiness.com/technology/wharton-grad-who-used-pressure-wash-homes-raises-40m-help-plumbers-electricians-run-businesses-ai",
         "https://www.pmmag.com/articles/107540-probook-raises-40m-from-andreessen-horowitz-and-sequoia",
         "https://www.pmmag.com/articles/106572-netic-launches-with-20m-to-fix-the-500b-industries-that-keep-america-running",
-        "https://dealroom.co/news/172736-drillbit-raises-4-4m-to-put-ai-office-workers-inside-home-services-firms/"
+        "https://dealroom.co/news/172736-drillbit-raises-4-4m-to-put-ai-office-workers-inside-home-services-firms/",
+        "https://www.capeb.fr/actualites/barometre-artisante-2025-la-capeb-alerte",
+        "https://www.obat.fr/devis-factures/devis-vocal-ia/",
+        "https://www.frenchweb.fr/les-levees-de-fonds-de-la-french-tech-du-14-au-18-septembre-2026-422-millions-deuros-lia-capte-82-des-capitaux/463537",
+        "https://plancraft.com/en-gb/press/eu38-million-for-plancraft---series-b-to-lead-ai-transformation-in-european-construction"
       ],
       "historique": [
         {
           "date": "2026-12-26",
           "evenement": "Détectée ; en file d'attente (vérifier l'offre française et le recoupement avec NX-0002 et NX-0003)"
+        },
+        {
+          "date": "2026-12-27",
+          "evenement": "Analysée : dossier complet, score 58. En France, la place d'éditeur est prise (Obat a déjà le devis vocal IA, Kompa et Artisania, Plancraft en Allemagne). Seul angle réaliste : service d'installation, à rattacher à NX-0002."
         }
       ]
     }
@@ -708,6 +729,21 @@
       "date": "2026-12-26",
       "piste": "Tendances de consommation 2027 (santé, sobriété, inquiétude sur l'énergie : 75 % des Français)",
       "raison": "Tendances générales, sans service nouveau identifié ; énergie déjà couverte par les acteurs de la rénovation."
+    },
+    {
+      "date": "2026-12-27",
+      "piste": "Meta Muse Realtime Voice, API d'agent vocal xAI, Thinking Machines Inkling (voix, vidéo, partage d'écran)",
+      "raison": "Nouveaux fournisseurs de voix en temps réel ; pas d'activité nouvelle, rattaché à NX-0003."
+    },
+    {
+      "date": "2026-12-27",
+      "piste": "Modèles ouverts de lecture de documents (OpenOCRv2 le 11/12, GLM-OCR avec extraction de factures au format structuré)",
+      "raison": "La lecture de factures et de reçus devient quasi gratuite, mais les factures électroniques arrivent déjà structurées depuis 09/2026 ; utile en composant (NX-0014), sans activité autonome."
+    },
+    {
+      "date": "2026-12-27",
+      "piste": "Registre phytosanitaire numérique obligatoire (01/01/2027) et guichet France Services Agriculture",
+      "raison": "Logiciels agricoles et chambres d'agriculture déjà en place ; guichet public. Pas d'angle pour l'utilisateur."
     }
   ]
 }
