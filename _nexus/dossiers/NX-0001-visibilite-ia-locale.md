@@ -1,6 +1,6 @@
 # NX-0001 · Visibilité IA locale pour TPE (« GEO local »)
 
-- Découverte : 17/12/2026 · Dernière actualisation : 23/12/2026
+- Découverte : 17/12/2026 · Dernière actualisation : 28/12/2026
 - Statut : Sélectionnée par l'utilisateur (22/12/2026) · plan : `plans/NX-0001/`
 - **Score NEXUS : 74/100 — très intéressante** (73 → 74 le 23/12)
 - Domaines : A (IA), B (nouveau comportement d'achat), J (agences SEO classiques mal positionnées)
@@ -130,6 +130,13 @@ Côté Google (couverture de presse spécialisée, à confirmer sur les annonces
 **Ce que ça change :**
 - **Plus** : la fiche Google, les avis et la cohérence des informations deviennent encore plus centraux. Le cœur de l'offre est confirmé.
 - **Moins** : Google donne gratuitement aux TPE une partie de la gestion de leur fiche. L'offre doit donc reposer sur ce que Google ne fait pas : **la mesure dans les autres IA** (ChatGPT, Perplexity), les contenus du site, la cohérence entre annuaires et le suivi mensuel. Elle ne doit pas se limiter à l'entretien de la fiche.
+
+Score inchangé (74).
+
+## Actualisation du 28/12/2026
+
+- [V] Le **mode IA de Google est déployé en France depuis juillet 2026**. Google France consacre en 2026 trois listes de son bilan annuel des recherches aux questions sur l'IA ([blog Google France](https://blog.google/intl/fr-fr/nouveautes-produits/explorez-obtenez-des-reponses/tendances-de-recherche-2026-sur-google-ce-qui-a-marque-les-francais/) ; [PPC Land](https://ppc.land/ai-gets-three-lists-of-its-own-in-frances-2026-google-searches/)). Les réponses IA font désormais partie de la recherche Google en France, et pas seulement de ChatGPT.
+- [V] Meta propose son agent IA de réponse aux clients (WhatsApp, Messenger, Instagram) aux entreprises du monde entier, gratuitement au départ ; une page en français existe ([Meta](https://ai.meta.com/fr-fr/meta-business-agent/)). L'agent installé sur un site web n'est confirmé qu'aux États-Unis. **Option possible pour l'offre** : paramétrer l'agent WhatsApp des TPE qui reçoivent leurs demandes par ce canal (déménageurs, artisans). C'est une option, pas le cœur de l'offre, car l'outil est en libre-service.
 
 Score inchangé (74).
 

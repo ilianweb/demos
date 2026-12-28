@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "derniere_mise_a_jour": "2026-12-27",
+  "derniere_mise_a_jour": "2026-12-28",
   "prochain_id": 15,
   "budget": {
     "recherches_par_cycle": 12,
@@ -12,7 +12,7 @@
       "id": "NX-0001",
       "nom": "Visibilité IA locale pour TPE (GEO local)",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-26",
+      "derniere_actualisation": "2026-12-28",
       "statut": "Sélectionnée par l'utilisateur",
       "score": 74,
       "potentiel_financier": "moyen",
@@ -26,7 +26,9 @@
         "https://siecledigital.fr/2026/05/28/etude-les-francais-se-tournent-massivement-vers-lia-pour-effectuer-leurs-recherches-en-ligne/",
         "https://lareclame.fr/yext-etude-theriseofaisearcharchetypes-320249",
         "https://www.searchenginejournal.com/google-is-adding-business-profile-tools-to-the-gemini-app/578824/",
-        "https://ppc.land/google-business-profile-is-now-a-data-layer-that-feeds-ai-maps-and-search/"
+        "https://ppc.land/google-business-profile-is-now-a-data-layer-that-feeds-ai-maps-and-search/",
+        "https://blog.google/intl/fr-fr/nouveautes-produits/explorez-obtenez-des-reponses/tendances-de-recherche-2026-sur-google-ce-qui-a-marque-les-francais/",
+        "https://ai.meta.com/fr-fr/meta-business-agent/"
       ],
       "historique": [
         {
@@ -48,6 +50,10 @@
         {
           "date": "2026-12-26",
           "evenement": "Gemini gère la fiche Google (depuis juin 2026) et Ask Maps fait de la fiche la principale source des réponses IA locales. Confirme le cœur de l'offre, mais une partie de la gestion devient gratuite : l'offre doit reposer sur la mesure dans les autres IA, le contenu et le suivi. Score inchangé."
+        },
+        {
+          "date": "2026-12-28",
+          "evenement": "Mode IA de Google déployé en France depuis juillet 2026 (blog Google France). Agent client de Meta (WhatsApp, Messenger, Instagram) disponible, gratuit au départ : option de paramétrage pour les TPE. Score inchangé."
         }
       ],
       "plan": "plans/NX-0001/"
@@ -90,7 +96,7 @@
       "id": "NX-0003",
       "nom": "Agent vocal IA spécialisé par métier, installé et intégré",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-27",
+      "derniere_actualisation": "2026-12-28",
       "statut": "À consulter",
       "score": 65,
       "potentiel_financier": "élevé",
@@ -127,6 +133,10 @@
         {
           "date": "2026-12-27",
           "evenement": "Veille IA : Meta ouvre Muse Realtime Voice aux développeurs (17/12, voix vers voix avec délégation de tâches) ; xAI a une API d'agent vocal. Les fournisseurs de voix se multiplient, ce qui confirme que la valeur se joue sur l'intégration métier. Score inchangé."
+        },
+        {
+          "date": "2026-12-28",
+          "evenement": "Meta Business Agent (messageries) disponible mondialement, gratuit au départ : les réponses écrites automatiques deviennent gratuites ; la voix au téléphone reste le créneau. Score inchangé."
         }
       ]
     },
@@ -191,7 +201,7 @@
       "id": "NX-0006",
       "nom": "Accompagnement des bailleurs de logements classés F (DPE 2028)",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-27",
+      "derniere_actualisation": "2026-12-28",
       "statut": "En surveillance",
       "score": null,
       "note": "Adopté en nouvelle lecture à l'Assemblée le 16/12/2026 : l'interdiction progressive de louer les passoires est réintroduite, avec des dérogations (« six portes de sortie », notamment pour les propriétaires qui s'engagent à faire des travaux) ; une source (Actu-Environnement) parle au contraire de suppression de l'article. Sénat à partir du 13/01/2027, adoption définitive espérée fin janvier. Rédiger le dossier complet dès le texte définitif.",
@@ -248,6 +258,10 @@
         {
           "date": "2026-12-27",
           "evenement": "Pas de recherche dédiée : aucun événement attendu avant le Sénat (13/01/2027)."
+        },
+        {
+          "date": "2026-12-28",
+          "evenement": "Pas de recherche dédiée : aucun événement attendu avant le Sénat (13/01/2027)."
         }
       ]
     },
@@ -282,7 +296,7 @@
       "id": "NX-0008",
       "nom": "Mise en conformité des petites plateformes de mise en relation au précompte des cotisations (2027)",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-25",
+      "derniere_actualisation": "2026-12-28",
       "statut": "Détectée",
       "score": null,
       "note": "Les plateformes de mise en relation devront calculer, prélever et reverser les cotisations de leurs micro-entrepreneurs (généralisation prévue au 01/01/2027, 7-8 plateformes pilotes). Preuves insuffisantes pour un dossier : nombre de plateformes concernées inconnu, pas de documentation technique Urssaf trouvée, généralisation suspendue au vote de la LFSS selon une source. À vérifier : LFSS 2027 votée, doc partenaires Urssaf.",
@@ -292,7 +306,9 @@
         "https://bpifrance-creation.fr/entrepreneur/actualites/micro-entrepreneurs-prelevement-a-source-plateformes",
         "https://www.weblex.fr/weblex-actualite/operateurs-de-plateforme-la-phase-pilote-du-precompte-se-precise",
         "https://www.jechange.fr/banques/news/micro-entrepreneurs-plateformes-precompte-cotisations-2027-200-millions",
-        "https://www.jechange.fr/banques/news/micro-entrepreneurs-plateformes-precompte-cotisations-2027-200-millions"
+        "https://www.jechange.fr/banques/news/micro-entrepreneurs-plateformes-precompte-cotisations-2027-200-millions",
+        "https://www.weka.fr/actualite/sanitaire-et-social/article/le-plfss-2027-definitivement-adopte-232344/",
+        "https://www.touteleurope.eu/vie-politique-des-etats-membres/les-budgets-2027-de-l-etat-et-de-la-securite-sociale-definitivement-adoptes/"
       ],
       "historique": [
         {
@@ -318,6 +334,10 @@
         {
           "date": "2026-12-25",
           "evenement": "Pas de nouvel élément (période de fêtes) ; vérification du JO prévue début janvier."
+        },
+        {
+          "date": "2026-12-28",
+          "evenement": "PLFSS 2027 définitivement adopté le 18/12/2026 (49.3, motions de censure rejetées) et transmis au Conseil constitutionnel ; décision attendue avant le 01/01. Vérifier après publication au JO si le précompte des plateformes est maintenu au 01/01/2027."
         }
       ]
     },
@@ -744,6 +764,26 @@
       "date": "2026-12-27",
       "piste": "Registre phytosanitaire numérique obligatoire (01/01/2027) et guichet France Services Agriculture",
       "raison": "Logiciels agricoles et chambres d'agriculture déjà en place ; guichet public. Pas d'angle pour l'utilisateur."
+    },
+    {
+      "date": "2026-12-28",
+      "piste": "Annonces des laboratoires (aucune entre le 22 et le 28/12)",
+      "raison": "Pause des fêtes ; dernières sorties du 11 au 21/12 déjà examinées."
+    },
+    {
+      "date": "2026-12-28",
+      "piste": "Créateurs de sites IA pour artisans (GoDaddy Airo, 16/12) et agent commercial Meta Business AI (10/12)",
+      "raison": "Outils en libre-service, surtout américains. Ils menacent la création de sites vitrines simples (activité actuelle de l'utilisateur) plus qu'ils n'ouvrent une activité. Option WhatsApp rattachée à NX-0001."
+    },
+    {
+      "date": "2026-12-28",
+      "piste": "Bilan open source 2026 (OpenClaw, AutoGPT, Gemini CLI)",
+      "raison": "Projets connus ; aucun nouveau projet de décembre exploitable."
+    },
+    {
+      "date": "2026-12-28",
+      "piste": "Pompes funèbres : notice d'information obligatoire (01/10/2026), écarts de prix de plus de 100 %, contrôles DGCCRF",
+      "raison": "Comparateurs d'obsèques déjà présents ; marché concentré. Éventuellement, cible métier pour NX-0001 (pompes funèbres indépendantes face aux grands réseaux)."
     }
   ]
 }
