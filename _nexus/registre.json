@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "derniere_mise_a_jour": "2026-12-28",
+  "derniere_mise_a_jour": "2026-12-29",
   "prochain_id": 15,
   "budget": {
     "recherches_par_cycle": 12,
@@ -62,7 +62,7 @@
       "id": "NX-0002",
       "nom": "Facture électronique clé en main pour TPE et artisans",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-27",
+      "derniere_actualisation": "2026-12-29",
       "statut": "À consulter",
       "score": 68,
       "potentiel_financier": "moyen",
@@ -89,6 +89,10 @@
         {
           "date": "2026-12-27",
           "evenement": "Concurrence : la CAPEB recommande Costructor pour la facture électronique (partenariat). NX-0014 peut s'ajouter en option (devis vocal, relances). Score inchangé."
+        },
+        {
+          "date": "2026-12-29",
+          "evenement": "Récapitulatif officiel « 1er janvier 2027 » confirmé : fin du régime simplifié de TVA, nouveau code APE (NAF 2025). Score inchangé."
         }
       ]
     },
@@ -201,7 +205,7 @@
       "id": "NX-0006",
       "nom": "Accompagnement des bailleurs de logements classés F (DPE 2028)",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-28",
+      "derniere_actualisation": "2026-12-29",
       "statut": "En surveillance",
       "score": null,
       "note": "Adopté en nouvelle lecture à l'Assemblée le 16/12/2026 : l'interdiction progressive de louer les passoires est réintroduite, avec des dérogations (« six portes de sortie », notamment pour les propriétaires qui s'engagent à faire des travaux) ; une source (Actu-Environnement) parle au contraire de suppression de l'article. Sénat à partir du 13/01/2027, adoption définitive espérée fin janvier. Rédiger le dossier complet dès le texte définitif.",
@@ -262,6 +266,10 @@
         {
           "date": "2026-12-28",
           "evenement": "Pas de recherche dédiée : aucun événement attendu avant le Sénat (13/01/2027)."
+        },
+        {
+          "date": "2026-12-29",
+          "evenement": "Pas de recherche dédiée : aucun événement attendu avant le Sénat (13/01/2027)."
         }
       ]
     },
@@ -296,7 +304,7 @@
       "id": "NX-0008",
       "nom": "Mise en conformité des petites plateformes de mise en relation au précompte des cotisations (2027)",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-28",
+      "derniere_actualisation": "2026-12-29",
       "statut": "Détectée",
       "score": null,
       "note": "Les plateformes de mise en relation devront calculer, prélever et reverser les cotisations de leurs micro-entrepreneurs (généralisation prévue au 01/01/2027, 7-8 plateformes pilotes). Preuves insuffisantes pour un dossier : nombre de plateformes concernées inconnu, pas de documentation technique Urssaf trouvée, généralisation suspendue au vote de la LFSS selon une source. À vérifier : LFSS 2027 votée, doc partenaires Urssaf.",
@@ -308,7 +316,8 @@
         "https://www.jechange.fr/banques/news/micro-entrepreneurs-plateformes-precompte-cotisations-2027-200-millions",
         "https://www.jechange.fr/banques/news/micro-entrepreneurs-plateformes-precompte-cotisations-2027-200-millions",
         "https://www.weka.fr/actualite/sanitaire-et-social/article/le-plfss-2027-definitivement-adopte-232344/",
-        "https://www.touteleurope.eu/vie-politique-des-etats-membres/les-budgets-2027-de-l-etat-et-de-la-securite-sociale-definitivement-adoptes/"
+        "https://www.touteleurope.eu/vie-politique-des-etats-membres/les-budgets-2027-de-l-etat-et-de-la-securite-sociale-definitivement-adoptes/",
+        "https://www.leclubdesjuristes.com/en-bref/budget-securite-sociale-2027-saisine-du-conseil-constitutionnel-par-la-gauche-19209/"
       ],
       "historique": [
         {
@@ -338,6 +347,10 @@
         {
           "date": "2026-12-28",
           "evenement": "PLFSS 2027 définitivement adopté le 18/12/2026 (49.3, motions de censure rejetées) et transmis au Conseil constitutionnel ; décision attendue avant le 01/01. Vérifier après publication au JO si le précompte des plateformes est maintenu au 01/01/2027."
+        },
+        {
+          "date": "2026-12-29",
+          "evenement": "Conseil constitutionnel saisi le 21/12 (trois saisines). Décision pas encore trouvée le 29/12 ; à vérifier au JO début janvier."
         }
       ]
     },
@@ -401,7 +414,7 @@
       "id": "NX-0011",
       "nom": "Assistance vidéo IA de premier niveau pour le SAV (installateurs, fabricants, chauffagistes)",
       "decouverte": "2026-12-19",
-      "derniere_actualisation": "2026-12-26",
+      "derniere_actualisation": "2026-12-29",
       "statut": "À consulter",
       "score": 68,
       "marche": "France",
@@ -412,7 +425,9 @@
         "https://selectra.info/energie/actualites/marche/pompe-a-chaleur-panne-entretien-ademe",
         "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
         "https://www.jechange.fr/energie/electricite/news/france-achete-plus-pompes-a-chaleur-que-tout-pays-europe",
-        "https://www.pmmag.com/articles/107540-probook-raises-40m-from-andreessen-horowitz-and-sequoia"
+        "https://www.pmmag.com/articles/107540-probook-raises-40m-from-andreessen-horowitz-and-sequoia",
+        "https://www.effy.fr/communique-presse/maprimerenov-supprimee-sur-les-gestes-relais-immediat-les-cee-pour-les-pac",
+        "https://selectra.info/energie/actualites/marche/maprimerenov-pompe-a-chaleur-fin-1er-janvier-2027"
       ],
       "historique": [
         {
@@ -434,6 +449,10 @@
         {
           "date": "2026-12-26",
           "evenement": "Parc d'environ 7 millions de pompes à chaleur en France (EHPA) et besoin de techniciens de maintenance (AFPAC). Financements américains massifs de l'IA pour artisans (Probook 40 M$, Netic, Cactus, WorkHero), surtout en back-office. Score inchangé."
+        },
+        {
+          "date": "2026-12-29",
+          "evenement": "MaPrimeRénov' ne finance plus les PAC (dès le 11/12 ou au 01/01/2027 selon les sources) ; prime CEE bonifiée en relais. Aides maintenues, parc et besoin de SAV intacts. Score inchangé."
         }
       ],
       "potentiel_financier": "élevé",
@@ -477,7 +496,7 @@
       "id": "NX-0013",
       "nom": "Mise en conformité des PME à la nouvelle filière REP des emballages professionnels (01/01/2027)",
       "decouverte": "2026-12-23",
-      "derniere_actualisation": "2026-12-24",
+      "derniere_actualisation": "2026-12-29",
       "statut": "À consulter",
       "score": 58,
       "note": "Démarrage opérationnel reporté au 01/01/2027 ; 3 éco-organismes agréés (Twiice/Valobat, Citeo Pro/Ecomaison, Léko Pro). Les « producteurs » (fabricants, importateurs, distributeurs qui mettent sur le marché des emballages pro) doivent adhérer et déclarer ; exemption annoncée pour les micro-entreprises qui achètent leurs emballages en France (à vérifier). Ambiguïté de date relevée par un cabinet d'avocats. À vérifier : nombre d'entreprises concernées, outils des éco-organismes, consultants déjà présents.",
@@ -502,6 +521,10 @@
         {
           "date": "2026-12-24",
           "evenement": "Analysée : dossier complet, score 58. Angle : inventaire des emballages + adhésion + déclaration pour PME. Taille du marché non chiffrée ; conseils spécialisés déjà en place ; faible adéquation avec le profil actuel."
+        },
+        {
+          "date": "2026-12-29",
+          "evenement": "Démarrage de la REP emballages professionnels au 01/01/2027 confirmé dans les récapitulatifs de fin d'année. Score inchangé."
         }
       ]
     },
@@ -784,6 +807,31 @@
       "date": "2026-12-28",
       "piste": "Pompes funèbres : notice d'information obligatoire (01/10/2026), écarts de prix de plus de 100 %, contrôles DGCCRF",
       "raison": "Comparateurs d'obsèques déjà présents ; marché concentré. Éventuellement, cible métier pour NX-0001 (pompes funèbres indépendantes face aux grands réseaux)."
+    },
+    {
+      "date": "2026-12-29",
+      "piste": "Annonces des laboratoires et plateformes (22-29/12) ; prévisions IA 2027",
+      "raison": "Aucune annonce nouvelle pendant les fêtes ; prévisions sans fait exploitable."
+    },
+    {
+      "date": "2026-12-29",
+      "piste": "Modèles ouverts en tendance sur Hugging Face (fin décembre)",
+      "raison": "Aucun classement daté vérifiable ; rien d'exploitable."
+    },
+    {
+      "date": "2026-12-29",
+      "piste": "Dépannage à domicile (serrurerie, plomberie) : 64 % d'anomalies selon la DGCCRF, ~2 600 signalements en 2024",
+      "raison": "Annuaires, labels et plateformes déjà présents. Angle possible : faire citer les dépanneurs honnêtes par les IA (cible de NX-0001)."
+    },
+    {
+      "date": "2026-12-29",
+      "piste": "Pénurie de chauffeurs poids lourds (9 800 postes Randstad, 502 000 en Europe)",
+      "raison": "Pénurie de profils formés ; formation assurée par des organismes spécialisés et France Travail. Hors de portée de l'utilisateur."
+    },
+    {
+      "date": "2026-12-29",
+      "piste": "Confusion sur les aides PAC 2027 (MaPrimeRénov' remplacée par une prime CEE bonifiée)",
+      "raison": "Conseil en aides déjà pris par Effy, Hellio et les fournisseurs d'énergie ; rattaché à NX-0011."
     }
   ]
 }

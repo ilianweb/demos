@@ -113,6 +113,13 @@ Scénarios annuels : 20 clients → ~70 k€ ; 80 clients → ~280 k€ ; 1 acco
 
 Score inchangé (68) : le marché est confirmé, mais aucune preuve directe de demande pour le diagnostic vidéo en France.
 
+## Actualisation du 29/12/2026
+
+- [V] **MaPrimeRénov' ne finance plus les pompes à chaleur air/eau et géothermiques.** L'arrêt est annoncé le 15/10/2026, effectif dès le 11/12/2026 selon Effy et Hellowatt, au 01/01/2027 selon d'autres sources. Une **prime CEE bonifiée** prend le relais, avec des montants proches ou supérieurs selon les sources ([Effy](https://www.effy.fr/communique-presse/maprimerenov-supprimee-sur-les-gestes-relais-immediat-les-cee-pour-les-pac) ; [Selectra](https://selectra.info/energie/actualites/marche/maprimerenov-pompe-a-chaleur-fin-1er-janvier-2027) ; [Les Énergies Renouvelables](https://www.les-energies-renouvelables.eu/article/actualites/reglementations/pompe-a-chaleur-maprimerenov-disparait-la-prime-cee-prend-le-relais-des-le-11-decembre-2927/)). Selon Selectra, les textes ne sont pas encore publiés.
+- Effet sur NX-0011 : les aides à l'installation continuent sous une autre forme. Le parc (~7 millions de PAC) et le besoin de service après-vente restent intacts. Si les installations ralentissent, les installateurs chercheront des revenus d'entretien et de SAV, ce qui sert plutôt l'offre [H]. La ligne de la section B sur MaPrimeRénov' (septembre 2026) est dépassée.
+
+Score inchangé (68).
+
 ## Sources
 
 - OpenAI, modèle GPT-Live-1.2 (vidéo, prix) : https://developers.openai.com/api/docs/models/gpt-live-1.2
