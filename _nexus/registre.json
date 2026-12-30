@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "derniere_mise_a_jour": "2026-12-29",
+  "derniere_mise_a_jour": "2026-12-30",
   "prochain_id": 15,
   "budget": {
     "recherches_par_cycle": 12,
@@ -100,7 +100,7 @@
       "id": "NX-0003",
       "nom": "Agent vocal IA spécialisé par métier, installé et intégré",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-28",
+      "derniere_actualisation": "2026-12-30",
       "statut": "À consulter",
       "score": 65,
       "potentiel_financier": "élevé",
@@ -141,6 +141,10 @@
         {
           "date": "2026-12-28",
           "evenement": "Meta Business Agent (messageries) disponible mondialement, gratuit au départ : les réponses écrites automatiques deviennent gratuites ; la voix au téléphone reste le créneau. Score inchangé."
+        },
+        {
+          "date": "2026-12-30",
+          "evenement": "Réceptionnistes IA pour cabinets dentaires : financements en 2026 (Patientdesk 1 M$ YC, Linda AI 2,6 M€ en Irlande, Rondah 1,8 M$). En France, la prise de rendez-vous passe surtout par Doctolib, qui laisse moins de place. Score inchangé."
         }
       ]
     },
@@ -205,7 +209,7 @@
       "id": "NX-0006",
       "nom": "Accompagnement des bailleurs de logements classés F (DPE 2028)",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-29",
+      "derniere_actualisation": "2026-12-30",
       "statut": "En surveillance",
       "score": null,
       "note": "Adopté en nouvelle lecture à l'Assemblée le 16/12/2026 : l'interdiction progressive de louer les passoires est réintroduite, avec des dérogations (« six portes de sortie », notamment pour les propriétaires qui s'engagent à faire des travaux) ; une source (Actu-Environnement) parle au contraire de suppression de l'article. Sénat à partir du 13/01/2027, adoption définitive espérée fin janvier. Rédiger le dossier complet dès le texte définitif.",
@@ -270,6 +274,10 @@
         {
           "date": "2026-12-29",
           "evenement": "Pas de recherche dédiée : aucun événement attendu avant le Sénat (13/01/2027)."
+        },
+        {
+          "date": "2026-12-30",
+          "evenement": "Pas de recherche dédiée : aucun événement attendu avant le Sénat (13/01/2027)."
         }
       ]
     },
@@ -304,7 +312,7 @@
       "id": "NX-0008",
       "nom": "Mise en conformité des petites plateformes de mise en relation au précompte des cotisations (2027)",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-29",
+      "derniere_actualisation": "2026-12-30",
       "statut": "Détectée",
       "score": null,
       "note": "Les plateformes de mise en relation devront calculer, prélever et reverser les cotisations de leurs micro-entrepreneurs (généralisation prévue au 01/01/2027, 7-8 plateformes pilotes). Preuves insuffisantes pour un dossier : nombre de plateformes concernées inconnu, pas de documentation technique Urssaf trouvée, généralisation suspendue au vote de la LFSS selon une source. À vérifier : LFSS 2027 votée, doc partenaires Urssaf.",
@@ -317,7 +325,8 @@
         "https://www.jechange.fr/banques/news/micro-entrepreneurs-plateformes-precompte-cotisations-2027-200-millions",
         "https://www.weka.fr/actualite/sanitaire-et-social/article/le-plfss-2027-definitivement-adopte-232344/",
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/les-budgets-2027-de-l-etat-et-de-la-securite-sociale-definitivement-adoptes/",
-        "https://www.leclubdesjuristes.com/en-bref/budget-securite-sociale-2027-saisine-du-conseil-constitutionnel-par-la-gauche-19209/"
+        "https://www.leclubdesjuristes.com/en-bref/budget-securite-sociale-2027-saisine-du-conseil-constitutionnel-par-la-gauche-19209/",
+        "https://www.moneyvox.fr/actu/111909/budgets-les-decisions-du-conseil-constitutionnel-attendues-mercredi"
       ],
       "historique": [
         {
@@ -351,6 +360,10 @@
         {
           "date": "2026-12-29",
           "evenement": "Conseil constitutionnel saisi le 21/12 (trois saisines). Décision pas encore trouvée le 29/12 ; à vérifier au JO début janvier."
+        },
+        {
+          "date": "2026-12-30",
+          "evenement": "Décision du Conseil constitutionnel sur la LFSS 2027 (n° 2026-918 DC) attendue un mercredi, probablement le 30/12 ; pas encore publiée au moment du cycle. À vérifier au prochain cycle."
         }
       ]
     },
@@ -462,7 +475,7 @@
       "id": "NX-0012",
       "nom": "Préparer les TPE à être vendues : dossier de cession assisté par IA et mise à niveau avant la vente",
       "decouverte": "2026-12-21",
-      "derniere_actualisation": "2026-12-22",
+      "derniere_actualisation": "2026-12-30",
       "statut": "À consulter",
       "score": 61,
       "note": "~500 000 entreprises à céder en 10 ans (ministère, Banque de France) ; Bpifrance Le Lab : 370 000 à transmettre d'ici 2030 dont 310 000 TPE, mais seulement ~130 000 effectivement transmises. Plan « Objectif reprises » (avril 2026), rapport Grégoire (oct. 2026, 26 propositions). Aux États-Unis, l'acquisition de petites entreprises par des particuliers est un mouvement structuré (search funds, prêts dédiés, places de marché). À vérifier : offre française existante (CRA, Bourse de la transmission Bpifrance, plateformes privées), angle précis, consentement à payer.",
@@ -477,7 +490,9 @@
         "https://www.lejournaldesentreprises.com/article/370-000-pme-transmettre-dici-2030-la-course-aux-repreneurs-saccelere-2147327",
         "https://www.lejournaldesentreprises.com/breve/transmission-dentreprise-le-vrai-defi-dans-les-tpe-cest-de-trouver-le-bon-repreneur-2146873",
         "https://www.cfnews.net/Acces-libre/Le-search-fund-un-modele-novateur-de-MBI-smid-cap-448080",
-        "https://techcrunch.com/2024/09/12/offdeal-wants-to-help-small-businesses-find-big-exits-with-ai-agents"
+        "https://techcrunch.com/2024/09/12/offdeal-wants-to-help-small-businesses-find-big-exits-with-ai-agents",
+        "https://www.capeb.fr/actualites/cumul-emploi-retraite-ce-qui-change-pour-les-artisans-du-batiment-en-2027",
+        "https://www.quechoisir.org/actualite-cumul-emploi-retraite-retravailler-sera-beaucoup-moins-avantageux-n179294/"
       ],
       "historique": [
         {
@@ -487,6 +502,10 @@
         {
           "date": "2026-12-22",
           "evenement": "Analysée : dossier complet, score 61. Angle retenu : préparation commerciale et numérique avant la vente (la mise en relation est saturée : Bourse Bpifrance, Cession PME, CRA, CCI/CMA). Risque loi Hoguet sur l'intermédiation à vérifier."
+        },
+        {
+          "date": "2026-12-30",
+          "evenement": "Cumul emploi-retraite durci pour les retraites à partir du 01/01/2027 (plafond ~7 000 €/an avant 67 ans). Plus de ventes au moment du départ, mais transmission progressive fragilisée (CAPEB). Score inchangé."
         }
       ],
       "potentiel_financier": "moyen",
@@ -832,6 +851,21 @@
       "date": "2026-12-29",
       "piste": "Confusion sur les aides PAC 2027 (MaPrimeRénov' remplacée par une prime CEE bonifiée)",
       "raison": "Conseil en aides déjà pris par Effy, Hellio et les fournisseurs d'énergie ; rattaché à NX-0011."
+    },
+    {
+      "date": "2026-12-30",
+      "piste": "Annonces des laboratoires (fin décembre) ; Meta Muse Glimmer 1.5, modèle ouvert multimodal 30B (18/12)",
+      "raison": "Rien de nouveau depuis le 21/12. Le modèle ouvert de Meta n'ouvre pas d'activité nouvelle pour l'utilisateur."
+    },
+    {
+      "date": "2026-12-30",
+      "piste": "Applications dans ChatGPT (Apps SDK) pour commerces locaux",
+      "raison": "Partenaires surtout américains (Uber Eats, Booking, Wix). Aucune preuve d'un programme pour les commerces locaux en France. À revérifier pour NX-0001 si OpenAI ouvre les fiches commerçants en Europe."
+    },
+    {
+      "date": "2026-12-30",
+      "piste": "Outils vocaux locaux open source (VoiceStudio, VibeVoice, local-voice-ai)",
+      "raison": "Baissent le coût de la voix pour NX-0003, mais la valeur reste dans l'intégration métier. Pas d'activité autonome."
     }
   ]
 }

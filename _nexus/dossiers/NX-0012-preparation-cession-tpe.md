@@ -1,6 +1,6 @@
 # NX-0012 · Préparer les TPE à être vendues : dossier de cession assisté par IA et mise à niveau avant la vente
 
-- Découverte : 21/12/2026 · Analyse : 22/12/2026 · Dernière actualisation : 22/12/2026
+- Découverte : 21/12/2026 · Analyse : 22/12/2026 · Dernière actualisation : 30/12/2026
 - Statut : À consulter
 - **Score NEXUS : 61/100 — à surveiller**
 - Domaines : D (mouvements financiers : transmission, search funds), G (artisanat, commerce de proximité), J (cédants mal accompagnés)
@@ -101,6 +101,14 @@ Le besoin est réel et durable, porté par la démographie et par un plan de l'�
 | Facilité de lancement | 5/10 | Confiance et prescripteurs nécessaires, cadre loi Hoguet à respecter |
 | Solidité des preuves | 3/5 | Volumes officiels solides ; consentement à payer non démontré |
 | **Total** | **61/100** | **À surveiller** |
+
+## Actualisation du 30/12/2026
+
+- [V] **Le cumul emploi-retraite est durci pour les retraites prenant effet à partir du 01/01/2027** (LFSS 2026). Il est impossible avant l'âge légal. Entre l'âge légal et 67 ans, il est plafonné à environ 7 000 €/an de revenus, et 50 % de l'excédent est retranché de la pension ; le montant exact reste à confirmer. Pour les micro-entrepreneurs, le calcul se fait sur les recettes. Le cumul reste libre à partir de 67 ans ([CAPEB](https://www.capeb.fr/actualites/cumul-emploi-retraite-ce-qui-change-pour-les-artisans-du-batiment-en-2027) ; [La finance pour tous](https://www.lafinancepourtous.com/pratique/retraite/travailler-et-ameliorer-sa-retraite/le-cumul-emploi-retraite/le-cumul-emploi-retraite-depuis-le-1er-janvier-2027/) ; [Que Choisir](https://www.quechoisir.org/actualite-cumul-emploi-retraite-retravailler-sera-beaucoup-moins-avantageux-n179294/)).
+- Effet [H] : continuer son entreprise tout en touchant sa retraite devient peu rentable avant 67 ans. La plupart des artisans devront donc **vendre ou fermer au moment de partir**. Selon la CAPEB, cela fragilise aussi une méthode de transmission progressive, où le cédant reste quelques mois aux côtés du repreneur. L'argument commercial devient : « préparez la vente avant de liquider votre retraite ».
+- Rappel [V] : un dirigeant d'entreprise artisanale sur quatre a plus de 55 ans (ISM), et 64 % des transmissions sont déclenchées par la retraite.
+
+L'effet est réel mais joue dans les deux sens : plus de ventes forcées, mais une transmission progressive moins facile. **Score inchangé (61)**, à revoir quand les chiffres de cessions 2027 seront connus.
 
 ## Sources
 
