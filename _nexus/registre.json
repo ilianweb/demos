@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "derniere_mise_a_jour": "2026-12-30",
+  "derniere_mise_a_jour": "2026-12-31",
   "prochain_id": 15,
   "budget": {
     "recherches_par_cycle": 12,
@@ -209,7 +209,7 @@
       "id": "NX-0006",
       "nom": "Accompagnement des bailleurs de logements classés F (DPE 2028)",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-30",
+      "derniere_actualisation": "2026-12-31",
       "statut": "En surveillance",
       "score": null,
       "note": "Adopté en nouvelle lecture à l'Assemblée le 16/12/2026 : l'interdiction progressive de louer les passoires est réintroduite, avec des dérogations (« six portes de sortie », notamment pour les propriétaires qui s'engagent à faire des travaux) ; une source (Actu-Environnement) parle au contraire de suppression de l'article. Sénat à partir du 13/01/2027, adoption définitive espérée fin janvier. Rédiger le dossier complet dès le texte définitif.",
@@ -278,6 +278,10 @@
         {
           "date": "2026-12-30",
           "evenement": "Pas de recherche dédiée : aucun événement attendu avant le Sénat (13/01/2027)."
+        },
+        {
+          "date": "2026-12-31",
+          "evenement": "Pas de recherche dédiée : aucun événement attendu avant le Sénat (13/01/2027)."
         }
       ]
     },
@@ -312,7 +316,7 @@
       "id": "NX-0008",
       "nom": "Mise en conformité des petites plateformes de mise en relation au précompte des cotisations (2027)",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-30",
+      "derniere_actualisation": "2026-12-31",
       "statut": "Détectée",
       "score": null,
       "note": "Les plateformes de mise en relation devront calculer, prélever et reverser les cotisations de leurs micro-entrepreneurs (généralisation prévue au 01/01/2027, 7-8 plateformes pilotes). Preuves insuffisantes pour un dossier : nombre de plateformes concernées inconnu, pas de documentation technique Urssaf trouvée, généralisation suspendue au vote de la LFSS selon une source. À vérifier : LFSS 2027 votée, doc partenaires Urssaf.",
@@ -326,7 +330,8 @@
         "https://www.weka.fr/actualite/sanitaire-et-social/article/le-plfss-2027-definitivement-adopte-232344/",
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/les-budgets-2027-de-l-etat-et-de-la-securite-sociale-definitivement-adoptes/",
         "https://www.leclubdesjuristes.com/en-bref/budget-securite-sociale-2027-saisine-du-conseil-constitutionnel-par-la-gauche-19209/",
-        "https://www.moneyvox.fr/actu/111909/budgets-les-decisions-du-conseil-constitutionnel-attendues-mercredi"
+        "https://www.moneyvox.fr/actu/111909/budgets-les-decisions-du-conseil-constitutionnel-attendues-mercredi",
+        "https://lcp.fr/actualites/budget-et-maintenant-la-balle-revient-au-conseil-constitutionnel-447217"
       ],
       "historique": [
         {
@@ -364,6 +369,10 @@
         {
           "date": "2026-12-30",
           "evenement": "Décision du Conseil constitutionnel sur la LFSS 2027 (n° 2026-918 DC) attendue un mercredi, probablement le 30/12 ; pas encore publiée au moment du cycle. À vérifier au prochain cycle."
+        },
+        {
+          "date": "2026-12-31",
+          "evenement": "Décision 2026-918 DC toujours introuvable le 31/12 au matin (habituellement rendue avant le 31/12). À vérifier au JO du 1er au 5 janvier : promulgation et maintien du précompte des plateformes au 01/01/2027."
         }
       ]
     },
@@ -475,7 +484,7 @@
       "id": "NX-0012",
       "nom": "Préparer les TPE à être vendues : dossier de cession assisté par IA et mise à niveau avant la vente",
       "decouverte": "2026-12-21",
-      "derniere_actualisation": "2026-12-30",
+      "derniere_actualisation": "2026-12-31",
       "statut": "À consulter",
       "score": 61,
       "note": "~500 000 entreprises à céder en 10 ans (ministère, Banque de France) ; Bpifrance Le Lab : 370 000 à transmettre d'ici 2030 dont 310 000 TPE, mais seulement ~130 000 effectivement transmises. Plan « Objectif reprises » (avril 2026), rapport Grégoire (oct. 2026, 26 propositions). Aux États-Unis, l'acquisition de petites entreprises par des particuliers est un mouvement structuré (search funds, prêts dédiés, places de marché). À vérifier : offre française existante (CRA, Bourse de la transmission Bpifrance, plateformes privées), angle précis, consentement à payer.",
@@ -492,7 +501,8 @@
         "https://www.cfnews.net/Acces-libre/Le-search-fund-un-modele-novateur-de-MBI-smid-cap-448080",
         "https://techcrunch.com/2024/09/12/offdeal-wants-to-help-small-businesses-find-big-exits-with-ai-agents",
         "https://www.capeb.fr/actualites/cumul-emploi-retraite-ce-qui-change-pour-les-artisans-du-batiment-en-2027",
-        "https://www.quechoisir.org/actualite-cumul-emploi-retraite-retravailler-sera-beaucoup-moins-avantageux-n179294/"
+        "https://www.quechoisir.org/actualite-cumul-emploi-retraite-retravailler-sera-beaucoup-moins-avantageux-n179294/",
+        "https://www.banquedesterritoires.fr/pres-de-19000-defaillances-au-premier-trimestre-2026-soit-une-augmentation-de-64"
       ],
       "historique": [
         {
@@ -506,6 +516,10 @@
         {
           "date": "2026-12-30",
           "evenement": "Cumul emploi-retraite durci pour les retraites à partir du 01/01/2027 (plafond ~7 000 €/an avant 67 ans). Plus de ventes au moment du départ, mais transmission progressive fragilisée (CAPEB). Score inchangé."
+        },
+        {
+          "date": "2026-12-31",
+          "evenement": "Contexte : défaillances au plus haut (~71 100 sur 12 mois mi-2026, TPE = 3/4 des procédures, Altares). Une TPE préparée à la vente vaut plus qu'une liquidation. Bilan 2026 d'Altares attendu mi-janvier. Score inchangé."
         }
       ],
       "potentiel_financier": "moyen",
@@ -866,6 +880,31 @@
       "date": "2026-12-30",
       "piste": "Outils vocaux locaux open source (VoiceStudio, VibeVoice, local-voice-ai)",
       "raison": "Baissent le coût de la voix pour NX-0003, mais la valeur reste dans l'intégration métier. Pas d'activité autonome."
+    },
+    {
+      "date": "2026-12-31",
+      "piste": "Annonces des laboratoires et plateformes (30-31/12) : pilotage de l'ordinateur par l'IA (OpenAI Skydive hors EEE le 14/12, Gemini sur Mac hors Europe le 15/12)",
+      "raison": "Aucune nouvelle annonce en fin d'année. Le pilotage de l'ordinateur n'est pas disponible en France pour le grand public."
+    },
+    {
+      "date": "2026-12-31",
+      "piste": "Modèles ouverts de décembre (Ling 3.2 Flash 560B, Qwen3.8-27B le plus aimé, DR Tulu 2 agent de recherche 4B)",
+      "raison": "Modèles généralistes ; aucune activité nouvelle ni 10 fois moins chère pour l'utilisateur."
+    },
+    {
+      "date": "2026-12-31",
+      "piste": "Prévention des difficultés des TPE (défaillances record, 3/4 des procédures)",
+      "raison": "Prise en charge par les tribunaux de commerce (CIP), les CCI, les experts-comptables et les administrateurs judiciaires ; métier réglementé. Rattaché à NX-0012."
+    },
+    {
+      "date": "2026-12-31",
+      "piste": "Vignes arrachées (~64 000 ha, 4 000 €/ha) et terres en friche",
+      "raison": "Reconversion des terres agricoles : développeurs agrivoltaïques, SAFER, foncières publiques. Hors de portée de l'utilisateur."
+    },
+    {
+      "date": "2026-12-31",
+      "piste": "Tendances de consommation 2027 (consommation +0,8 %, épargne 17,3 %)",
+      "raison": "Données macroéconomiques générales sans besoin précis non couvert."
     }
   ]
 }
