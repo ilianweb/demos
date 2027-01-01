@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "derniere_mise_a_jour": "2026-12-31",
+  "derniere_mise_a_jour": "2027-01-01",
   "prochain_id": 15,
   "budget": {
     "recherches_par_cycle": 12,
@@ -209,7 +209,7 @@
       "id": "NX-0006",
       "nom": "Accompagnement des bailleurs de logements classés F (DPE 2028)",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-31",
+      "derniere_actualisation": "2027-01-01",
       "statut": "En surveillance",
       "score": null,
       "note": "Adopté en nouvelle lecture à l'Assemblée le 16/12/2026 : l'interdiction progressive de louer les passoires est réintroduite, avec des dérogations (« six portes de sortie », notamment pour les propriétaires qui s'engagent à faire des travaux) ; une source (Actu-Environnement) parle au contraire de suppression de l'article. Sénat à partir du 13/01/2027, adoption définitive espérée fin janvier. Rédiger le dossier complet dès le texte définitif.",
@@ -282,6 +282,10 @@
         {
           "date": "2026-12-31",
           "evenement": "Pas de recherche dédiée : aucun événement attendu avant le Sénat (13/01/2027)."
+        },
+        {
+          "date": "2027-01-01",
+          "evenement": "Pas de recherche dédiée : aucun événement attendu avant le Sénat (13/01/2027)."
         }
       ]
     },
@@ -316,22 +320,23 @@
       "id": "NX-0008",
       "nom": "Mise en conformité des petites plateformes de mise en relation au précompte des cotisations (2027)",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-31",
+      "derniere_actualisation": "2027-01-01",
       "statut": "Détectée",
       "score": null,
-      "note": "Les plateformes de mise en relation devront calculer, prélever et reverser les cotisations de leurs micro-entrepreneurs (généralisation prévue au 01/01/2027, 7-8 plateformes pilotes). Preuves insuffisantes pour un dossier : nombre de plateformes concernées inconnu, pas de documentation technique Urssaf trouvée, généralisation suspendue au vote de la LFSS selon une source. À vérifier : LFSS 2027 votée, doc partenaires Urssaf.",
+      "note": "Les plateformes de mise en relation doivent calculer, prélever et reverser les cotisations de leurs micro-entrepreneurs (recettes à partir du 01/01/2027, dates fixées plateforme par plateforme par l'Urssaf). Pilotes : Uber Eats France, Les Sherpas, Wecasa, Extracadabra, StudentPop, StaffMe… LFSS 2027 validée par le Conseil constitutionnel le 30/12/2026 (seule la « taxe lapin » censurée). Toujours insuffisant pour un dossier : nombre de petites plateformes concernées inconnu, pas de documentation technique Urssaf publique trouvée.",
       "marche": "France",
       "dossier": null,
       "sources": [
         "https://bpifrance-creation.fr/entrepreneur/actualites/micro-entrepreneurs-prelevement-a-source-plateformes",
         "https://www.weblex.fr/weblex-actualite/operateurs-de-plateforme-la-phase-pilote-du-precompte-se-precise",
         "https://www.jechange.fr/banques/news/micro-entrepreneurs-plateformes-precompte-cotisations-2027-200-millions",
-        "https://www.jechange.fr/banques/news/micro-entrepreneurs-plateformes-precompte-cotisations-2027-200-millions",
         "https://www.weka.fr/actualite/sanitaire-et-social/article/le-plfss-2027-definitivement-adopte-232344/",
         "https://www.touteleurope.eu/vie-politique-des-etats-membres/les-budgets-2027-de-l-etat-et-de-la-securite-sociale-definitivement-adoptes/",
         "https://www.leclubdesjuristes.com/en-bref/budget-securite-sociale-2027-saisine-du-conseil-constitutionnel-par-la-gauche-19209/",
         "https://www.moneyvox.fr/actu/111909/budgets-les-decisions-du-conseil-constitutionnel-attendues-mercredi",
-        "https://lcp.fr/actualites/budget-et-maintenant-la-balle-revient-au-conseil-constitutionnel-447217"
+        "https://lcp.fr/actualites/budget-et-maintenant-la-balle-revient-au-conseil-constitutionnel-447217",
+        "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-le-conseil-constitutionnel-valide-l-essentiel-des-deux",
+        "https://www.legifiscal.fr/actualites-fiscales/4805-micro-entrepreneurs-plateformes-preleveront-cotisations-sociales-1er-janvier-2027.html"
       ],
       "historique": [
         {
@@ -373,6 +378,10 @@
         {
           "date": "2026-12-31",
           "evenement": "Décision 2026-918 DC toujours introuvable le 31/12 au matin (habituellement rendue avant le 31/12). À vérifier au JO du 1er au 5 janvier : promulgation et maintien du précompte des plateformes au 01/01/2027."
+        },
+        {
+          "date": "2027-01-01",
+          "evenement": "Conseil constitutionnel : LFSS 2027 validée pour l'essentiel le 30/12 (seule la « taxe lapin » censurée). Le précompte s'applique aux recettes à partir du 01/01/2027, avec des dates fixées plateforme par plateforme par l'Urssaf. Reste Détectée : ni nombre de plateformes concernées, ni documentation technique publique. Prochaine étape : chercher la documentation partenaires de l'Urssaf."
         }
       ]
     },
@@ -436,7 +445,7 @@
       "id": "NX-0011",
       "nom": "Assistance vidéo IA de premier niveau pour le SAV (installateurs, fabricants, chauffagistes)",
       "decouverte": "2026-12-19",
-      "derniere_actualisation": "2026-12-29",
+      "derniere_actualisation": "2027-01-01",
       "statut": "À consulter",
       "score": 68,
       "marche": "France",
@@ -449,7 +458,8 @@
         "https://www.jechange.fr/energie/electricite/news/france-achete-plus-pompes-a-chaleur-que-tout-pays-europe",
         "https://www.pmmag.com/articles/107540-probook-raises-40m-from-andreessen-horowitz-and-sequoia",
         "https://www.effy.fr/communique-presse/maprimerenov-supprimee-sur-les-gestes-relais-immediat-les-cee-pour-les-pac",
-        "https://selectra.info/energie/actualites/marche/maprimerenov-pompe-a-chaleur-fin-1er-janvier-2027"
+        "https://selectra.info/energie/actualites/marche/maprimerenov-pompe-a-chaleur-fin-1er-janvier-2027",
+        "https://www.info.gouv.fr/actualite/ce-qui-change-en-janvier-2027"
       ],
       "historique": [
         {
@@ -475,6 +485,10 @@
         {
           "date": "2026-12-29",
           "evenement": "MaPrimeRénov' ne finance plus les PAC (dès le 11/12 ou au 01/01/2027 selon les sources) ; prime CEE bonifiée en relais. Aides maintenues, parc et besoin de SAV intacts. Score inchangé."
+        },
+        {
+          "date": "2027-01-01",
+          "evenement": "Au 01/01/2027 (récapitulatifs) : plus aucune installation au gaz, même en appoint, dans les constructions neuves ; régulation pièce par pièce exigée pour les nouveaux permis. La pompe à chaleur devient la norme du neuf. Score inchangé."
         }
       ],
       "potentiel_financier": "élevé",
@@ -905,6 +919,31 @@
       "date": "2026-12-31",
       "piste": "Tendances de consommation 2027 (consommation +0,8 %, épargne 17,3 %)",
       "raison": "Données macroéconomiques générales sans besoin précis non couvert."
+    },
+    {
+      "date": "2027-01-01",
+      "piste": "Annonces des laboratoires et plateformes (31/12-01/01), programmes partenaires HubSpot et Salesforce (agents)",
+      "raison": "Rien de nouveau ; programmes partenaires orientés éditeurs et intégrateurs de grandes entreprises, pas les TPE françaises."
+    },
+    {
+      "date": "2027-01-01",
+      "piste": "Dépôts GitHub en tendance fin 2026 (DeepSeek Harness ~296 000 étoiles, superpowers, CLI-Anything)",
+      "raison": "Outils pour développeurs et agents de code ; aucune activité nouvelle pour l'utilisateur."
+    },
+    {
+      "date": "2027-01-01",
+      "piste": "Outils de suivi du précompte pour micro-entrepreneurs",
+      "raison": "Déjà couvert par Abby, Shine, Superindep."
+    },
+    {
+      "date": "2027-01-01",
+      "piste": "Déserts vétérinaires (800 à 1 000 vétérinaires manquants, téléconsultation et délégation d'actes à l'étude)",
+      "raison": "Profession réglementée ; réponses par la formation et des aides publiques. Hors de portée."
+    },
+    {
+      "date": "2027-01-01",
+      "piste": "Hausse du ticket modérateur (soins dentaires, transports sanitaires) et nouveau bulletin de paie au 01/01/2027",
+      "raison": "Changements absorbés par les mutuelles et les logiciels de paie ; pas d'angle pour l'utilisateur."
     }
   ]
 }
