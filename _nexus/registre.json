@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "derniere_mise_a_jour": "2027-01-01",
+  "derniere_mise_a_jour": "2027-01-02",
   "prochain_id": 15,
   "budget": {
     "recherches_par_cycle": 12,
@@ -12,7 +12,7 @@
       "id": "NX-0001",
       "nom": "Visibilité IA locale pour TPE (GEO local)",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-28",
+      "derniere_actualisation": "2027-01-02",
       "statut": "Sélectionnée par l'utilisateur",
       "score": 74,
       "potentiel_financier": "moyen",
@@ -28,7 +28,8 @@
         "https://www.searchenginejournal.com/google-is-adding-business-profile-tools-to-the-gemini-app/578824/",
         "https://ppc.land/google-business-profile-is-now-a-data-layer-that-feeds-ai-maps-and-search/",
         "https://blog.google/intl/fr-fr/nouveautes-produits/explorez-obtenez-des-reponses/tendances-de-recherche-2026-sur-google-ce-qui-a-marque-les-francais/",
-        "https://ai.meta.com/fr-fr/meta-business-agent/"
+        "https://ai.meta.com/fr-fr/meta-business-agent/",
+        "https://www.banquedesterritoires.fr/vacance-commerciale-il-faut-travailler-sur-lhabitabilite-des-centres-villes-souligne-le-conseil"
       ],
       "historique": [
         {
@@ -54,6 +55,10 @@
         {
           "date": "2026-12-28",
           "evenement": "Mode IA de Google déployé en France depuis juillet 2026 (blog Google France). Agent client de Meta (WhatsApp, Messenger, Instagram) disponible, gratuit au départ : option de paramétrage pour les TPE. Score inchangé."
+        },
+        {
+          "date": "2027-01-02",
+          "evenement": "Contexte : vacance commerciale en centre-ville à 11,6 % en 2025 contre 9,5 % en 2019 (Conseil national du commerce, juin 2026). Les commerces indépendants cherchent des clients, ce qui confirme le besoin de visibilité. Score inchangé."
         }
       ],
       "plan": "plans/NX-0001/"
@@ -209,7 +214,7 @@
       "id": "NX-0006",
       "nom": "Accompagnement des bailleurs de logements classés F (DPE 2028)",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2027-01-01",
+      "derniere_actualisation": "2027-01-02",
       "statut": "En surveillance",
       "score": null,
       "note": "Adopté en nouvelle lecture à l'Assemblée le 16/12/2026 : l'interdiction progressive de louer les passoires est réintroduite, avec des dérogations (« six portes de sortie », notamment pour les propriétaires qui s'engagent à faire des travaux) ; une source (Actu-Environnement) parle au contraire de suppression de l'article. Sénat à partir du 13/01/2027, adoption définitive espérée fin janvier. Rédiger le dossier complet dès le texte définitif.",
@@ -286,6 +291,10 @@
         {
           "date": "2027-01-01",
           "evenement": "Pas de recherche dédiée : aucun événement attendu avant le Sénat (13/01/2027)."
+        },
+        {
+          "date": "2027-01-02",
+          "evenement": "Pas de recherche dédiée : aucun événement attendu avant le Sénat (13/01/2027)."
         }
       ]
     },
@@ -293,17 +302,19 @@
       "id": "NX-0007",
       "nom": "Services autour des drones et de la défense duale en Europe",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2026-12-24",
+      "derniere_actualisation": "2027-01-02",
       "statut": "Détectée",
       "score": null,
-      "note": "Signal : industrie/hardware à ~23-25 % des derniers batchs YC, défense et drones autonomes en forte hausse (analyses tierces). Capitalistique. Analyse complète en file d'attente.",
+      "note": "Signal : industrie/hardware à ~23-25 % des derniers batchs YC, défense et drones autonomes en forte hausse (analyses tierces). Capitalistique. Analyse complète en file d'attente. | 02/01/2027 : évaluation préliminaire. Le marché est réel (commandes militaires de 20 à 31 Md€ entre 2025 et 2026, 5 000 drones Delco commandés à Harmattan AI, appel à projets ELISA de 18,7 M€ pour des drones intercepteurs, besoin de financement des PME de défense estimé à 15 Md€ par Bpifrance). Mais il faut de l'industrie, des habilitations et du capital : aucun lien avec le profil de l'utilisateur (web, TPE). Proposition : archiver si l'utilisateur le confirme.",
       "marche": "UE / international",
       "dossier": null,
       "sources": [
         "https://cambrian.jafar.com/",
         "https://truewick.app/blog/what-y-combinator-funds-2026",
         "https://www.boursorama.com/bourse/actualites-amp/en-france-les-partenariats-entre-groupes-automobiles-et-dronistes-se-multiplient-c716b5526f7b062647a7d1f948408c62",
-        "https://www.senat.fr/rap/r25-861/r25-861-syn.pdf"
+        "https://www.senat.fr/rap/r25-861/r25-861-syn.pdf",
+        "https://www.defense.gouv.fr/dga/actualites/dga-commande-5-000-drones-du-combattant-delco-larmee-terre",
+        "https://lessentieldeleco.fr/6712-tarbes-bourges-bayeux-ces-villes-au-coeur-du-boom-militaire-francais/"
       ],
       "historique": [
         {
@@ -313,6 +324,10 @@
         {
           "date": "2026-12-24",
           "evenement": "Éléments : au moins 6 partenariats défense-automobile en 2026 (Reuters via Boursorama) ; le Sénat souligne le défi de la formation des télépilotes ; appels d'offres DGA avec lots de formation et de maintenance. Angle pour une petite structure encore à trouver ; loin des moyens actuels de l'utilisateur. Reste en file d'attente."
+        },
+        {
+          "date": "2027-01-02",
+          "evenement": "Évaluation préliminaire : marché réel (commandes de la DGA en forte hausse) mais hors du profil de l'utilisateur (industrie, habilitations défense, capital). Pas de dossier complet. Archivage proposé, en attente de la décision de l'utilisateur."
         }
       ]
     },
@@ -320,7 +335,7 @@
       "id": "NX-0008",
       "nom": "Mise en conformité des petites plateformes de mise en relation au précompte des cotisations (2027)",
       "decouverte": "2026-12-17",
-      "derniere_actualisation": "2027-01-01",
+      "derniere_actualisation": "2027-01-02",
       "statut": "Détectée",
       "score": null,
       "note": "Les plateformes de mise en relation doivent calculer, prélever et reverser les cotisations de leurs micro-entrepreneurs (recettes à partir du 01/01/2027, dates fixées plateforme par plateforme par l'Urssaf). Pilotes : Uber Eats France, Les Sherpas, Wecasa, Extracadabra, StudentPop, StaffMe… LFSS 2027 validée par le Conseil constitutionnel le 30/12/2026 (seule la « taxe lapin » censurée). Toujours insuffisant pour un dossier : nombre de petites plateformes concernées inconnu, pas de documentation technique Urssaf publique trouvée.",
@@ -336,7 +351,8 @@
         "https://www.moneyvox.fr/actu/111909/budgets-les-decisions-du-conseil-constitutionnel-attendues-mercredi",
         "https://lcp.fr/actualites/budget-et-maintenant-la-balle-revient-au-conseil-constitutionnel-447217",
         "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-le-conseil-constitutionnel-valide-l-essentiel-des-deux",
-        "https://www.legifiscal.fr/actualites-fiscales/4805-micro-entrepreneurs-plateformes-preleveront-cotisations-sociales-1er-janvier-2027.html"
+        "https://www.legifiscal.fr/actualites-fiscales/4805-micro-entrepreneurs-plateformes-preleveront-cotisations-sociales-1er-janvier-2027.html",
+        "https://www.weblex.fr/weblex-actualite/operateurs-de-plateforme-la-phase-pilote-du-precompte-se-precise"
       ],
       "historique": [
         {
@@ -382,6 +398,10 @@
         {
           "date": "2027-01-01",
           "evenement": "Conseil constitutionnel : LFSS 2027 validée pour l'essentiel le 30/12 (seule la « taxe lapin » censurée). Le précompte s'applique aux recettes à partir du 01/01/2027, avec des dates fixées plateforme par plateforme par l'Urssaf. Reste Détectée : ni nombre de plateformes concernées, ni documentation technique publique. Prochaine étape : chercher la documentation partenaires de l'Urssaf."
+        },
+        {
+          "date": "2027-01-02",
+          "evenement": "Pas de liste publique des plateformes concernées ni de procédure d'habilitation à l'API Urssaf trouvée (arrêté de juillet 2025 : 9 opérateurs pilotes). Point bloquant : la documentation technique n'est pas publique. Source à consulter : portailapi.urssaf.fr. Reste Détectée."
         }
       ]
     },
@@ -944,6 +964,21 @@
       "date": "2027-01-01",
       "piste": "Hausse du ticket modérateur (soins dentaires, transports sanitaires) et nouveau bulletin de paie au 01/01/2027",
       "raison": "Changements absorbés par les mutuelles et les logiciels de paie ; pas d'angle pour l'utilisateur."
+    },
+    {
+      "date": "2027-01-02",
+      "piste": "Annonces IA début janvier 2027 (aucune) ; CES 2027 pas encore ouvert",
+      "raison": "Rien à tester. Revoir le CES (agents, appareils vocaux) au cycle suivant son ouverture."
+    },
+    {
+      "date": "2027-01-02",
+      "piste": "Modèles ouverts (rapport d'automne Hugging Face : Qwen3.8-27B, Nemotron 3.5 Lightning ; 20 % des nouveaux Spaces liés aux agents)",
+      "raison": "Tendances connues ; pas d'activité nouvelle."
+    },
+    {
+      "date": "2027-01-02",
+      "piste": "Vacance commerciale (11,6 %) et fermetures en centre-ville",
+      "raison": "Dynamisation des centres-villes portée par les collectivités et les managers de centre-ville. Utilisé comme argument pour NX-0001."
     }
   ]
 }
